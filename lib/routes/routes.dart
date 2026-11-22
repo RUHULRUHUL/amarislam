@@ -1,3 +1,4 @@
+import 'package:amarislam/view/hadith/HadithScreen.dart';
 import 'package:amarislam/view/qibla/QiblaScreen.dart';
 import 'package:amarislam/view/tasbih/TasbihScreen.dart';
 import 'package:amarislam/view/BottomNavScreen.dart';
@@ -19,6 +20,7 @@ class Routes {
   static const String qrCodeGeneratorScreen = "/qrCodeGeneratorScreen";
   static const String qiblaScreen = "/qiblaScreen";
   static const String tasbihScreen = "/tasbih";
+  static const String hadithScreen = "/hadith";
 
   static List<GetPage> pages = [
     GetPage(name: splashScreen, page: () => const SplashScreen()),
@@ -29,6 +31,7 @@ class Routes {
     GetPage(name: settingScreen, page: () => const SettingsScreen()),
     GetPage(name: qiblaScreen, page: () => const QiblaScreen()),
     GetPage(name: tasbihScreen, page: () => const TasbihScreen()),
+    GetPage(name: hadithScreen, page: () => const HadithScreen()),
     // GetPage(name: qrCodeGeneratorScreen, page: () => const QrCodeGeneratorScreen()),
   ];
 }

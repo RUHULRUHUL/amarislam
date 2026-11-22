@@ -1,0 +1,76 @@
+{
+  "daily_life": [
+    {
+      "id": "iman",
+      "title": "ঈমান ও বিশ্বাস",
+      "icon": "auto_awesome",
+      "color": "#FF9800"
+    },
+    {
+      "id": "akhlaq",
+      "title": "চরিত্র ও শিষ্টাচার",
+      "icon": "face_retouching_natural",
+      "color": "#4CAF50"
+    },
+    {
+      "id": "family",
+      "title": "পারিবারিক জীবন",
+      "icon": "family_restroom",
+      "color": "#E91E63"
+    },
+    {
+      "id": "earning",
+      "title": "হালাল উপার্জন",
+      "icon": "payments",
+      "color": "#2196F3"
+    },
+    {
+      "id": "patience",
+      "title": "ধৈর্য ও বিপদ",
+      "icon": "Self_improvement",
+      "color": "#795548"
+    },
+    {
+      "id": "knowledge",
+      "title": "জ্ঞান ও শিক্ষা",
+      "icon": "menu_book",
+      "color": "#673AB7"
+    },
+    {
+      "id": "dua",
+      "title": "দোয়া ও জিকির",
+      "icon": "volunteer_activism",
+      "color": "#009688"
+    }
+  ],
+  "books": [
+    {
+      "id": "bukhari",
+      "title": "সহীহ বুখারী",
+      "subtitle": "Sahih Bukhari",
+      "total_hadith": "৭৫৬৩",
+      "color": "#E67E22"
+    },
+    {
+      "id": "muslim",
+      "title": "সহীহ মুসলিম",
+      "subtitle": "Sahih Muslim",
+      "total_hadith": "৭৪৫৩",
+      "color": "#27AE60"
+    },
+    {
+      "id": "tirmidhi",
+      "title": "সূনানে তিরমিজী",
+      "subtitle": "Sunan al-Tirmidhi",
+      "total_hadith": "৩৯৫৬",
+      "color": "#2980B9"
+    },
+    {
+      "id": "abudawood",
+      "title": "সূনানে আবু দাউদ",
+      "subtitle": "Sunan Abu Dawood",
+      "total_hadith": "৫২৭৪",
+      "color": "#8E44AD"
+    }
+  ]
+}

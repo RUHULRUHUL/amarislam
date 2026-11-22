@@ -1,6 +1,7 @@
 import 'dart:math';
 
 import 'package:amarislam/models/bookmark_model.dart';
+import 'package:amarislam/models/hadith_bookmark_model.dart';
 import 'package:hive_flutter/hive_flutter.dart';
 
 import '../model/app_settings.dart';
@@ -14,6 +15,7 @@ class HiveHelper {
   late Box<QrHistoryItem> _historyBox;
   late Box<AppSettings> _settingsBox;
   late Box<Bookmark> _bookmarkBox;
+  late Box<HadithBookmark> _hadithBookmarkBox;
   late Box _miscBox;
 
   Future<void> init() async {
@@ -22,10 +24,12 @@ class HiveHelper {
     Hive.registerAdapter(QrHistoryItemAdapter());
     Hive.registerAdapter(AppSettingsAdapter());
     Hive.registerAdapter(BookmarkAdapter());
+    Hive.registerAdapter(HadithBookmarkAdapter());
 
     _historyBox = await Hive.openBox<QrHistoryItem>('historyBox');
     _settingsBox = await Hive.openBox<AppSettings>('settingsBox');
     _bookmarkBox = await Hive.openBox<Bookmark>('bookmarkBox');
+    _hadithBookmarkBox = await Hive.openBox<HadithBookmark>('hadithBookmarkBox');
     _miscBox = await Hive.openBox('miscBox');
 
     // Initialize default settings if empty
@@ -118,6 +122,24 @@ class HiveHelper {
       'surah': _miscBox.get('lastReadSurah') as int?,
       'ayah': _miscBox.get('lastReadAyah') as int?,
     };
+  }
+
+  // ==================== HADITH BOOKMARKS ====================
+
+  Future<void> addHadithBookmark(HadithBookmark bookmark) async {
+    await _hadithBookmarkBox.put(bookmark.hadithId.toString(), bookmark);
+  }
+
+  Future<void> removeHadithBookmark(int hadithId) async {
+    await _hadithBookmarkBox.delete(hadithId.toString());
+  }
+
+  bool isHadithBookmarked(int hadithId) {
+    return _hadithBookmarkBox.containsKey(hadithId.toString());
+  }
+
+  List<HadithBookmark> getAllHadithBookmarks() {
+    return _hadithBookmarkBox.values.toList()..sort((a, b) => b.timestamp.compareTo(a.timestamp));
   }
 
   // ==================== UTILS ====================
