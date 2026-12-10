@@ -2,7 +2,7 @@ import 'package:amarislam/view/hadith/HadithScreen.dart';
 import 'package:amarislam/view/qibla/QiblaScreen.dart';
 import 'package:amarislam/view/tasbih/TasbihScreen.dart';
 import 'package:amarislam/view/BottomNavScreen.dart';
-import 'package:amarislam/view/SettingsScreen.dart';
+import 'package:amarislam/view/setting/SettingsScreen.dart';
 import 'package:amarislam/view/onboard/onboardscreen.dart';
 import 'package:amarislam/view/profile/EnterNameScreen.dart';
 import 'package:amarislam/view/profile/ProfileScreen.dart';

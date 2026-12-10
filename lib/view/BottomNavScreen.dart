@@ -1,6 +1,6 @@
 import 'package:amarislam/view/DashboardScreen.dart';
 import 'package:amarislam/view/ExploreScreen.dart';
-import 'package:amarislam/view/SettingsScreen.dart';
+import 'package:amarislam/view/setting/SettingsScreen.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
