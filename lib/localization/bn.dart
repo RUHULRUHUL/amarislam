@@ -256,4 +256,5 @@ const Map<String, String> bn = {
   'pose_bow': 'ছবি: রুকু',
   'pose_prostrate': 'ছবি: সিজদা',
   'pose_sit': 'ছবি: বসা',
+  'module_hajj': 'হজ ও উমরাহ',
 };

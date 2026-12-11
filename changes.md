@@ -21,7 +21,7 @@ Newest entry goes at the top of the log. Read this file before starting any work
 | 1 | App foundation | Built and tested on phone 2026-12-11. Open: commit, first CI run, tab names (D1) |
 | 2 | Localization, theme, settings shell (Gate G2) | Built and tested on phone 2026-12-11. Open: emulator run, CI, privacy policy URL |
 | 3 | Quran reader and audio | Built and tested on phone 2026-12-11. Open: emulator run, CI result, phone-call interruption and headphone unplug |
-| 4 | Local learning content | In progress: framework, Duas, Kalimas, 99 Names, Salah, Wudu, Ghusl built and tested on phone (all content pending review). Open: emulator run, CI result, reviewer, remaining modules |
+| 4 | Local learning content | In progress: framework, Duas, Kalimas, 99 Names, Salah, Wudu, Ghusl, Hajj and Umrah built and tested on phone (all content pending review). Open: emulator run, CI result, reviewer, remaining modules |
 | 5 | Prayer times, Qibla, Hijri, Ramadan | Not started |
 | 6 | Tools and learning games | Not started |
 | 7 | Firebase project and security | Not started |
@@ -58,6 +58,15 @@ Newest entry goes at the top of the log. Read this file before starting any work
 - (open) `cached_network_image`, `flutter_svg` and `shimmer` look unused in `pubspec.yaml`.
 
 ## Log
+
+### 2026-12-11 — Phase 4, part 3: Hajj and Umrah (requested by owner)
+- One guide, 22 pages: before you go, ihram, Umrah steps, Hajj day by day, cautions. All pending review.
+- Based on Quran verses, HadeethEnc hadiths (mainly Jabir's account of the Farewell Hajj, 10622) and English Wikipedia. Page text and translations were written for this app. The Talbiyah and the words said at Safa are copied from the hadith Arabic by the build tool.
+- It is **not** labelled Hanafi: no licensed source for the Hanafi list of fard and wajib was found, so that list is left out and the page says what the guide follows instead.
+- Learn tab and the Home "Hajj and Umrah" tile open it.
+- Checks: `dart format`, `flutter analyze` (0 issues), 288 tests pass in three runs. One earlier run failed the `surah_bn_light` screenshot test (Quran reader, not changed here); it passed in the next three runs, so that test is flaky.
+- Phone (phone-only build with drafts, Bangla): list, Talbiyah, next, ihram prohibitions, Sa'i, a Quran verse step, Home tile; no errors in logcat.
+- Gaps: no fard/wajib list, no penalty (dam/fidyah) rules, no maps or audio; some reference labels are English only.
 
 ### 2026-12-11 — Phase 4, part 2: Salah, Wudu, Ghusl (approved by owner)
 - Salah (26 pages: conditions, rak'ahs per prayer, steps, mistakes), Wudu (11), Ghusl (9). Hanafi method shown on each page; known differences labelled. All pending review.

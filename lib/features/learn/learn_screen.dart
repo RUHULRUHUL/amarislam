@@ -14,6 +14,7 @@ class LearnScreen extends StatelessWidget {
           ('salah', Icons.mosque_rounded),
           ('wudu', Icons.water_drop_rounded),
           ('ghusl', Icons.shower_rounded),
+          ('hajj', Icons.flight_rounded),
           ('duas', Icons.volunteer_activism_rounded),
           ('kalimas', Icons.format_quote_rounded),
           ('names', Icons.auto_awesome_rounded),

@@ -1,0 +1,60 @@
+{
+ "module": "hajj",
+ "schema": 1,
+ "method": {
+  "en": "Follows the Prophet’s Hajj as reported in the sources",
+  "bn": "সূত্রে বর্ণিত নবী (সা.)-এর হজের অনুসরণে",
+  "ar": "على هدي حجة النبي ﷺ كما وردت في المصادر"
+ },
+ "categories": [
+  {
+   "id": "before",
+   "title": {
+    "en": "Before you go",
+    "bn": "যাওয়ার আগে",
+    "ar": "قبل السفر"
+   }
+  },
+  {
+   "id": "ihram",
+   "title": {
+    "en": "Ihram",
+    "bn": "ইহরাম",
+    "ar": "الإحرام"
+   }
+  },
+  {
+   "id": "umrah",
+   "title": {
+    "en": "Umrah",
+    "bn": "উমরাহ",
+    "ar": "العمرة"
+   }
+  },
+  {
+   "id": "hajj",
+   "title": {
+    "en": "Hajj day by day",
+    "bn": "দিনভিত্তিক হজ",
+    "ar": "أيام الحج"
+   }
+  },
+  {
+   "id": "care",
+   "title": {
+    "en": "Take care",
+    "bn": "সতর্কতা",
+    "ar": "تنبيهات"
+   }
+  }
+ ],
+ "sources": {
+  "guide": {
+   "name": "Summary written for Amar Islam from the references above",
+   "url": "https://hadeethenc.com",
+   "license": "HadeethEnc.com; Wikipedia (CC BY-SA 4.0)",
+   "retrieved": "2026-12-11"
+  }
+ },
+ "items": []
+}

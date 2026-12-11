@@ -255,4 +255,5 @@ const Map<String, String> ar = {
   'pose_bow': 'صورة: الركوع',
   'pose_prostrate': 'صورة: السجود',
   'pose_sit': 'صورة: الجلوس',
+  'module_hajj': 'الحج والعمرة',
 };

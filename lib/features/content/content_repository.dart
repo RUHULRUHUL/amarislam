@@ -138,7 +138,15 @@ class ContentRepository {
   }) : _load = load ?? rootBundle.loadString,
        showPending = showPending ?? _testBuild;
 
-  static const modules = ['salah', 'wudu', 'ghusl', 'duas', 'kalimas', 'names'];
+  static const modules = [
+    'salah',
+    'wudu',
+    'ghusl',
+    'hajj',
+    'duas',
+    'kalimas',
+    'names',
+  ];
 
   /// Dev and staging builds carry unreviewed drafts. Release (prod) builds do
   /// not even bundle them: see the `flavors` entry in pubspec.yaml.

@@ -92,6 +92,28 @@ void main() {
     await closeApp(tester);
   });
 
+  testWidgets('the Hajj guide states its basis and quotes the Talbiyah', (
+    tester,
+  ) async {
+    await pumpScreen(
+      tester,
+      const ContentItemScreen(module: 'hajj', id: 'hajj-talbiyah'),
+      size: const Size(360, 3000),
+    );
+    expect(
+      find.text('Follows the Prophet’s Hajj as reported in the sources'),
+      findsOneWidget,
+    );
+    expect(find.text('Method: Hanafi'), findsNothing);
+    final talbiyah =
+        (jsonDecode(File('content/hajj.json').readAsStringSync())['items']
+                    as List)
+                .firstWhere((i) => i['id'] == 'hajj-talbiyah')['arabic']
+            as String;
+    expect(find.textContaining(talbiyah), findsOneWidget);
+    await closeApp(tester);
+  });
+
   testWidgets('every guide opens from Learn', (tester) async {
     for (final title in [
       'Salah (Prayer)',
@@ -192,6 +214,8 @@ void main() {
         ContentItemScreen(module: 'salah', id: 'salah-tashahhud'),
         ContentItemScreen(module: 'salah', id: 'salah-fatihah'),
         ContentItemScreen(module: 'ghusl', id: 'ghusl-fard'),
+        ContentListScreen(module: 'hajj'),
+        ContentItemScreen(module: 'hajj', id: 'hajj-umrah-sai'),
       ]) {
         await pumpScreen(
           tester,

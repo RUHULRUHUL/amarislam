@@ -305,6 +305,8 @@ GUIDE_PAGES = {
     'w:en:Ruku': 'w_en_Ruku.json',
     'w:en:Wudu': 'w_en_Wudu.json',
     'w:en:Ghusl': 'w_en_Ghusl.json',
+    'w:en:Hajj': 'w_en_Hajj.json',
+    'w:en:Umrah': 'w_en_Umrah.json',
 }
 HANAFI = title('Method: Hanafi', 'পদ্ধতি: হানাফি', 'المذهب الحنفي')
 
@@ -460,7 +462,7 @@ def build(downloads, repo):
     guides = json.loads((repo / 'tool/guides.json').read_text(encoding='utf-8'))
     for name, spec in guides.items():
         modules[name] = {
-            'method': HANAFI,
+            'method': title(*spec['method']) if 'method' in spec else HANAFI,
             'categories': [{'id': c, 'title': title(*t)} for c, *t in spec['categories']],
             'sources': {'guide': {
                 'name': 'Summary written for Amar Islam from the references above',
