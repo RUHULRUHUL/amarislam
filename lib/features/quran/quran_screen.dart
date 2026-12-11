@@ -3,15 +3,19 @@ import 'package:amarislam/core/widgets/spacing.dart';
 import 'package:amarislam/core/widgets/state_views.dart';
 import 'package:amarislam/features/quran/models/surah_model.dart';
 import 'package:amarislam/features/quran/quran_controller.dart';
+import 'package:amarislam/features/quran/reading_store.dart';
+import 'package:amarislam/features/quran/surah_name.dart';
+import 'package:amarislam/features/quran/widgets/reading_cards.dart';
 import 'package:amarislam/localization/app_language.dart';
 import 'package:amarislam/localization/locale_controller.dart';
-import 'package:amarislam/storage/hive_helper.dart';
 import 'package:amarislam/theme/app_fonts.dart';
 import 'package:amarislam/theme/app_theme.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
+
+enum _Tab { surahs, juz, saved }
 
 class QuranScreen extends StatefulWidget {
   const QuranScreen({super.key});
@@ -21,15 +25,24 @@ class QuranScreen extends StatefulWidget {
 }
 
 class _QuranScreenState extends State<QuranScreen> {
-  // Get.find এর বদলে Get.put ব্যবহার করা নিরাপদ যদি এটিই প্রথম স্ক্রিন হয়
   final QuranController controller = Get.put(QuranController());
-  final TextEditingController _searchController = TextEditingController();
+  final ReadingStore store = Get.find<ReadingStore>();
+  late final _searchController = TextEditingController(
+    text: controller.query.value,
+  );
+  _Tab _tab = _Tab.surahs;
 
   @override
   void dispose() {
     _searchController.dispose();
     super.dispose();
   }
+
+  void _searchAyahs() =>
+      Get.toNamed(Routes.quranSearch, arguments: _searchController.text.trim());
+
+  void _open(int surah, {int? ayah}) =>
+      Get.toNamed(Routes.surahPath(surah, ayah: ayah));
 
   @override
   Widget build(BuildContext context) {
@@ -41,28 +54,20 @@ class _QuranScreenState extends State<QuranScreen> {
             if (controller.isLoading.value) {
               return const SliverFillRemaining(child: LoadingView());
             }
-            final surahs = controller.filteredSurahs.toList();
-            final lastRead = HiveHelper().getLastRead();
-            final lastSurah = controller.allSurahs.firstWhereOrNull(
-              (s) => s.number == lastRead['surah'],
-            );
+            if (controller.failed.value) {
+              return SliverFillRemaining(
+                child: ErrorStateView(onRetry: controller.load),
+              );
+            }
+            store.revision.value;
             return SliverMainAxisGroup(
               slivers: [
-                if (lastSurah != null)
-                  SliverToBoxAdapter(
-                    child: _buildLastReadCard(lastSurah, lastRead['ayah'] ?? 1),
-                  ),
-                if (surahs.isEmpty)
-                  SliverToBoxAdapter(child: EmptyView(message: 'no_surah'.tr))
-                else
-                  SliverPadding(
-                    padding: EdgeInsets.all(15.w),
-                    sliver: SliverList.builder(
-                      itemCount: surahs.length,
-                      itemBuilder: (context, index) =>
-                          _buildSurahItem(surahs[index]),
-                    ),
-                  ),
+                SliverToBoxAdapter(child: _buildTabs()),
+                ...switch (_tab) {
+                  _Tab.surahs => _surahTab(),
+                  _Tab.juz => [_juzList()],
+                  _Tab.saved => [_savedList()],
+                },
               ],
             );
           }),
@@ -71,12 +76,147 @@ class _QuranScreenState extends State<QuranScreen> {
     );
   }
 
-  /// The surah name in the interface language.
-  String _name(Surah surah) => switch (l10n.language.value) {
-    AppLanguage.bn => surah.nameBangla,
-    AppLanguage.ar => surah.nameArabic,
-    AppLanguage.en => surah.nameEnglish,
-  };
+  Widget _buildTabs() => Padding(
+    padding: const EdgeInsets.fromLTRB(16, 12, 16, 0),
+    child: Wrap(
+      spacing: 8,
+      children: [
+        for (final tab in _Tab.values)
+          ChoiceChip(
+            label: Text('quran_tab_${tab.name}'.tr),
+            labelStyle: TextStyle(
+              fontWeight: FontWeight.w600,
+              color: _tab == tab
+                  ? context.colors.onSecondaryContainer
+                  : context.colors.onSurface,
+            ),
+            selected: _tab == tab,
+            onSelected: (_) => setState(() => _tab = tab),
+          ),
+      ],
+    ),
+  );
+
+  List<Widget> _surahTab() {
+    final surahs = controller.filteredSurahs.toList();
+    final searching = controller.query.value.trim().isNotEmpty;
+    final last = store.lastRead;
+    final lastSurah = last == null ? null : controller.surah(last.$1);
+    return [
+      SliverToBoxAdapter(
+        child: Column(
+          children: [
+            if (searching)
+              ListTile(
+                leading: const Icon(Icons.manage_search_rounded),
+                title: Text(
+                  'search_in_ayahs'.trParams({
+                    'q': controller.query.value.trim(),
+                  }),
+                ),
+                trailing: const Icon(Icons.chevron_right),
+                onTap: _searchAyahs,
+              )
+            else ...[
+              if (lastSurah != null)
+                LastReadCard(
+                  surahName: lastSurah.localName,
+                  ayah: last!.$2,
+                  onContinue: () => _open(lastSurah.number),
+                ),
+              DailyGoalCard(store: store),
+            ],
+          ],
+        ),
+      ),
+      if (surahs.isEmpty)
+        SliverToBoxAdapter(child: EmptyView(message: 'no_surah'.tr))
+      else
+        SliverPadding(
+          padding: const EdgeInsets.all(16),
+          sliver: SliverList.builder(
+            itemCount: surahs.length,
+            itemBuilder: (context, i) => _surahCard(surahs[i]),
+          ),
+        ),
+    ];
+  }
+
+  Widget _juzList() => SliverPadding(
+    padding: const EdgeInsets.all(16),
+    sliver: SliverList.builder(
+      itemCount: controller.juzStarts.length,
+      itemBuilder: (context, i) {
+        final (surah, ayah) = controller.juzStarts[i];
+        return Padding(
+          padding: const EdgeInsets.only(bottom: 8),
+          child: Card(
+            child: ListTile(
+              leading: _numberBadge(i + 1),
+              title: Text('juz_n'.trParams({'n': l10n.number(i + 1)})),
+              subtitle: Text(
+                'surah_ayah'.trParams({
+                  'surah': controller.surah(surah)!.localName,
+                  'ayah': l10n.number(ayah),
+                }),
+              ),
+              trailing: const Icon(Icons.chevron_right),
+              onTap: () => _open(surah, ayah: ayah),
+            ),
+          ),
+        );
+      },
+    ),
+  );
+
+  Widget _savedList() {
+    final favourites = store.favourites;
+    final bookmarks = store.bookmarks;
+    if (favourites.isEmpty && bookmarks.isEmpty) {
+      return SliverToBoxAdapter(child: EmptyView(message: 'nothing_saved'.tr));
+    }
+    Widget heading(String key) => Padding(
+      padding: const EdgeInsets.fromLTRB(4, 8, 4, 8),
+      child: Text(key.tr, style: const TextStyle(fontWeight: FontWeight.w600)),
+    );
+    return SliverPadding(
+      padding: const EdgeInsets.all(16),
+      sliver: SliverList.list(
+        children: [
+          if (favourites.isNotEmpty) heading('favourite_surahs'),
+          for (final number in favourites)
+            if (controller.surah(number) case final surah?) _surahCard(surah),
+          if (bookmarks.isNotEmpty) heading('bookmarked_ayahs'),
+          for (final b in bookmarks)
+            if (controller.surah(b.surahNumber) case final surah?)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 8),
+                child: Card(
+                  child: ListTile(
+                    leading: const Icon(Icons.bookmark_rounded),
+                    title: Text(
+                      'surah_ayah'.trParams({
+                        'surah': surah.localName,
+                        'ayah': l10n.number(b.ayahNumber),
+                      }),
+                    ),
+                    trailing: IconButton(
+                      tooltip: 'bookmark_remove'.tr,
+                      icon: const Icon(Icons.delete_outline_rounded),
+                      onPressed: () => store.toggleBookmark(
+                        b.surahNumber,
+                        b.surahName,
+                        b.ayahNumber,
+                      ),
+                    ),
+                    onTap: () => _open(b.surahNumber, ayah: b.ayahNumber),
+                  ),
+                ),
+              ),
+        ],
+      ),
+    );
+  }
 
   Widget _buildHeader(BuildContext context) {
     final colors = context.colors;
@@ -121,7 +261,14 @@ class _QuranScreenState extends State<QuranScreen> {
                       ),
                     ),
                   ),
-                  const SizedBox(width: 48),
+                  IconButton(
+                    tooltip: 'search_ayahs'.tr,
+                    onPressed: _searchAyahs,
+                    icon: Icon(
+                      Icons.manage_search_rounded,
+                      color: colors.onPrimary,
+                    ),
+                  ),
                 ],
               ),
             ),
@@ -137,7 +284,14 @@ class _QuranScreenState extends State<QuranScreen> {
                   10.height,
                   TextField(
                     controller: _searchController,
-                    onChanged: controller.filterSurah,
+                    onChanged: (value) {
+                      if (_tab != _Tab.surahs) {
+                        setState(() => _tab = _Tab.surahs);
+                      }
+                      controller.filterSurah(value);
+                    },
+                    textInputAction: TextInputAction.search,
+                    onSubmitted: (_) => _searchAyahs(),
                     style: TextStyle(fontSize: 16.sp),
                     decoration: InputDecoration(
                       hintText: 'search_surah_hint'.tr,
@@ -160,100 +314,48 @@ class _QuranScreenState extends State<QuranScreen> {
     );
   }
 
-  Widget _buildLastReadCard(Surah surah, int ayah) {
-    final colors = context.colors;
-    return Container(
-      margin: EdgeInsets.symmetric(horizontal: 15.w, vertical: 15.h),
-      padding: EdgeInsets.all(20.w),
-      decoration: BoxDecoration(
-        color: colors.primaryContainer,
-        borderRadius: BorderRadius.circular(20),
-      ),
-      child: Row(
-        children: [
-          Icon(Icons.menu_book, color: colors.onPrimaryContainer, size: 30),
-          15.width,
-          Expanded(
-            child: Wrap(
-              alignment: WrapAlignment.spaceBetween,
-              crossAxisAlignment: WrapCrossAlignment.center,
-              spacing: 8,
-              runSpacing: 8,
-              children: [
-                Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      'last_read'.tr,
-                      style: TextStyle(
-                        color: colors.onPrimaryContainer,
-                        fontSize: 14.sp,
-                      ),
-                    ),
-                    Text(
-                      'surah_ayah'.trParams({
-                        'surah': _name(surah),
-                        'ayah': l10n.number(ayah),
-                      }),
-                      style: TextStyle(
-                        color: colors.onPrimaryContainer,
-                        fontWeight: FontWeight.bold,
-                        fontSize: 18.sp,
-                      ),
-                    ),
-                  ],
-                ),
-                FilledButton(
-                  onPressed: () => Get.toNamed(Routes.surahPath(surah.number)),
-                  child: Text('continue'.tr),
-                ),
-              ],
-            ),
+  Widget _numberBadge(int number) => CircleAvatar(
+    radius: 22,
+    backgroundColor: context.colors.primaryContainer,
+    child: Padding(
+      padding: const EdgeInsets.all(4),
+      child: FittedBox(
+        child: Text(
+          l10n.number(number),
+          style: TextStyle(
+            fontWeight: FontWeight.bold,
+            color: context.colors.onPrimaryContainer,
           ),
-        ],
+        ),
       ),
-    );
-  }
+    ),
+  );
 
-  Widget _buildSurahItem(Surah surah) {
+  Widget _surahCard(Surah surah) {
     final colors = context.colors;
     final verses = 'verses'.trParams({
       'count': l10n.number(surah.numberOfAyahs),
     });
+    final read = store.furthest(surah.number);
     return Padding(
-      padding: EdgeInsets.only(bottom: 20.h),
+      padding: const EdgeInsets.only(bottom: 12),
       child: Card(
         child: InkWell(
-          onTap: () => Get.toNamed(Routes.surahPath(surah.number)),
+          onTap: () => _open(surah.number),
           child: Padding(
-            padding: EdgeInsets.all(20.w),
+            padding: const EdgeInsets.all(14),
             child: Row(
               children: [
-                CircleAvatar(
-                  radius: 30.h,
-                  backgroundColor: colors.primaryContainer,
-                  child: Padding(
-                    padding: const EdgeInsets.all(2),
-                    child: FittedBox(
-                      child: Text(
-                        l10n.number(surah.number),
-                        style: TextStyle(
-                          fontWeight: FontWeight.bold,
-                          color: colors.onPrimaryContainer,
-                        ),
-                      ),
-                    ),
-                  ),
-                ),
-                20.width,
+                _numberBadge(surah.number),
+                14.width,
                 Expanded(
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        _name(surah),
-                        style: TextStyle(
-                          fontSize: 20.sp,
+                        surah.localName,
+                        style: const TextStyle(
+                          fontSize: 16,
                           fontWeight: FontWeight.bold,
                         ),
                       ),
@@ -261,6 +363,14 @@ class _QuranScreenState extends State<QuranScreen> {
                         '${surah.revelationType.toLowerCase().tr} • $verses',
                         style: TextStyle(color: colors.onSurfaceVariant),
                       ),
+                      if (read > 0)
+                        Padding(
+                          padding: const EdgeInsets.only(top: 6),
+                          child: LinearProgressIndicator(
+                            value: read / surah.numberOfAyahs,
+                            semanticsLabel: 'reading_progress'.tr,
+                          ),
+                        ),
                     ],
                   ),
                 ),
@@ -274,7 +384,7 @@ class _QuranScreenState extends State<QuranScreen> {
                         textDirection: TextDirection.rtl,
                         style: TextStyle(
                           fontFamily: AppFonts.quran,
-                          fontSize: 28.sp,
+                          fontSize: 22,
                           color: colors.primary,
                         ),
                       ),

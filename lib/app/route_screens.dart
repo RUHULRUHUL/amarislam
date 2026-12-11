@@ -18,6 +18,7 @@ class SurahRouteScreen extends StatefulWidget {
 class _SurahRouteScreenState extends State<SurahRouteScreen> {
   // Read once: Get.parameters changes when another route is pushed.
   final int? number = int.tryParse(Get.parameters['surah'] ?? '');
+  final int? ayah = int.tryParse(Get.parameters['ayah'] ?? '');
   final QuranController controller = Get.find<QuranController>();
 
   @override
@@ -30,7 +31,7 @@ class _SurahRouteScreenState extends State<SurahRouteScreen> {
     );
     return surah == null
         ? const ComingSoonScreen()
-        : SurahDetailScreen(surah: surah);
+        : SurahDetailScreen(surah: surah, initialAyah: ayah);
   });
 }
 

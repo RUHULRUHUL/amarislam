@@ -1,5 +1,6 @@
 package com.bugbd.amarislam.amarislam
 
-import io.flutter.embedding.android.FlutterActivity
+import com.ryanheise.audioservice.AudioServiceActivity
 
-class MainActivity : FlutterActivity()
+// AudioServiceActivity lets recitation continue with a media notification.
+class MainActivity : AudioServiceActivity()

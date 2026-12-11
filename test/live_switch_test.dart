@@ -126,10 +126,8 @@ void main() {
     testWidgets('Quran Arabic is unaltered in ${language.name}', (
       tester,
     ) async {
-      final data = json.decode(
-        File('assets/json/quran.json').readAsStringSync(),
-      );
-      final stored = data[0]['ayahs'][0]['textArabic'] as String;
+      final data = json.decode(File('assets/quran/1.json').readAsStringSync());
+      final stored = data[0]['a'] as String;
 
       await pumpScreen(
         tester,

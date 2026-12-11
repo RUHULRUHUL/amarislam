@@ -17,24 +17,40 @@ void main() {
   final fixture =
       _read('test/fixtures/arabic_integrity.json') as Map<String, dynamic>;
 
-  test('quran.json Arabic ayahs are unchanged', () {
-    final surahs = _read('assets/json/quran.json') as List;
+  List<dynamic> surah(int n) => _read('assets/quran/$n.json') as List;
+
+  test('all 6236 Arabic ayahs are unchanged from the Tanzil text', () {
     expect({
-      for (final s in surahs)
-        '${s['number']}': _digest(
-          (s['ayahs'] as List).map((a) => a['textArabic']),
-        ),
-    }, fixture['quran.json']);
+      for (var n = 1; n <= 114; n++) '$n': _digest(surah(n).map((a) => a['a'])),
+    }, fixture['quran']);
   });
 
-  test('quran.json Arabic ayahs contain only Arabic characters', () {
-    final surahs = _read('assets/json/quran.json') as List;
-    final foreign = RegExp(r'[^؀-ۿ ]');
+  test('every surah has the ayah count listed in surahs.json', () {
+    final list = _read('assets/json/surahs.json') as List;
     expect([
-      for (final s in surahs)
-        for (final a in s['ayahs'] as List)
-          if (foreign.hasMatch(a['textArabic'] as String))
-            '${s['number']}:${a['numberInSurah']}',
+      for (var n = 1; n <= 114; n++) surah(n).length,
+    ], list.map((s) => s['numberOfAyahs']));
+    expect(
+      list.fold<int>(0, (sum, s) => sum + (s['numberOfAyahs'] as int)),
+      6236,
+    );
+  });
+
+  test('Quran ayahs contain only Arabic characters', () {
+    final foreign = RegExp('[^\u0600-\u06FF\u08A0-\u08FF ]');
+    expect([
+      for (var n = 1; n <= 114; n++)
+        for (final (i, a) in surah(n).indexed)
+          if (foreign.hasMatch(a['a'] as String)) '$n:${i + 1}',
+    ], isEmpty);
+  });
+
+  test('every ayah has a Bangla and an English translation', () {
+    expect([
+      for (var n = 1; n <= 114; n++)
+        for (final (i, a) in surah(n).indexed)
+          if ((a['bn'] as String).isEmpty || (a['en'] as String).isEmpty)
+            '$n:${i + 1}',
     ], isEmpty);
   });
 

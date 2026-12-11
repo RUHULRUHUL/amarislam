@@ -28,6 +28,9 @@ class HiveHelper {
   late Box<dynamic> progressBox;
   late Box<dynamic> syncMetaBox;
 
+  Box<dynamic> get miscBox => _miscBox;
+  Box<Bookmark> get bookmarkBox => _bookmarkBox;
+
   /// The user's settings (language, theme, reading and accessibility).
   late Preferences preferences;
 

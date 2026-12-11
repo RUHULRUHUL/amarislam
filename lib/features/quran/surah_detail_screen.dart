@@ -1,694 +1,427 @@
+import 'dart:async';
+
+import 'package:amarislam/core/app_log.dart';
 import 'package:amarislam/core/constants/app_image.dart';
 import 'package:amarislam/core/widgets/state_views.dart';
-import 'package:amarislam/features/settings/settings_controller.dart';
-import 'package:amarislam/localization/app_language.dart';
-import 'package:amarislam/localization/locale_controller.dart';
-import 'package:amarislam/theme/app_fonts.dart';
-import 'package:amarislam/theme/app_theme.dart';
-import 'package:amarislam/core/widgets/spacing.dart';
+import 'package:amarislam/features/quran/audio/quran_audio.dart';
+import 'package:amarislam/features/quran/ayah_share.dart';
 import 'package:amarislam/features/quran/models/ayah_model.dart';
 import 'package:amarislam/features/quran/models/surah_model.dart';
+import 'package:amarislam/features/quran/quran_repository.dart';
+import 'package:amarislam/features/quran/reading_store.dart';
+import 'package:amarislam/features/quran/surah_name.dart';
+import 'package:amarislam/features/quran/widgets/ayah_tile.dart';
+import 'package:amarislam/features/quran/widgets/player_bar.dart';
+import 'package:amarislam/features/quran/widgets/reading_sheet.dart';
+import 'package:amarislam/features/settings/settings_controller.dart';
+import 'package:amarislam/localization/app_language.dart';
+import 'package:amarislam/localization/formatters.dart';
+import 'package:amarislam/localization/locale_controller.dart';
+import 'package:amarislam/theme/app_theme.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/rendering.dart';
-import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:flutter/services.dart';
 import 'package:get/get.dart';
-import 'package:amarislam/features/quran/surah_detail_controller.dart';
+import 'package:just_audio/just_audio.dart';
+import 'package:scrollable_positioned_list/scrollable_positioned_list.dart';
+import 'package:share_plus/share_plus.dart';
 
 class SurahDetailScreen extends StatefulWidget {
+  const SurahDetailScreen({super.key, required this.surah, this.initialAyah});
+
   final Surah surah;
-  const SurahDetailScreen({super.key, required this.surah});
+
+  /// Verse to open at. Without one, reading resumes where it stopped.
+  final int? initialAyah;
 
   @override
   State<SurahDetailScreen> createState() => _SurahDetailScreenState();
 }
 
 class _SurahDetailScreenState extends State<SurahDetailScreen> {
-  late final SurahDetailsController controller;
-  final SettingsController settings = Get.find<SettingsController>();
+  final _repository = Get.find<QuranRepository>();
+  final _store = Get.find<ReadingStore>();
+  final _audio = Get.find<QuranAudio>();
+  final _scroll = ItemScrollController();
+  final _positions = ItemPositionsListener.create();
 
-  /// Grows with the text size so the header never clips.
-  double get _headerHeight =>
-      MediaQuery.textScalerOf(context).scale(250.h).clamp(220, 420).toDouble();
+  List<Ayah>? _ayahs;
+  QuranMeta? _meta;
+  bool _failed = false;
 
-  String get _surahName => switch (l10n.language.value) {
-    AppLanguage.bn => widget.surah.nameBangla,
-    AppLanguage.ar => widget.surah.nameArabic,
-    AppLanguage.en => widget.surah.nameEnglish,
-  };
-  final ScrollController _scrollController = ScrollController();
-  Worker? _worker;
-  final Map<int, double> _itemHeights = {};
+  /// List index 0 is the header, so a verse's index is its number.
+  late final int _start = _startAyah();
+
+  Timer? _readTimer;
+  Worker? _follow;
+  Worker? _failures;
+  late final AppLifecycleListener _lifecycle;
+
+  int get _number => widget.surah.number;
+
+  int _startAyah() {
+    final last = _store.lastRead;
+    final wanted =
+        widget.initialAyah ?? (last?.$1 == _number ? last!.$2 : null);
+    if (wanted == null || wanted <= 1) return 0;
+    return wanted.clamp(1, widget.surah.numberOfAyahs);
+  }
 
   @override
   void initState() {
     super.initState();
-    controller = Get.put(SurahDetailsController());
-    WidgetsBinding.instance.addPostFrameCallback((_) {
-      controller.loadAyahs(widget.surah.number);
+    _load();
+    _positions.itemPositions.addListener(_onScroll);
+    // Keep the verse being recited on screen.
+    _follow = ever(_audio.index, (int? i) {
+      if (i != null && _audio.surah.value == _number) _show(i + 1);
     });
-
-    _worker = ever(controller.playingAyahIndex, (int? index) {
-      if (index != null && _scrollController.hasClients) {
-        double targetOffset = 0;
-        if (index == 0) {
-          targetOffset = 0;
-        } else {
-          targetOffset = _headerHeight;
-          for (int i = 0; i < index; i++) {
-            targetOffset += _itemHeights[i] ?? 255.h;
-          }
-        }
-
-        if (_scrollController.position.maxScrollExtent > 0) {
-          targetOffset = targetOffset.clamp(
-            0.0,
-            _scrollController.position.maxScrollExtent,
-          );
-        }
-
-        _scrollController.animateTo(
-          targetOffset,
-          duration: const Duration(milliseconds: 600),
-          curve: Curves.easeInOutCubic,
-        );
-      }
+    _failures = ever(_audio.failures, (_) {
+      if (_audio.failedSurah == _number) _tell('error'.tr, 'audio_error'.tr);
     });
+    // Save at once if the app is put away, in case it is then killed.
+    _lifecycle = AppLifecycleListener(
+      onInactive: () {
+        if (_takePendingScroll()) _recordReading();
+      },
+    );
+  }
+
+  Future<void> _load() async {
+    if (_failed) setState(() => _failed = false);
+    try {
+      final ayahs = await _repository.ayahs(_number);
+      final meta = await _repository.meta();
+      if (!mounted) return;
+      setState(() {
+        _ayahs = ayahs;
+        _meta = meta;
+      });
+    } catch (e) {
+      AppLog.error('surah_screen', e);
+      if (mounted) setState(() => _failed = true);
+    }
+  }
+
+  void _onScroll() {
+    _readTimer?.cancel();
+    // Verses count as read after they stay on screen for a moment.
+    _readTimer = Timer(const Duration(seconds: 2), _recordReading);
+  }
+
+  /// True if a scroll was still waiting to be saved, which is then up to the
+  /// caller. Without one there is nothing new, and saving again would undo
+  /// "mark as last read".
+  bool _takePendingScroll() {
+    final pending = _readTimer?.isActive ?? false;
+    _readTimer?.cancel();
+    return pending;
+  }
+
+  /// Verse numbers on screen: where reading is, and all that are fully seen.
+  ({int top, List<int> seen})? _onScreen() {
+    if (_ayahs == null) return null;
+    final visible =
+        _positions.itemPositions.value
+            .where(
+              (p) =>
+                  p.index > 0 &&
+                  p.itemTrailingEdge > 0.15 &&
+                  p.itemLeadingEdge < 0.85,
+            )
+            .toList()
+          ..sort((a, b) => a.index.compareTo(b.index));
+    if (visible.isEmpty) return null;
+    // The first verse whose beginning is on screen, else the one filling it.
+    final top = visible.firstWhere(
+      (p) => p.itemLeadingEdge >= -0.05,
+      orElse: () => visible.first,
+    );
+    return (
+      top: top.index,
+      seen: [
+        top.index,
+        for (final p in visible)
+          if (p.itemTrailingEdge <= 1.05) p.index,
+      ],
+    );
+  }
+
+  void _recordReading() {
+    final now = _onScreen();
+    if (now == null || !mounted) return;
+    _store.saveLastRead(_number, now.top);
+    _store.markRead(
+      _number,
+      now.seen.reduce((a, b) => a > b ? a : b),
+      now.seen.map((i) => _ayahs![i - 1].number),
+    );
+  }
+
+  void _show(int index) {
+    if (!_scroll.isAttached) return;
+    if (MediaQuery.disableAnimationsOf(context)) {
+      _scroll.jumpTo(index: index, alignment: 0.02);
+    } else {
+      _scroll.scrollTo(
+        index: index,
+        alignment: 0.02,
+        duration: const Duration(milliseconds: 500),
+        curve: Curves.easeInOutCubic,
+      );
+    }
   }
 
   @override
   void dispose() {
-    _worker?.dispose();
-    _scrollController.dispose();
+    // Left mid-scroll: keep the position, without counting the verses as read.
+    // Deferred: widgets are locked now.
+    final left = _takePendingScroll() ? _onScreen()?.top : null;
+    if (left != null) {
+      scheduleMicrotask(() => _store.saveLastRead(_number, left));
+    }
+    _follow?.dispose();
+    _failures?.dispose();
+    _lifecycle.dispose();
+    _positions.itemPositions.removeListener(_onScroll);
+    // Recitation belongs to this screen. Deferred: widgets are locked now.
+    if (_audio.surah.value == _number) scheduleMicrotask(_audio.stop);
     super.dispose();
+  }
+
+  Future<void> _play(int i) async {
+    final ayahs = _ayahs;
+    if (ayahs == null) return;
+    try {
+      if (_audio.surah.value == _number && _audio.index.value == i) {
+        await _audio.toggle();
+      } else {
+        await _audio.play(ayahs, i, widget.surah.localName);
+      }
+    } on PlayerInterruptedException {
+      // Left the screen or picked another verse while it was still loading.
+    } catch (e) {
+      await _audio.fail(e);
+    }
+  }
+
+  void _tell(String title, String message) =>
+      Get.snackbar(title, message, snackPosition: SnackPosition.BOTTOM);
+
+  Future<void> _onAction(Ayah ayah, AyahAction action) async {
+    final settings = Get.find<SettingsController>();
+    final text = ayahShareText(
+      ayah,
+      surahName: widget.surah.localName,
+      meta: _meta!,
+      bangla: settings.showBangla.value,
+      english: settings.showEnglish.value,
+    );
+    switch (action) {
+      case AyahAction.share:
+        await SharePlus.instance.share(ShareParams(text: text));
+      case AyahAction.copy:
+        await Clipboard.setData(ClipboardData(text: text));
+        _tell('success'.tr, 'copied'.tr);
+      case AyahAction.lastRead:
+        _readTimer?.cancel();
+        await _store.saveLastRead(_number, ayah.numberInSurah);
+        _tell('success'.tr, 'marked_last_read'.tr);
+    }
+  }
+
+  Future<void> _jumpDialog() async {
+    final ayah = await showDialog<int>(
+      context: context,
+      builder: (_) => _JumpDialog(count: widget.surah.numberOfAyahs),
+    );
+    if (ayah != null && mounted) _show(ayah);
   }
 
   @override
   Widget build(BuildContext context) {
+    final colors = context.colors;
     return Scaffold(
-      body: Stack(
-        alignment: Alignment.bottomCenter,
-        children: [
-          Obx(
-            () => CustomScrollView(
-              controller: _scrollController,
-              slivers: [
-                _buildAppBar(),
-                if (controller.isLoading.value && controller.ayahs.isEmpty)
-                  const SliverFillRemaining(child: LoadingView())
-                else if (controller.ayahs.isEmpty)
-                  SliverFillRemaining(
-                    child: EmptyView(message: 'surah_unavailable'.tr),
-                  )
-                else
-                  SliverPadding(
-                    padding: EdgeInsets.only(bottom: 120.h),
-                    sliver: SliverList(
-                      delegate: SliverChildBuilderDelegate(
-                        (context, index) =>
-                            _buildAyahItem(controller.ayahs[index], index),
-                        childCount: controller.ayahs.length,
-                      ),
-                    ),
-                  ),
-              ],
-            ),
+      appBar: AppBar(
+        backgroundColor: colors.primary,
+        foregroundColor: colors.onPrimary,
+        title: Text(widget.surah.localName),
+        actions: [
+          Obx(() {
+            _store.revision.value;
+            final favourite = _store.isFavourite(_number);
+            return IconButton(
+              tooltip: favourite ? 'favourite_remove'.tr : 'favourite_add'.tr,
+              onPressed: () => _store.toggleFavourite(_number),
+              icon: Icon(favourite ? Icons.star_rounded : Icons.star_border),
+            );
+          }),
+          IconButton(
+            tooltip: 'jump_to_ayah'.tr,
+            onPressed: _jumpDialog,
+            icon: const Icon(Icons.pin_outlined),
           ),
-          _buildBottomPlayer(),
+          IconButton(
+            tooltip: 'reading_settings'.tr,
+            onPressed: () => showReadingSheet(context),
+            icon: const Icon(Icons.text_fields_rounded),
+          ),
+        ],
+      ),
+      body: Column(
+        children: [
+          Expanded(child: _body()),
+          Obx(
+            () => _audio.surah.value == _number
+                ? PlayerBar(surahName: widget.surah.localName)
+                : const SizedBox.shrink(),
+          ),
         ],
       ),
     );
   }
 
-  Widget _buildAppBar() {
-    final colors = context.colors;
-    final bold = TextStyle(
-      color: colors.onPrimary,
-      fontWeight: FontWeight.w600,
+  Widget _body() {
+    if (_failed) return ErrorStateView(onRetry: _load);
+    final ayahs = _ayahs;
+    if (ayahs == null) return const LoadingView();
+    return ScrollablePositionedList.builder(
+      itemScrollController: _scroll,
+      itemPositionsListener: _positions,
+      initialScrollIndex: _start,
+      itemCount: ayahs.length + 1,
+      itemBuilder: (context, i) => i == 0 ? _header() : _verse(ayahs, i - 1),
     );
-    return SliverAppBar(
-      expandedHeight: _headerHeight,
-      pinned: true,
-      backgroundColor: colors.primary,
-      leading: BackButton(color: colors.onPrimary),
-      flexibleSpace: FlexibleSpaceBar(
-        background: ColoredBox(
-          color: colors.primary,
-          child: Stack(
-            alignment: Alignment.center,
-            children: [
-              Positioned.fill(
-                child: Opacity(
-                  opacity: 0.1,
-                  child: Image.asset(AppImage.quranHeader, fit: BoxFit.cover),
-                ),
-              ),
-              Padding(
-                padding: const EdgeInsets.fromLTRB(16, 48, 16, 8),
-                child: FittedBox(
-                  fit: BoxFit.scaleDown,
-                  child: Column(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      Text(
-                        _surahName,
-                        style: TextStyle(
-                          fontSize: 32.sp,
-                          fontWeight: FontWeight.bold,
-                          color: colors.onPrimary,
-                        ),
-                      ),
-                      10.height,
-                      Row(
-                        mainAxisSize: MainAxisSize.min,
-                        children: [
-                          Text(
-                            widget.surah.revelationType.toLowerCase().tr,
-                            style: bold,
-                          ),
-                          10.width,
-                          CircleAvatar(
-                            radius: 2,
-                            backgroundColor: colors.onPrimary,
-                          ),
-                          10.width,
-                          Text(
-                            'verses'.trParams({
-                              'count': l10n.number(widget.surah.numberOfAyahs),
-                            }),
-                            style: bold,
-                          ),
-                        ],
-                      ),
-                      20.height,
-                      FilledButton.icon(
-                        onPressed: () =>
-                            controller.playAyah(0, widget.surah.number),
-                        style: FilledButton.styleFrom(
-                          backgroundColor: colors.onPrimary,
-                          foregroundColor: colors.primary,
-                        ),
-                        icon: const Icon(Icons.play_arrow_rounded),
-                        label: Text('play_surah'.tr),
-                      ),
-                    ],
-                  ),
-                ),
-              ),
-            ],
-          ),
+  }
+
+  Widget _header() {
+    final colors = context.colors;
+    return Container(
+      decoration: BoxDecoration(
+        color: colors.primary,
+        borderRadius: const BorderRadius.vertical(bottom: Radius.circular(28)),
+        image: const DecorationImage(
+          image: AssetImage(AppImage.quranHeader),
+          fit: BoxFit.cover,
+          opacity: 0.1,
         ),
+      ),
+      padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
+      child: Column(
+        children: [
+          Text(
+            [
+              widget.surah.revelationType.toLowerCase().tr,
+              'verses'.trParams({
+                'count': l10n.number(widget.surah.numberOfAyahs),
+              }),
+            ].join(' • '),
+            textAlign: TextAlign.center,
+            style: TextStyle(
+              color: colors.onPrimary,
+              fontWeight: FontWeight.w600,
+            ),
+          ),
+          const SizedBox(height: 16),
+          FilledButton.icon(
+            onPressed: () => _play(0),
+            style: FilledButton.styleFrom(
+              backgroundColor: colors.onPrimary,
+              foregroundColor: colors.primary,
+              minimumSize: const Size(48, 48),
+            ),
+            icon: const Icon(Icons.play_arrow_rounded),
+            label: Text('play_surah'.tr),
+          ),
+        ],
       ),
     );
   }
 
-  Widget _buildAyahItem(Ayah ayah, int index) {
-    return MeasureSize(
-      onChange: (size) {
-        _itemHeights[index] = size.height;
-      },
-      child: Obx(() {
-        final colors = context.colors;
-        final int? playingIndex = controller.playingAyahIndex.value;
-        final bool isCurrentAyah = playingIndex == index;
-        // Used by the ayah actions that are commented out below (Phase 3).
-        // ignore: unused_local_variable
-        final bool isBookmarked = controller.isBookmarked(
-          widget.surah.number,
+  Widget _verse(List<Ayah> ayahs, int i) {
+    final ayah = ayahs[i];
+    final tile = Obx(() {
+      _store.revision.value;
+      final current = _audio.surah.value == _number && _audio.index.value == i;
+      return AyahTile(
+        ayah: ayah,
+        isCurrent: current,
+        isPlaying: current && _audio.playing.value,
+        isBookmarked: _store.isBookmarked(_number, ayah.numberInSurah),
+        onPlay: () => _play(i),
+        onBookmark: () => _store.toggleBookmark(
+          _number,
+          widget.surah.nameEnglish,
           ayah.numberInSurah,
-        );
-        // ignore: unused_local_variable
-        final bool isCurrentlyPlayingThis =
-            isCurrentAyah && controller.isPlaying.value;
-
-        return AnimatedContainer(
-          duration: const Duration(milliseconds: 500),
-          padding: EdgeInsets.symmetric(horizontal: 20.w, vertical: 20.h),
-          decoration: BoxDecoration(
-            color: isCurrentAyah
-                ? colors.primaryContainer.withValues(alpha: 0.4)
-                : colors.surface,
-            border: BorderDirectional(
-              bottom: BorderSide(color: colors.outlineVariant),
-              start: isCurrentAyah
-                  ? BorderSide(color: colors.primary, width: 6)
-                  : BorderSide.none,
-            ),
-          ),
-          child: InkWell(
-            onTap: () => controller.playAyah(index, widget.surah.number),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  children: [
-                    Container(
-                      padding: EdgeInsets.symmetric(
-                        horizontal: 12.w,
-                        vertical: 6.h,
-                      ),
-                      decoration: BoxDecoration(
-                        color: colors.primaryContainer,
-                        borderRadius: BorderRadius.circular(30),
-                      ),
-                      child: Row(
-                        children: [
-                          CircleAvatar(
-                            radius: 14.r,
-                            backgroundColor: colors.primary,
-                            child: FittedBox(
-                              child: Text(
-                                l10n.number(ayah.numberInSurah),
-                                style: TextStyle(
-                                  fontSize: 11.sp,
-                                  color: colors.onPrimary,
-                                  fontWeight: FontWeight.bold,
-                                ),
-                              ),
-                            ),
-                          ),
-                          if (isCurrentAyah) ...[
-                            8.width,
-                            MusicVisualizer(
-                              isPlaying: controller.isPlaying.value,
-                              color: colors.primary,
-                            ),
-                          ],
-                        ],
-                      ),
-                    ),
-                    // Row(
-                    //   children: [
-                    //     _buildAyahAction(
-                    //       icon: isBookmarked ? Icons.bookmark_rounded : Icons.bookmark_border_rounded,
-                    //       onTap: () => controller.toggleBookmark(widget.surah.number, widget.surah.nameEnglish, ayah.numberInSurah),
-                    //     ),
-                    //     _buildAyahAction(
-                    //       icon: Icons.copy_rounded,
-                    //       onTap: () => controller.copyAyah(ayah),
-                    //     ),
-                    //     _buildAyahAction(
-                    //       icon: isCurrentlyPlayingThis ? Icons.pause_circle_filled_rounded : Icons.play_circle_filled_rounded,
-                    //       onTap: () => controller.playAyah(index, widget.surah.number),
-                    //     ),
-                    //   ],
-                    // ),
-                  ],
-                ),
-                20.height,
-                // Quran text: shown exactly as stored, always right to left.
-                Obx(
-                  () => Text(
-                    ayah.textArabic,
-                    textDirection: TextDirection.rtl,
-                    textAlign: TextAlign.right,
-                    style: TextStyle(
-                      fontFamily: AppFonts.quran,
-                      fontSize: 28.sp * settings.arabicScale.value,
-                      fontWeight: FontWeight.bold,
-                      color: isCurrentAyah ? colors.primary : colors.onSurface,
-                      height: 1.8,
-                    ),
-                  ),
-                ),
-                Obx(
-                  () => settings.showBangla.value
-                      ? Padding(
-                          padding: EdgeInsets.only(top: 15.h),
-                          child: Text(
-                            ayah.textBangla,
-                            textDirection: TextDirection.ltr,
-                            style: TextStyle(
-                              fontFamily: AppFonts.bangla,
-                              fontSize: 17.sp,
-                              height: 1.5,
-                            ),
-                          ),
-                        )
-                      : const SizedBox.shrink(),
-                ),
-                Obx(
-                  () => settings.showEnglish.value
-                      ? Padding(
-                          padding: EdgeInsets.only(top: 10.h),
-                          child: Text(
-                            ayah.textEnglish,
-                            textDirection: TextDirection.ltr,
-                            style: TextStyle(
-                              fontFamily: AppFonts.latin,
-                              fontSize: 15.sp,
-                              color: colors.onSurfaceVariant,
-                              fontStyle: FontStyle.italic,
-                            ),
-                          ),
-                        )
-                      : const SizedBox.shrink(),
-                ),
-              ],
-            ),
-          ),
-        );
-      }),
-    );
-  }
-
-  // ignore: unused_element
-  Widget _buildAyahAction({
-    required IconData icon,
-    required VoidCallback onTap,
-    Color? color,
-  }) {
-    return IconButton(
-      onPressed: onTap,
-      icon: Icon(icon, color: color, size: 22.r),
-      constraints: const BoxConstraints(),
-      padding: EdgeInsets.symmetric(horizontal: 8.w),
-    );
-  }
-
-  Widget _buildBottomPlayer() {
-    return Obx(() {
-      final int? playingIndex = controller.playingAyahIndex.value;
-      if (playingIndex == null || controller.ayahs.isEmpty) {
-        return const SizedBox.shrink();
-      }
-
-      final ayah = controller.ayahs[playingIndex];
-      final colors = context.colors;
-      final onPlayer = colors.onPrimary;
-
-      return TweenAnimationBuilder<double>(
-        tween: Tween(begin: 1.0, end: 0.0),
-        duration: const Duration(milliseconds: 600),
-        curve: Curves.easeInBack,
-        builder: (context, value, child) {
-          return Transform.translate(
-            offset: Offset(0, 120.h * value),
-            child: Opacity(
-              opacity: (1.0 - value).clamp(0.0, 1.0),
-              child: child,
-            ),
-          );
-        },
-        child: Container(
-          margin: EdgeInsets.symmetric(horizontal: 15.w, vertical: 20.h),
-          decoration: BoxDecoration(
-            color: colors.primary,
-            borderRadius: BorderRadius.circular(24.r),
-            boxShadow: [
-              BoxShadow(
-                color: colors.shadow.withValues(alpha: 0.3),
-                blurRadius: 20,
-                offset: const Offset(0, 10),
-              ),
-            ],
-          ),
-          // Playback controls keep their order in right-to-left languages.
-          child: Directionality(
-            textDirection: TextDirection.ltr,
-            child: Material(
-              type: MaterialType.transparency,
-              child: Column(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  StreamBuilder<Duration>(
-                    stream: controller.audioPlayer.positionStream,
-                    builder: (context, snapshot) {
-                      final position = (snapshot.data ?? Duration.zero)
-                          .inMilliseconds
-                          .toDouble();
-                      final duration =
-                          (controller.audioPlayer.duration ?? Duration.zero)
-                              .inMilliseconds
-                              .toDouble();
-                      final max = duration > 0 ? duration : position + 1;
-
-                      return Padding(
-                        padding: EdgeInsets.symmetric(horizontal: 10.w),
-                        child: SliderTheme(
-                          data: SliderTheme.of(context).copyWith(
-                            trackHeight: 3,
-                            thumbShape: const RoundSliderThumbShape(
-                              enabledThumbRadius: 6,
-                            ),
-                            overlayShape: const RoundSliderOverlayShape(
-                              overlayRadius: 12,
-                            ),
-                            activeTrackColor: onPlayer,
-                            inactiveTrackColor: onPlayer.withValues(alpha: 0.3),
-                            thumbColor: onPlayer,
-                          ),
-                          child: Slider(
-                            min: 0,
-                            max: max,
-                            value: position.clamp(0, max),
-                            onChanged: (value) {
-                              controller.audioPlayer.seek(
-                                Duration(milliseconds: value.toInt()),
-                              );
-                            },
-                          ),
-                        ),
-                      );
-                    },
-                  ),
-                  Padding(
-                    padding: EdgeInsets.fromLTRB(20.w, 0, 15.w, 15.h),
-                    child: Row(
-                      children: [
-                        Expanded(
-                          child: Column(
-                            mainAxisSize: MainAxisSize.min,
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              Text(
-                                'ayah_n'.trParams({
-                                  'n': l10n.number(ayah.numberInSurah),
-                                }),
-                                maxLines: 1,
-                                overflow: TextOverflow.ellipsis,
-                                style: TextStyle(
-                                  color: onPlayer,
-                                  fontWeight: FontWeight.w700,
-                                  fontSize: 15.sp,
-                                ),
-                              ),
-                              Text(
-                                _surahName,
-                                maxLines: 1,
-                                overflow: TextOverflow.ellipsis,
-                                style: TextStyle(
-                                  color: onPlayer,
-                                  fontSize: 12.sp,
-                                ),
-                              ),
-                            ],
-                          ),
-                        ),
-                        IconButton(
-                          tooltip: 'previous'.tr,
-                          onPressed: () =>
-                              controller.audioPlayer.seekToPrevious(),
-                          icon: Icon(
-                            Icons.skip_previous_rounded,
-                            color: onPlayer,
-                          ),
-                          iconSize: 28.r,
-                        ),
-                        IconButton(
-                          tooltip: controller.isPlaying.value
-                              ? 'pause'.tr
-                              : 'play'.tr,
-                          onPressed: () => controller.togglePlayPause(),
-                          icon: Icon(
-                            controller.isPlaying.value
-                                ? Icons.pause_circle_filled_rounded
-                                : Icons.play_circle_filled_rounded,
-                            color: onPlayer,
-                            size: 48.r,
-                          ),
-                        ),
-                        IconButton(
-                          tooltip: 'next'.tr,
-                          onPressed: () => controller.audioPlayer.seekToNext(),
-                          icon: Icon(Icons.skip_next_rounded, color: onPlayer),
-                          iconSize: 28.r,
-                        ),
-                        IconButton(
-                          tooltip: 'close'.tr,
-                          onPressed: () => controller.stopAudio(),
-                          icon: Icon(
-                            Icons.close_rounded,
-                            color: onPlayer,
-                            size: 18,
-                          ),
-                        ),
-                      ],
-                    ),
-                  ),
-                ],
-              ),
-            ),
-          ),
         ),
+        onAction: (action) => _onAction(ayah, action),
       );
     });
-  }
-
-  // ignore: unused_element
-  String _formatDuration(Duration duration) {
-    String twoDigits(int n) => n.toString().padLeft(2, "0");
-    String twoDigitMinutes = twoDigits(duration.inMinutes.remainder(60));
-    String twoDigitSeconds = twoDigits(duration.inSeconds.remainder(60));
-    return "$twoDigitMinutes:$twoDigitSeconds";
-  }
-}
-
-typedef OnWidgetSizeChange = void Function(Size size);
-
-class MeasureSizeRenderObject extends RenderProxyBox {
-  Size? oldSize;
-  OnWidgetSizeChange onChange;
-
-  MeasureSizeRenderObject(this.onChange);
-
-  @override
-  void performLayout() {
-    super.performLayout();
-
-    Size newSize = child!.size;
-    if (oldSize == newSize) return;
-
-    oldSize = newSize;
-    WidgetsBinding.instance.addPostFrameCallback((_) {
-      onChange(newSize);
-    });
-  }
-}
-
-class MeasureSize extends SingleChildRenderObjectWidget {
-  final OnWidgetSizeChange onChange;
-
-  const MeasureSize({
-    super.key,
-    required this.onChange,
-    required Widget super.child,
-  });
-
-  @override
-  RenderObject createRenderObject(BuildContext context) {
-    return MeasureSizeRenderObject(onChange);
-  }
-
-  @override
-  void updateRenderObject(
-    BuildContext context,
-    covariant MeasureSizeRenderObject renderObject,
-  ) {
-    renderObject.onChange = onChange;
-  }
-}
-
-class MusicVisualizer extends StatelessWidget {
-  final bool isPlaying;
-  final Color color;
-  const MusicVisualizer({
-    super.key,
-    required this.isPlaying,
-    required this.color,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    return SizedBox(
-      width: 30.w,
-      height: 25.h,
-      child: Row(
-        mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-        children: List.generate(
-          5,
-          (index) =>
-              VisualizerBar(index: index, isPlaying: isPlaying, color: color),
+    if (!_meta!.juzStarts.contains((_number, ayah.numberInSurah))) return tile;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Container(
+          color: context.colors.surfaceContainer,
+          padding: const EdgeInsets.symmetric(vertical: 8),
+          child: Text(
+            'juz_n'.trParams({'n': l10n.number(ayah.juz)}),
+            textAlign: TextAlign.center,
+            style: const TextStyle(fontWeight: FontWeight.w600),
+          ),
         ),
-      ),
+        tile,
+      ],
     );
   }
 }
 
-class VisualizerBar extends StatefulWidget {
-  final int index;
-  final bool isPlaying;
-  final Color color;
-  const VisualizerBar({
-    super.key,
-    required this.index,
-    required this.isPlaying,
-    required this.color,
-  });
+class _JumpDialog extends StatefulWidget {
+  const _JumpDialog({required this.count});
+
+  final int count;
 
   @override
-  State<VisualizerBar> createState() => _VisualizerBarState();
+  State<_JumpDialog> createState() => _JumpDialogState();
 }
 
-class _VisualizerBarState extends State<VisualizerBar>
-    with SingleTickerProviderStateMixin {
-  late AnimationController _controller;
-  late Animation<double> _animation;
+class _JumpDialogState extends State<_JumpDialog> {
+  final _input = TextEditingController();
 
   @override
-  void initState() {
-    super.initState();
-    _controller = AnimationController(
-      duration: Duration(milliseconds: 400 + (widget.index * 150)),
-      vsync: this,
-    );
-    _animation = Tween<double>(
-      begin: 2,
-      end: 18,
-    ).animate(CurvedAnimation(parent: _controller, curve: Curves.easeInOut));
+  void dispose() {
+    _input.dispose();
+    super.dispose();
   }
 
-  /// Animates only while playing and when motion is allowed.
-  void _sync() {
-    if (widget.isPlaying && !MediaQuery.disableAnimationsOf(context)) {
-      if (!_controller.isAnimating) _controller.repeat(reverse: true);
-    } else {
-      _controller.stop();
+  void _submit() {
+    // Accepts Bangla and Arabic digits too.
+    final value = int.tryParse(
+      Formatters.digits(_input.text.trim(), DigitStyle.latin),
+    );
+    if (value != null && value >= 1 && value <= widget.count) {
+      Navigator.pop(context, value);
     }
   }
 
   @override
-  void didChangeDependencies() {
-    super.didChangeDependencies();
-    _sync();
-  }
-
-  @override
-  void didUpdateWidget(VisualizerBar oldWidget) {
-    super.didUpdateWidget(oldWidget);
-    _sync();
-  }
-
-  @override
-  void dispose() {
-    _controller.dispose();
-    super.dispose();
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    return AnimatedBuilder(
-      animation: _animation,
-      builder: (context, child) {
-        return Container(
-          width: 3.w,
-          height: widget.isPlaying ? _animation.value.h : 5.h,
-          decoration: BoxDecoration(
-            color: widget.color,
-            borderRadius: BorderRadius.circular(5),
-          ),
-        );
-      },
-    );
-  }
+  Widget build(BuildContext context) => AlertDialog(
+    scrollable: true,
+    title: Text('jump_to_ayah'.tr),
+    content: TextField(
+      controller: _input,
+      autofocus: true,
+      keyboardType: TextInputType.number,
+      onSubmitted: (_) => _submit(),
+      decoration: InputDecoration(
+        labelText: 'ayah_range'.trParams({'count': l10n.number(widget.count)}),
+      ),
+    ),
+    actions: [
+      TextButton(
+        onPressed: () => Navigator.pop(context),
+        child: Text('cancel'.tr),
+      ),
+      FilledButton(onPressed: _submit, child: Text('go'.tr)),
+    ],
+  );
 }

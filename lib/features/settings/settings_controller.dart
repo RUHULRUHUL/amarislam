@@ -17,6 +17,25 @@ class SettingsController extends GetxController {
   late final boldText = _prefs.boldText.obs;
   late final reduceMotion = _prefs.reduceMotion.obs;
 
+  late final lineSpacing = _prefs.lineSpacing.obs;
+  late final keepAudio = _prefs.keepAudio.obs;
+  late final audioCacheMb = _prefs.audioCacheMb.obs;
+
+  Future<void> setLineSpacing(double v) async {
+    lineSpacing.value = v;
+    await _prefs.setLineSpacing(v);
+  }
+
+  Future<void> setKeepAudio(bool v) async {
+    keepAudio.value = v;
+    await _prefs.setKeepAudio(v);
+  }
+
+  Future<void> setAudioCacheMb(int v) async {
+    audioCacheMb.value = v;
+    await _prefs.setAudioCacheMb(v);
+  }
+
   Future<void> setTextScale(double v) async {
     textScale.value = v;
     await _prefs.setTextScale(v);

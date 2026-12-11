@@ -21,9 +21,16 @@ class Preferences {
   static const _boldText = 'boldText';
   static const _reduceMotion = 'reduceMotion';
   static const _onboarded = 'onboardingDone';
+  static const _lineSpacing = 'lineSpacing';
+  static const _keepAudio = 'keepAudio';
+  static const _audioCacheMb = 'audioCacheMb';
+  static const _playbackSpeed = 'playbackSpeed';
 
   static const minScale = 0.85;
   static const maxScale = 1.6;
+  static const minLineSpacing = 1.4;
+  static const maxLineSpacing = 2.6;
+  static const audioCacheSizes = [100, 200, 500];
 
   final Box<dynamic> box;
 
@@ -81,6 +88,34 @@ class Preferences {
 
   bool get reduceMotion => _bool(_reduceMotion, false);
   Future<void> setReduceMotion(bool v) => box.put(_reduceMotion, v);
+
+  /// Line height of the Quran text, as a multiple of the font size.
+  double get lineSpacing {
+    final stored = box.get(_lineSpacing);
+    return stored is num
+        ? stored.toDouble().clamp(minLineSpacing, maxLineSpacing)
+        : 1.8;
+  }
+
+  Future<void> setLineSpacing(double v) => box.put(_lineSpacing, v);
+
+  /// Whether played recitation is saved for offline listening.
+  bool get keepAudio => _bool(_keepAudio, true);
+  Future<void> setKeepAudio(bool v) => box.put(_keepAudio, v);
+
+  int get audioCacheMb {
+    final stored = box.get(_audioCacheMb);
+    return audioCacheSizes.contains(stored) ? stored as int : 200;
+  }
+
+  Future<void> setAudioCacheMb(int v) => box.put(_audioCacheMb, v);
+
+  double get playbackSpeed {
+    final stored = box.get(_playbackSpeed);
+    return stored is num ? stored.toDouble().clamp(0.5, 2) : 1;
+  }
+
+  Future<void> setPlaybackSpeed(double v) => box.put(_playbackSpeed, v);
 
   bool get onboardingDone => _bool(_onboarded, false);
   Future<void> setOnboardingDone() => box.put(_onboarded, true);

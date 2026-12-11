@@ -16,6 +16,8 @@ import 'package:amarislam/features/profile/profile_screen.dart';
 import 'package:amarislam/features/qibla/qibla_screen.dart';
 import 'package:amarislam/features/quran/models/surah_model.dart';
 import 'package:amarislam/features/quran/quran_screen.dart';
+import 'package:amarislam/features/quran/quran_search_screen.dart';
+import 'package:amarislam/features/quran/widgets/reading_sheet.dart';
 import 'package:amarislam/features/quran/surah_detail_screen.dart';
 import 'package:amarislam/features/settings/settings_screen.dart';
 import 'package:amarislam/features/tasbih/tasbih_screen.dart';
@@ -58,6 +60,9 @@ final Map<String, Widget Function()> _screens = {
   'home': () => const BottomNavScreen(),
   'quran': () => const QuranScreen(),
   'surah': () => SurahDetailScreen(surah: _surah),
+  'surah at ayah': () => SurahDetailScreen(surah: _surah, initialAyah: 5),
+  'quran search': () => const QuranSearchScreen(),
+  'reading controls': () => const Scaffold(body: ReadingSheet()),
   'explore': () => const ExploreScreen(),
   'learn': () => const LearnScreen(),
   'more': () => const MoreScreen(),

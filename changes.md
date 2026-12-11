@@ -20,7 +20,7 @@ Newest entry goes at the top of the log. Read this file before starting any work
 | 0 | Existing project audit | Done 2026-12-11, committed `ff6b3e3` |
 | 1 | App foundation | Built and tested on phone 2026-12-11. Open: commit, first CI run, tab names (D1) |
 | 2 | Localization, theme, settings shell (Gate G2) | Built and tested on phone 2026-12-11. Open: emulator run, CI, privacy policy URL |
-| 3 | Quran reader and audio | Not started |
+| 3 | Quran reader and audio | Built and tested on phone 2026-12-11. Open: emulator run, CI result, phone-call interruption and headphone unplug |
 | 4 | Local learning content | Not started |
 | 5 | Prayer times, Qibla, Hijri, Ramadan | Not started |
 | 6 | Tools and learning games | Not started |
@@ -43,7 +43,7 @@ Newest entry goes at the top of the log. Read this file before starting any work
 
 ## Known issues (found by reading the code; not fixed yet)
 
-- (open) `assets/json/quran.json` holds only surah 1 (7 ayahs) and surah 2 (5 ayahs). `surahs.json` lists all 114 (6236 ayahs). The plan assumes full local data.
+- (fixed, Phase 3) The app had only 12 ayahs. All 6236 are now in `assets/quran/`.
 - (fixed 2026-12-11) `lib/main.dart` called `HiveHelper().init()` without `await`.
 - (fixed 2026-12-11) Main `AndroidManifest.xml` had no `INTERNET` permission.
 - (open) Release build is signed with the debug key.
@@ -52,11 +52,33 @@ Newest entry goes at the top of the log. Read this file before starting any work
 - (fixed, Phase 1) Unused `go_router`, `flutter_riverpod`, `easy_localization` removed; `path_provider` declared.
 - (fixed, Phase 2) Two colour files and two image-constant files merged away.
 - (open) Leftover QR-app storage models.
+- (open) Recitation: Al Quran Cloud allows personal and educational use, and a reciter may ask a commercial product to remove their audio. Revisit before adding ads or payments.
 - (open) Privacy policy link is a placeholder (`lib/core/constants/app_info.dart`).
 - (open) Bangla and Arabic interface text needs review by a native speaker.
 - (open) `cached_network_image`, `flutter_svg` and `shimmer` look unused in `pubspec.yaml`.
 
 ## Log
+
+### 2026-12-11 — Phase 3: full check before commit (owner asked to test, commit and push)
+- Fixed: when a verse could not load (offline), the player silently skipped to a later verse. It now stays, closes and shows an error. `just_audio` 0.9.46 → 0.10.6, which no longer skips by itself.
+- Fixed: leaving a surah while audio was still loading could show a false error.
+- Fixed: clearing the search box during the first search left the spinner running.
+- Fixed: references typed in Bangla or Arabic digits (`২:২৫৫`) found nothing.
+- Checks: `dart format`, `flutter analyze` (0 issues), 233 tests pass; prod release build.
+- Phone: surah search by name and number; reading controls (size, spacing, translation off, restored); seek, previous, next, surah repeat; background play with pause, play, next, previous and stop from system controls; uncached verse offline shows the error and cached verse plays; daily goal set, kept after restart, removed.
+
+### 2026-12-11 — Phase 3: Quran reader and audio (approved by owner)
+- Full Quran offline: Arabic from Tanzil (Uthmani 1.1, CC BY 3.0), Bangla (Rowwad Center 1.1.4) and English (Saheeh International 1.1.2) from QuranEnc, copied unchanged with footnotes. One file per surah in `assets/quran/`, built by `tool/build_quran_data.py`. Old `assets/json/quran.json` deleted. Owner chose these sources.
+- Reader: translation toggles, Juz list and dividers, go to ayah, Arabic size, line spacing, footnotes, resume, bookmarks, favourite surahs, reading progress, optional daily goal.
+- Search: surah names, `2:255` references, Arabic with or without diacritics, Bangla and English text.
+- Audio: play, pause, seek, previous, next, repeat ayah or surah, speed, current-ayah highlight, background playback with media notification. New packages: `just_audio_background`, `audio_session`, `scrollable_positioned_list`.
+- Recitation cache is user-controlled (owner's choice): on by default, 100/200/500 MB limit, oldest removed first, delete button.
+- Share or copy an ayah as plain text with reference and sources. "Quran sources" screen under Settings → About.
+- Android: foreground-service and wake-lock permissions, audio service, cleartext traffic allowed for `127.0.0.1` only (the caching proxy).
+- Fixed while testing: leaving a surah within 2 seconds of scrolling lost the position; putting the app away overwrote "Mark as last read".
+- Checks: `dart format`, `flutter analyze` (0 issues), 232 tests pass; prod release build passes.
+- Phone (Infinix X6885, upgrade install): last read kept; long surah; position restored after force stop; audio in background with notification and remote pause; next, repeat ayah, speed, rotation; leaving the surah stops audio; text and cached audio in airplane mode; bookmark and favourite kept across restart; Juz; reference and English search; share sheet; sources and cache delete. No errors in logcat. Screenshots in `docs/phase3/screenshots/`.
+- Not done: emulator run, CI, phone-call interruption, headphone unplug, frame-timing measurement, TalkBack by hand. Arabic search, seek, previous, surah repeat, reading controls and daily goal were checked by tests only or not exercised by hand.
 
 ### 2026-12-11 — Phase 2: localization, theme, settings shell (approved by owner)
 - Interface in Bangla, English and Arabic (right to left). Language, theme and accent change without restart and are saved in Hive (`preferencesBox`).

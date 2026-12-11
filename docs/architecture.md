@@ -46,6 +46,13 @@ Every linkable screen has a named route. Items use path parameters: `/quran/:sur
 
 Boxes: `settingsBox`, `bookmarkBox`, `hadithBookmarkBox`, `miscBox`, `cacheBox`, `progressBox`, `syncMetaBox`, `preferencesBox`, `historyBox` (legacy). Schema changes are a new entry in `HiveHelper.migrations`; never edit a shipped one.
 
+## Quran
+
+- Data: `assets/quran/<surah>.json` and `meta.json` (Juz starts, sources). Never edit by hand; rebuild with `python -I tool/build_quran_data.py <download folder> <repo root>`, which also rewrites the integrity fixture.
+- `QuranRepository` parses one surah at a time. The search index is built on first search in a background isolate.
+- `ReadingStore` holds last read (`miscBox`), bookmarks (`bookmarkBox`, key `surah_ayah`), favourites, progress and daily goal (`progressBox`).
+- `QuranAudio` is the one player. A surah screen stops recitation when it closes. `AudioCache` keeps played files in the app support folder and removes the oldest past the user's limit.
+
 ## Build flavors
 
 | Flavor | applicationId | Command |

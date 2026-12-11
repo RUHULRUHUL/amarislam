@@ -7,6 +7,9 @@ import 'package:amarislam/app/bindings.dart';
 import 'package:amarislam/core/connectivity_service.dart';
 import 'package:amarislam/features/home/home_controller.dart';
 import 'package:amarislam/features/profile/profile_controller.dart';
+import 'package:amarislam/features/quran/audio/audio_cache.dart';
+import 'package:amarislam/features/quran/models/bookmark_model.dart';
+import 'package:amarislam/features/quran/reading_store.dart';
 import 'package:amarislam/features/qibla/qibla_controller.dart';
 import 'package:amarislam/localization/app_language.dart';
 import 'package:amarislam/storage/hive_helper.dart';
@@ -23,7 +26,9 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 const _assets = [
   'assets/json/surahs.json',
-  'assets/json/quran.json',
+  'assets/quran/meta.json',
+  'assets/quran/1.json',
+  'assets/quran/2.json',
   'assets/json/hadith_books.json',
   'assets/json/useful_hadiths.json',
 ];
@@ -113,6 +118,7 @@ Future<Preferences> pumpScreen(
   addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
 
   late Preferences prefs;
+  late ReadingStore store;
   await tester.runAsync(() async {
     // In memory, so writes made by the widgets finish inside the test.
     prefs = Preferences(
@@ -120,6 +126,16 @@ Future<Preferences> pumpScreen(
     );
     await prefs.setLanguage(language);
     await prefs.setThemeMode(theme);
+    final n = _boxCount++;
+    store = ReadingStore(
+      progress: await Hive.openBox('progress$n', bytes: Uint8List(0)),
+      misc: await Hive.openBox('misc$n', bytes: Uint8List(0)),
+      bookmarks: await Hive.openBox<Bookmark>(
+        'bookmarks$n',
+        bytes: Uint8List(0),
+      ),
+      clock: () => DateTime(2026, 12, 11, 10, 30),
+    );
     for (final asset in _assets) {
       await rootBundle.loadString(asset);
     }
@@ -128,6 +144,10 @@ Future<Preferences> pumpScreen(
   Get.reset();
   Get.locale = language.locale;
   DependencyInjection.registerSettings(prefs);
+  DependencyInjection.registerQuran(
+    store: store,
+    cache: AudioCache(() async => Directory('${_dir.path}/recitation')),
+  );
   Get.put(
     ConnectivityService(
       changes: network ?? const Stream.empty(),

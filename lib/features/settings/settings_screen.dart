@@ -3,6 +3,7 @@ import 'dart:io';
 import 'package:amarislam/app/routes.dart';
 import 'package:amarislam/core/constants/app_info.dart';
 import 'package:amarislam/features/profile/profile_controller.dart';
+import 'package:amarislam/features/settings/quran_settings.dart';
 import 'package:amarislam/features/settings/settings_controller.dart';
 import 'package:amarislam/localization/app_language.dart';
 import 'package:amarislam/localization/locale_controller.dart';
@@ -118,6 +119,7 @@ class SettingsScreen extends StatelessWidget {
               ),
             ),
           ]),
+          _Section('audio_storage'.tr, const [AudioStorageTiles()]),
           _Section('accessibility'.tr, [
             Obx(
               () => SwitchListTile(
@@ -167,6 +169,11 @@ class SettingsScreen extends StatelessWidget {
               Icons.info_outline_rounded,
               'about'.tr,
               () => _showAbout(context),
+            ),
+            _LinkTile(
+              Icons.menu_book_outlined,
+              'quran_sources'.tr,
+              () => showQuranSources(context),
             ),
             _LinkTile(
               Icons.policy_outlined,

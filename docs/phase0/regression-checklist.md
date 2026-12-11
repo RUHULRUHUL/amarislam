@@ -53,3 +53,26 @@ Phase 2 steps:
 | 24 | Settings → Theme / Accent | Changes at once | Pass |
 | 25 | Force stop, reopen | Same language, theme and accent | Pass |
 | 26 | Upgrade over the old app | Name, photo, dark theme and last read kept | Pass |
+
+## After Phase 3 (2026-12-11, phone)
+
+Step 3 of the release command now builds `app-prod-release.apk`.
+
+- Pass: 1, 8, 9, 11, 13, 22.
+- Pass: 10, 12.
+
+Phase 3 steps:
+
+| # | Step | Expected | Result |
+|---|---|---|---|
+| 27 | Scroll a long surah, force stop, Continue | Same ayah | Pass |
+| 28 | Play, press Home | Audio continues, media notification | Pass |
+| 29 | Next, repeat ayah, speed, rotate | Work while playing | Pass |
+| 30 | Leave the surah | Audio stops | Pass |
+| 31 | Airplane mode, replay a played ayah | Plays | Pass |
+| 32 | Bookmark and favourite, restart | Listed under Saved | Pass |
+| 33 | Search `2:255` and an English word | Results open the ayah | Pass |
+| 34 | Ayah menu → Share | System share sheet | Pass |
+| 35 | Settings → delete saved audio | Usage returns to 0 MB | Pass |
+| 36 | Phone call during playback; unplug headphones | Pauses | Not run |
+| 37 | Offline, play a verse never played before | Error message, no skip to another verse | Pass |

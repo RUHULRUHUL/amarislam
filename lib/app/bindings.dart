@@ -1,4 +1,11 @@
+import 'dart:io';
+
 import 'package:amarislam/core/connectivity_service.dart';
+import 'package:amarislam/features/quran/audio/audio_cache.dart';
+import 'package:amarislam/features/quran/audio/quran_audio.dart';
+import 'package:amarislam/features/quran/quran_repository.dart';
+import 'package:amarislam/features/quran/reading_store.dart';
+import 'package:path_provider/path_provider.dart';
 import 'package:amarislam/features/home/home_controller.dart';
 import 'package:amarislam/features/profile/profile_controller.dart';
 import 'package:amarislam/features/quran/quran_controller.dart';
@@ -15,9 +22,32 @@ class DependencyInjection extends Bindings {
     registerSettings(HiveHelper().preferences);
     Get.put(ConnectivityService(), permanent: true);
     Get.put(ProfileController(), permanent: true);
+    final hive = HiveHelper();
+    registerQuran(
+      store: ReadingStore(
+        progress: hive.progressBox,
+        misc: hive.miscBox,
+        bookmarks: hive.bookmarkBox,
+      ),
+      cache: AudioCache(
+        () async => Directory(
+          '${(await getApplicationSupportDirectory()).path}/recitation',
+        ),
+      ),
+    );
     // fenix: recreate after GetX disposes them along with a route.
     Get.lazyPut(() => HomeController(), fenix: true);
     Get.lazyPut(() => QuranController(), fenix: true);
+  }
+
+  /// Quran text, reading data and audio. Call after [registerSettings].
+  static void registerQuran({
+    required ReadingStore store,
+    required AudioCache cache,
+  }) {
+    Get.put(QuranRepository(), permanent: true);
+    Get.put(store, permanent: true);
+    Get.put(QuranAudio(Get.find<Preferences>(), cache), permanent: true);
   }
 
   /// Language, theme and settings. Needed before the first frame.

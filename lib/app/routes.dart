@@ -8,6 +8,7 @@ import 'package:amarislam/features/profile/enter_name_screen.dart';
 import 'package:amarislam/features/profile/profile_screen.dart';
 import 'package:amarislam/features/qibla/qibla_screen.dart';
 import 'package:amarislam/features/quran/quran_screen.dart';
+import 'package:amarislam/features/quran/quran_search_screen.dart';
 import 'package:amarislam/features/settings/settings_screen.dart';
 import 'package:amarislam/features/splash/splash_screen.dart';
 import 'package:amarislam/features/tasbih/tasbih_screen.dart';
@@ -30,7 +31,10 @@ class Routes {
   static const String hadithCategory = '/hadith/category/:categoryId';
   static const String notFound = '/coming-soon';
 
-  static String surahPath(int number) => '/quran/$number';
+  static const String quranSearch = '/quran-search';
+
+  static String surahPath(int number, {int? ayah}) =>
+      ayah == null ? '/quran/$number' : '/quran/$number?ayah=$ayah';
   static String hadithCategoryPath(String id) => '/hadith/category/$id';
 
   static final GetPage<dynamic> unknown = GetPage(
@@ -50,6 +54,12 @@ class Routes {
     GetPage(name: hadithScreen, page: () => const HadithScreen()),
     GetPage(name: quranScreen, page: () => const QuranScreen()),
     GetPage(name: surah, page: () => const SurahRouteScreen()),
+    GetPage(
+      name: quranSearch,
+      page: () => QuranSearchScreen(
+        initialQuery: Get.arguments is String ? Get.arguments as String : '',
+      ),
+    ),
     GetPage(
       name: hadithCategory,
       page: () => const HadithCategoryRouteScreen(),

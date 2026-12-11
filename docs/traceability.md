@@ -31,3 +31,36 @@ Plan requirement, where it is built, and how it is checked. "Phone" means the re
 | `dart format`, `flutter analyze`, `flutter test` clean | Pass |
 | Release build smoke test on a physical device | Pass |
 | Release build smoke test on an emulator | **Not run** (owner asked for phone only) |
+
+## Phase 3 — Quran reader and audio
+
+Phone screenshots in `docs/phase3/screenshots/`.
+
+| # | Requirement | Code | Automated check | Phone |
+|---|---|---|---|---|
+| W1 | 114-surah data behind a repository | `quran_repository.dart`, `assets/quran/` | `arabic_integrity_test`, `quran_test` | 02, 14 (offline) |
+| W2 | Surah list and detail, toggles, ayah and Juz navigation | `quran_screen.dart`, `surah_detail_screen.dart` | `golden_test`, `layout_test`, `quran_test` | 01, 15, 21, 22; translation toggle pass |
+| W3 | Play, pause, seek, previous/next, repeat, speed, highlight | `audio/quran_audio.dart`, `widgets/player_bar.dart` | `quran_test` (repeat cycle) | Pass, including seek, previous and surah repeat |
+| W4 | Audio lifecycle: dispose, focus, interruptions, unplug | `audio/`, `main.dart` (audio session) | — | Exit stops audio, rotation (12). **Call and unplug not run** |
+| W5 | Background playback with media notification | `main.dart`, `AndroidManifest.xml` | — | Pass |
+| W6 | Last read and resume; bookmarks and favourites | `reading_store.dart` | `quran_test`, `reader_test` | 06, 07, 18, 19 |
+| W7 | Search names, text, translations; Arabic without diacritics | `quran_search.dart` | `quran_test` | 23, 24. Arabic: tests only |
+| W8 | Font size, line spacing, translation visibility, theme | `widgets/reading_sheet.dart` | `layout_test` | Size, spacing, translation toggle: pass |
+| W9 | Reading progress and daily goal | `reading_store.dart`, `widgets/reading_cards.dart` | `quran_test` | 04 (count, progress bar); goal set and kept after restart |
+| W10 | User-controlled audio cache, size limit, LRU | `audio/audio_cache.dart`, `settings/quran_settings.dart` | `quran_test` | 16 (offline replay), 30, 31 |
+| W11 | Share ayah as text with reference, Arabic unaltered | `ayah_share.dart` | `quran_test` | Share sheet opened, nothing sent |
+| T1 | Integrity hashes and counts | — | `arabic_integrity_test` | — |
+| T2 | Resume after force stop | — | `reader_test`, `quran_test` | 07 |
+| T3 | Goldens in three languages | — | `golden_test` | — |
+
+## Definition of done, Phase 3
+
+| Condition | Result |
+|---|---|
+| 114 surahs verified | Pass (tests against Tanzil digests) |
+| Audio lifecycle works | Background, rotation, exit: pass. Call and unplug: **not run** |
+| Bookmarks and last read persist | Pass (tests, phone) |
+| Text content opens offline | Pass (phone) |
+| `dart format`, `flutter analyze`, `flutter test` clean | Pass |
+| Release build smoke test on a physical device | Pass |
+| Release build smoke test on an emulator | **Not run** |
