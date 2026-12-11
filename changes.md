@@ -21,7 +21,7 @@ Newest entry goes at the top of the log. Read this file before starting any work
 | 1 | App foundation | Built and tested on phone 2026-12-11. Open: commit, first CI run, tab names (D1) |
 | 2 | Localization, theme, settings shell (Gate G2) | Built and tested on phone 2026-12-11. Open: emulator run, CI, privacy policy URL |
 | 3 | Quran reader and audio | Built and tested on phone 2026-12-11. Open: emulator run, CI result, phone-call interruption and headphone unplug |
-| 4 | Local learning content | In progress: framework, Duas, Kalimas, 99 Names, Salah, Wudu, Ghusl, Hajj, Umrah, Manners, Daily Quotes and Zikir built and tested on phone (all content pending review). Open: emulator run, CI result, reviewer, remaining modules |
+| 4 | Local learning content | **Done** (owner decision 2026-12-12): Duas, Kalimas, 99 Names, Salah, Wudu, Ghusl, Hajj and Umrah, Manners, Daily Quotes, Zikir. Stories and food skipped by the owner. Published on cited references without scholar review (see log). Open: emulator run, CI result |
 | 5 | Prayer times, Qibla, Hijri, Ramadan | Not started |
 | 6 | Tools and learning games | Not started |
 | 7 | Firebase project and security | Not started |
@@ -58,6 +58,18 @@ Newest entry goes at the top of the log. Read this file before starting any work
 - (open) `cached_network_image`, `flutter_svg` and `shimmer` look unused in `pubspec.yaml`.
 
 ## Log
+
+### 2026-12-12 — Phase 4 closed; content published without scholar review (owner decision)
+- The owner decided that Phase 4 is done and that scholar review is not needed as long as each page properly states its references.
+- All 297 items are now `approved`, with the reviewer field reading "Owner decision 2026-12-12: published on the cited references, no scholar review". No person is named as reviewer. Release builds now include the content and no longer show the "Draft" notice.
+- What still protects readers: every page lists its references (hadith number, grade and book, Quran verse, or Wikipedia revision), shows the source and licence line, and has a "Report a content issue" button. Guide pages say what they follow and label known differences.
+- Plan deviation, recorded: the plan asked for reviewed content and approved status per item. This is now an owner-accepted risk. The step text, pronunciations and meanings written for this app (Salah, Wudu, Ghusl, Hajj, Zikir) were never checked by a scholar. A reviewer can still be added later by editing `content/` and running `tool/build_content.py --publish .`; a text change resets an item to pending.
+- Tests: three tests that assumed release builds were empty now use a draft copy of the content (`contentAsDrafts`) to test the draft rules. 305 tests pass, analyze clean.
+- Normal release build (no draft switch): 297 approved items bundled, each with a reference, none in the draft folder. Installed on the phone: Salah list and a page with differences and references, Zikir; no errors in logcat.
+
+### 2026-12-12 — Phase 4: stories and food skipped (owner decision)
+- The owner chose to skip the Stories and Food modules. They are not built and not planned for this phase.
+- Everything else in the Phase 4 list is built. The phase is not marked complete: all content is still pending scholar review, and the emulator run and CI result are still open.
 
 ### 2026-12-12 — Phase 4, part 5: Zikir library; Home saying card removed (requested by owner)
 - **Removed** the "Saying of the day" card from Home to keep the screen short. Daily Quotes stay in the Learn tab. Home goldens restored to the earlier version.

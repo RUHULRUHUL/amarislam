@@ -15,6 +15,7 @@
 | Hajj and Umrah text | `content/hajj.json`, from `tool/guides.json` | Written for this app from Quran, HadeethEnc and English Wikipedia (revision links per page) | Our text; HadeethEnc terms; Wikipedia CC BY-SA 4.0 | **Scholar review**; add the Hanafi fard/wajib list from an approved source |
 | Manners, Daily Quotes | `content/manners.json`, `content/quotes.json` | HadeethEnc.com (sahih/hasan only) | Republished unchanged, source named | Scholar review |
 | Zikir library | `content/zikir.json`, from `tool/guides.json` | Written for this app from HadeethEnc hadiths | Our text; quoted hadith Arabic under HadeethEnc terms | Scholar review |
+| *Review status (all rows above)* | | | | Approved by owner decision on 2026-12-12 without scholar review; reviewer field records this |
 | Prayer position figures | drawn in `features/content/prayer_pose.dart` | Made for this app | – | Reviewer to confirm the postures |
 | Surah metadata | `assets/json/surahs.json` | Unknown | Unknown | Confirm |
 | Hadith texts (22) | `assets/json/useful_hadiths.json` | References given per item | Translation licence unknown; no grade field | Scholar review |

@@ -72,5 +72,2896 @@
    "retrieved": "2026-12-11"
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "quran-2-127",
+   "category": "quran",
+   "source": "quran",
+   "title": {
+    "en": "Acceptance of our deeds",
+    "bn": "আমল কবুলের দোয়া",
+    "ar": "طلب قبول العمل"
+   },
+   "quran": {
+    "surah": 2,
+    "from": 127,
+    "to": 127
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Quran 2:127 (Al-Baqarah)",
+      "bn": "কুরআন 2:127",
+      "ar": "القرآن 2:127"
+     },
+     "url": "https://quran.com/2/127"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "quran-2-201",
+   "category": "quran",
+   "source": "quran",
+   "title": {
+    "en": "Good in this life and the next",
+    "bn": "দুনিয়া ও আখিরাতের কল্যাণ",
+    "ar": "خير الدنيا والآخرة"
+   },
+   "quran": {
+    "surah": 2,
+    "from": 201,
+    "to": 201
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Quran 2:201 (Al-Baqarah)",
+      "bn": "কুরআন 2:201",
+      "ar": "القرآن 2:201"
+     },
+     "url": "https://quran.com/2/201"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "quran-2-286",
+   "category": "quran",
+   "source": "quran",
+   "title": {
+    "en": "Not to be burdened beyond strength",
+    "bn": "সাধ্যাতীত বোঝা না চাপানোর দোয়া",
+    "ar": "رفع الحرج"
+   },
+   "quran": {
+    "surah": 2,
+    "from": 286,
+    "to": 286
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Quran 2:286 (Al-Baqarah)",
+      "bn": "কুরআন 2:286",
+      "ar": "القرآن 2:286"
+     },
+     "url": "https://quran.com/2/286"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "quran-3-8",
+   "category": "quran",
+   "source": "quran",
+   "title": {
+    "en": "A heart that stays guided",
+    "bn": "হিদায়াতে অটল থাকার দোয়া",
+    "ar": "الثبات على الهداية"
+   },
+   "quran": {
+    "surah": 3,
+    "from": 8,
+    "to": 8
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Quran 3:8 (Ali 'Imran)",
+      "bn": "কুরআন 3:8",
+      "ar": "القرآن 3:8"
+     },
+     "url": "https://quran.com/3/8"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "quran-3-16",
+   "category": "quran",
+   "source": "quran",
+   "title": {
+    "en": "Forgiveness and safety from the Fire",
+    "bn": "ক্ষমা ও জাহান্নাম থেকে মুক্তি",
+    "ar": "المغفرة والوقاية من النار"
+   },
+   "quran": {
+    "surah": 3,
+    "from": 16,
+    "to": 16
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Quran 3:16 (Ali 'Imran)",
+      "bn": "কুরআন 3:16",
+      "ar": "القرآن 3:16"
+     },
+     "url": "https://quran.com/3/16"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "quran-7-23",
+   "category": "quran",
+   "source": "quran",
+   "title": {
+    "en": "Repentance of Adam",
+    "bn": "আদম (আ.)-এর তওবা",
+    "ar": "توبة آدم عليه السلام"
+   },
+   "quran": {
+    "surah": 7,
+    "from": 23,
+    "to": 23
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Quran 7:23 (Al-A'raf)",
+      "bn": "কুরআন 7:23",
+      "ar": "القرآن 7:23"
+     },
+     "url": "https://quran.com/7/23"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "quran-14-40",
+   "category": "quran",
+   "source": "quran",
+   "title": {
+    "en": "Prayer for oneself and parents",
+    "bn": "নিজের ও পিতামাতার জন্য দোয়া",
+    "ar": "الدعاء للنفس والوالدين"
+   },
+   "quran": {
+    "surah": 14,
+    "from": 40,
+    "to": 41
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Quran 14:40-41 (Ibrahim)",
+      "bn": "কুরআন 14:40-41",
+      "ar": "القرآن 14:40-41"
+     },
+     "url": "https://quran.com/14/40"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "quran-17-24",
+   "category": "quran",
+   "source": "quran",
+   "title": {
+    "en": "Mercy for parents",
+    "bn": "পিতামাতার প্রতি রহমতের দোয়া",
+    "ar": "الرحمة للوالدين"
+   },
+   "quran": {
+    "surah": 17,
+    "from": 24,
+    "to": 24
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Quran 17:24 (Al-Isra)",
+      "bn": "কুরআন 17:24",
+      "ar": "القرآن 17:24"
+     },
+     "url": "https://quran.com/17/24"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "quran-18-10",
+   "category": "quran",
+   "source": "quran",
+   "title": {
+    "en": "Mercy and right guidance",
+    "bn": "রহমত ও সঠিক পথের দোয়া",
+    "ar": "الرحمة والرشد"
+   },
+   "quran": {
+    "surah": 18,
+    "from": 10,
+    "to": 10
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Quran 18:10 (Al-Kahf)",
+      "bn": "কুরআন 18:10",
+      "ar": "القرآن 18:10"
+     },
+     "url": "https://quran.com/18/10"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "quran-20-25",
+   "category": "quran",
+   "source": "quran",
+   "title": {
+    "en": "Ease and clear speech",
+    "bn": "কাজ সহজ ও কথা স্পষ্ট করার দোয়া",
+    "ar": "تيسير الأمر"
+   },
+   "quran": {
+    "surah": 20,
+    "from": 25,
+    "to": 28
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Quran 20:25-28 (Ta-Ha)",
+      "bn": "কুরআন 20:25-28",
+      "ar": "القرآن 20:25-28"
+     },
+     "url": "https://quran.com/20/25"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "quran-20-114",
+   "category": "quran",
+   "source": "quran",
+   "title": {
+    "en": "More knowledge",
+    "bn": "জ্ঞান বৃদ্ধির দোয়া",
+    "ar": "زيادة العلم"
+   },
+   "quran": {
+    "surah": 20,
+    "from": 114,
+    "to": 114
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Quran 20:114 (Ta-Ha)",
+      "bn": "কুরআন 20:114",
+      "ar": "القرآن 20:114"
+     },
+     "url": "https://quran.com/20/114"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "quran-21-87",
+   "category": "quran",
+   "source": "quran",
+   "title": {
+    "en": "Dua of Yunus in distress",
+    "bn": "বিপদে ইউনুস (আ.)-এর দোয়া",
+    "ar": "دعاء يونس عليه السلام"
+   },
+   "quran": {
+    "surah": 21,
+    "from": 87,
+    "to": 87
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Quran 21:87 (Al-Anbiya)",
+      "bn": "কুরআন 21:87",
+      "ar": "القرآن 21:87"
+     },
+     "url": "https://quran.com/21/87"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "quran-23-118",
+   "category": "quran",
+   "source": "quran",
+   "title": {
+    "en": "Forgiveness and mercy",
+    "bn": "ক্ষমা ও রহমতের দোয়া",
+    "ar": "المغفرة والرحمة"
+   },
+   "quran": {
+    "surah": 23,
+    "from": 118,
+    "to": 118
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Quran 23:118 (Al-Mu'minun)",
+      "bn": "কুরআন 23:118",
+      "ar": "القرآن 23:118"
+     },
+     "url": "https://quran.com/23/118"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "quran-25-74",
+   "category": "quran",
+   "source": "quran",
+   "title": {
+    "en": "A family that brings joy",
+    "bn": "চোখ জুড়ানো পরিবারের দোয়া",
+    "ar": "قرة الأعين"
+   },
+   "quran": {
+    "surah": 25,
+    "from": 74,
+    "to": 74
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Quran 25:74 (Al-Furqan)",
+      "bn": "কুরআন 25:74",
+      "ar": "القرآن 25:74"
+     },
+     "url": "https://quran.com/25/74"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "quran-28-24",
+   "category": "quran",
+   "source": "quran",
+   "title": {
+    "en": "When in need",
+    "bn": "অভাবের সময় দোয়া",
+    "ar": "عند الحاجة"
+   },
+   "quran": {
+    "surah": 28,
+    "from": 24,
+    "to": 24
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Quran 28:24 (Al-Qasas)",
+      "bn": "কুরআন 28:24",
+      "ar": "القرآن 28:24"
+     },
+     "url": "https://quran.com/28/24"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "quran-59-10",
+   "category": "quran",
+   "source": "quran",
+   "title": {
+    "en": "Forgiveness for those before us",
+    "bn": "পূর্ববর্তী মুমিনদের জন্য ক্ষমা",
+    "ar": "الدعاء للسابقين"
+   },
+   "quran": {
+    "surah": 59,
+    "from": 10,
+    "to": 10
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Quran 59:10 (Al-Hashr)",
+      "bn": "কুরআন 59:10",
+      "ar": "القرآن 59:10"
+     },
+     "url": "https://quran.com/59/10"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-6274",
+   "category": "morning_evening",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Whoever recites the last two verses of Sūrat al-Baqarah at a night, they will suffice him",
+    "bn": "“যে ব্যক্তি কোন রাতে সূরাহ বাকারার শেষ দু’টি আয়াত পাঠ করে, সে দুটিই তার জন্য যথেষ্ট।”",
+    "ar": "من قرأ بالآيتين من آخر سورة البقرة في ليلة كفتاه"
+   },
+   "arabic": "عن أبي مسعود رضي الله عنه قال: قال النبي صلى الله عليه وسلم: «مَنْ قَرَأَ بِالْآيَتَيْنِ مِنْ آخِرِ سُورَةِ الْبَقَرَةِ فِي لَيْلَةٍ كَفَتَاهُ».",
+   "text": {
+    "en": "Abu Mas‘ūd (may Allah be pleased with him) reported: The Prophet (may Allah’s peace and blessings be upon him) said: \"Whoever recites the last two verses of Sūrat al-Baqarah at a night, they will suffice him.\"",
+    "bn": "আবূ মাস‘ঊদ রাদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, তিনি বলেন, নবী সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম বলেছেন: “যে ব্যক্তি কোন রাতে সূরাহ বাকারার শেষ দু’টি আয়াত পাঠ করে, সে দুটিই তার জন্য যথেষ্ট।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Agreed upon",
+      "bn": "সহীহ বুখারী ও মুসলিম",
+      "ar": "متفق عليه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/6274"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5490",
+   "category": "morning_evening",
+   "source": "hadeethenc",
+   "title": {
+    "en": "O Allah, by You we have reached the morning, and by You we have reached the evening; by You we live, and by You we die, and to You is the Resurrection",
+    "bn": "“হে আল্লাহ! আপনার অনুগ্রহে আমরা ভোরে উপনীত হই, সন্ধ্যায় উপনীত হই এবং বাঁচি ও মরি। আর আপনার দিকেই আমাদের প্রত্যাবর্তন”",
+    "ar": "اللهم بك أصبحنا، وبك أمسينا، وبك نحيا، وبك نموت، وإليك النشور"
+   },
+   "arabic": "عَنْ أَبِي هُرَيْرَةَ رضي الله عنه عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: أَنَّهُ كَانَ يَقُولُ إِذَا أَصْبَحَ: «اللهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ» وَإِذَا أَمْسَى قَالَ: «بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ» قَالَ: وَمَرَّةً أُخْرَى: «وَإِلَيْكَ الْمَصِيرُ».",
+   "text": {
+    "en": "Abu Hurayrah (may Allah be pleased with him) reported that the Prophet (may Allah's peace and blessings be upon him): Upon reaching the morning, he used to say: \"O Allah, by You we have reached the morning, and by You we have reached the evening; by You we live, and by You we die, and to You is the Resurrection.\" Upon reaching the evening, he would say: \"By You we have reached the evening, and by You we have reached the morning, by You we live, and by You we die, and to You is the resurrection.\" He said: And another time: \"And to You is the final destination.\".",
+    "bn": "আবূ হুরাইরাহ্ রাদিয়াল্লাহু আনহু সূত্রে নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম হতে বর্ণিত: তিনি ভোরে উপনীত হয়ে বলতেন: “হে আল্লাহ! আপনার অনুগ্রহে আমরা ভোরে উপনীত হই, সন্ধ্যায় উপনীত হই এবং বাঁচি ও মরি। আর আপনার দিকেই আমাদের প্রত্যাবর্তন”। আর তিনি যখন সন্ধ্যায় উপনীত হতেন তখন বলতেন: “হে আল্লাহ! আপনারই সাহায্যে আমরা সন্ধ্যায় উপনীত হই এবং সকালে উপনীত হই, আপনার নামেই আমরা বাঁচি ও মরি এবং আপনারই দিকে আমাদের প্রত্যাবর্তন” তিনি বলেন: অন্য বার: \"আপনার দিকেই গন্তব্য।\""
+   },
+   "grade": {
+    "en": "Hasan",
+    "bn": "হাসান",
+    "ar": "حسن"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Abu Dāwūd, At-Tirmidhi, and An-Nasā’i in Al-Kubra and by Ibn Mājah",
+      "bn": "সুনানে আবূ দাউদ, তিরমিযী, নাসায়ী তার সুনানুল কুবরায় ও ইবনে মাজাহ বর্ণনা করেছেন।",
+      "ar": "رواه أبو داود والترمذي والنسائي في الكبرى وابن ماجه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5490"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5503",
+   "category": "morning_evening",
+   "source": "hadeethenc",
+   "title": {
+    "en": "The best way of seeking Allah's forgiveness",
+    "bn": "“সাইয়্যেদুল ইস্তেগফার হচ্ছে,",
+    "ar": "سيد الاستغفار"
+   },
+   "arabic": "عَنْ شَدَّادِ بْنِ أَوْسٍ رَضِيَ اللَّهُ عَنْهُ عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «سَيِّدُ الِاسْتِغْفَارِ أَنْ تَقُولَ: اللَّهُمَّ أَنْتَ رَبِّي لاَ إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ لَكَ بِذَنْبِي فَاغْفِرْ لِي، فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ» قَالَ: «وَمَنْ قَالَهَا مِنَ النَّهَارِ مُوقِنًا بِهَا، فَمَاتَ مِنْ يَوْمِهِ قَبْلَ أَنْ يُمْسِيَ، فَهُوَ مِنْ أَهْلِ الجَنَّةِ، وَمَنْ قَالَهَا مِنَ اللَّيْلِ وَهُوَ مُوقِنٌ بِهَا، فَمَاتَ قَبْلَ أَنْ يُصْبِحَ، فَهُوَ مِنْ أَهْلِ الجَنَّةِ».",
+   "text": {
+    "en": "Shaddād ibn Aws (may Allah be pleased with him) reported from the Prophet (may Allah's peace and blessings be upon him): \"The best way of seeking Allah's forgiveness is to say: 'Allāhumma anta rabbi la ilāha illa ant khalaqtani wa ana ‘abduk wa ana ‘ala ‘ahdika wa wa‘dika mastata‘t a‘ūdhu bika min sharri ma sana‘t abū’u laka bini‘matika ‘alayya wa abū’u bidhanbi faghfir li fa innahu la yaghfiru adh-dhunūba illa ant (O Allah, You are my Lord. You created me, and I am Your slave. I will remain faithful to Your covenant and promise as much as possible. I seek refuge with You from the evil of what I have done. I acknowledge Your favor upon me, and I admit my sin. So, forgive me. Indeed, none can forgive sins but You).'\" He (may Allah's peace and blessings be upon him) added: \"And whoever says this during the day while being certain of its meaning, then he dies before the evening, he will be from the people of Paradise, and whoever says it at night while being certain of its meaning then he dies before the morning, he will be from the people of Paradise.\"",
+    "bn": "শাদ্দাদ ইবনু আওস রদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, তিনি বলেন, নবী সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম বলেছেন: “সাইয়্যেদুল ইস্তেগফার হচ্ছে, তুমি বলবে যে:\nاللَّهُمَّ أَنْتَ رَبِّي لاَ إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ لَكَ بِذَنْبِي فَاغْفِرْ لِي، فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ\nঅর্থ: হে আল্লাহ, আপনিই আমার রব, আপনি ছাড়া কোনো সত্য মাবূদ নেই। আপনিই আমাকে সৃষ্টি করেছেন, আমি আপনার বান্দা, আমি যথাসাধ্য আপনার অঙ্গীকার ও ওয়াদার ওপর আছি, আমি যা করছি তার অনিষ্ট থেকে আপনার নিকট প্রার্থনা করছি। আমি আমার ওপর আপনার নি‘আমত স্বীকার করছি এবং আমি আপনার সামনে আমার পাপ স্বীকার করছি, অতএব আপনি আমাকে ক্ষমা করুন। কারণ, আপনি ব্যতীত কেউ পাপ ক্ষমা করবে না।” \n“তিনি বলেন, যে এই কথাগুলোর প্রতি দৃঢ় আস্থা রেখে দিনের কোনো সময় তা বলে, অতঃপর সেদিন সন্ধার আগেই সে মারা যায়, তাহলে সে জান্নাতবাসী। আর যে তার প্রতি দৃঢ় আস্থা রেখে রাতের কোনো অংশে তা বলে, অতঃপর সকাল হওয়ার আগেই সে মারা যায় তাহলে সে জান্নাতবাসী।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Al-Bukhāri",
+      "bn": "এটি বুখারী বর্ণনা করেছেন।",
+      "ar": "رواه البخاري"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5503"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-6082",
+   "category": "morning_evening",
+   "source": "hadeethenc",
+   "title": {
+    "en": "{Say: \"He is Allah, the One\"} and Al-Mu'awwidhatān (Surat al-Falaq and Surat an-Nās) thrice in the evening and the morning, they will grant you protection from everything",
+    "bn": "সকাল-সন্ধ্যায় কুল হুয়াল্লাহু আহাদ এবং মুআওওয়াযাতায়ন (কুল আউযু বিরাব্বিল ফালাক ও কুল আউযু বিরাব্বিন নাস) তিন বার পাঠ করবে; তবে তা সব কিছুর ক্ষেত্রে তোমার জন্য যথেষ্ট হবে।",
+    "ar": "قل هو الله أحد والمعوذتين حين تمسي وتصبح ثلاث مرات، تكفيك من كل شيء"
+   },
+   "arabic": "عَن عبدِ اللهِ بن خُبَيب رضي الله عنه أنه قال: خَرَجْنَا فِي لَيْلَةٍ مَطِيرَةٍ وَظُلْمَةٍ شَدِيدَةٍ، نَطْلُبُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ؛ يُصَلِّي لَنَا، قَالَ: فَأَدْرَكْتُهُ، فَقَالَ: «قُلْ»، فَلَمْ أَقُلْ شَيْئًا، ثُمَّ قَالَ: «قُلْ»، فَلَمْ أَقُلْ شَيْئًا، قَالَ: «قُلْ»، فَقُلْتُ: مَا أَقُولُ؟ قَالَ: «{قُلْ هُوَ اللهُ أَحَدٌ} وَالْمُعَوِّذَتَيْنِ حِينَ تُمْسِي وَتُصْبِحُ ثَلَاثَ مَرَّاتٍ، تَكْفِيكَ مِنْ كُلِّ شَيْءٍ».",
+   "text": {
+    "en": "‘Abdullah ibn Khubayb (may Allah be pleased with him) reported: We went out on a rainy and extremely dark night looking for the Messenger of Allah (may Allah's peace and blessings be upon him) to lead us in prayer. He said: I caught up with him, and he said: \"Say,\" but I did not say anything. Then, he said: \"Say,\" and again, I said nothing. He said: \"Say.\" I replied: What should I say? He said:  \"{Say: \"He is Allah, the One\"} and Al-Mu'awwidhatān (Surat al-Falaq and Surat an-Nās) thrice in the evening and the morning, they will grant you protection from everything.\"",
+    "bn": "আব্দুল্লাহ ইবন খুবাইব রদিয়াল্লাহু ‘আনহু হতে বর্ণিত, তিনি বলেন: এক বর্ষণমুখর রাতে গভীর অন্ধকারে আমাদের কে সলাত পড়ানোর উদ্দেশ্যে আমারা রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লামকে তালাশ করতে বের হলাম। এক স্থানে গিয়ে আমি তাঁকে পেলাম। তখন তিনি বললেন: “বল”, আমি কিছুই বললাম না। তিনি আবার বললেন: “বল” আমি কিছুই বললাম না। পুনরায় তিনি আমাকে বললেন: “বল”। আমি বললাম: কি বলব? তিনি বললেন: সকাল-সন্ধ্যায় কুল হুয়াল্লাহু আহাদ এবং মুআওওয়াযাতায়ন (কুল আউযু বিরাব্বিল ফালাক ও কুল আউযু বিরাব্বিন নাস) তিন বার পাঠ করবে; তবে তা সব কিছুর ক্ষেত্রে তোমার জন্য যথেষ্ট হবে।\""
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Abu Dāwūd, At-Tirmidhi, and An-Nasā’i",
+      "bn": "এটি আবূ দাউদ, তিরমিযী ও নাসায়ী বর্ণনা করেছেন।",
+      "ar": "رواه أبو داود والترمذي والنسائي"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/6082"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-6093",
+   "category": "morning_evening",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Whoever says three times: 'In the name of Allah, with Whose name nothing in the earth or the heaven can cause harm, and He is the All-Hearing, the All-Knowing' will not suffer sudden affliction until the morning",
+    "bn": "“যে ব্যক্তি সন্ধ্যায় তিনবার বলবেঃ سْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ، فِي الْأَرْضِ، وَلَا فِي السَّمَاءِ، وَهُوَ السَّمِيعُ الْعَلِيمُ ’আল্লাহর নামে যাঁর নামের বরকতে আসমান ও যমীনের কোনো বস্তুই ক্ষতি করতে পারে না, তিনি সর্বশ্রোতা ও মহাজ্ঞানী।’’ সকাল হওয়া পর্যন্ত তার প্রতি কোনো হঠাৎ বিপদ আসবে না",
+    "ar": "من قال بسم الله الذي لا يضر مع اسمه شيء، في الأرض، ولا في السماء، وهو السميع العليم، ثلاث مرات، لم تصبه فجأة بلاء، حتى يصبح"
+   },
+   "arabic": "عَنْ أَبَانَ بْنِ عُثْمَانَ قَالَ: سَمِعْتُ عُثْمَانَ ابْنِ عَفَّانَ رضي الله عنه يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: «مَنْ قَالَ بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ، فِي الْأَرْضِ، وَلَا فِي السَّمَاءِ، وَهُوَ السَّمِيعُ الْعَلِيمُ، ثَلَاثَ مَرَّاتٍ، لَمْ تُصِبْهُ فَجْأَةُ بَلَاءٍ، حَتَّى يُصْبِحَ، وَمَنْ قَالَهَا حِينَ يُصْبِحُ ثَلَاثُ مَرَّاتٍ، لَمْ تُصِبْهُ فَجْأَةُ بَلَاءٍ حَتَّى يُمْسِيَ»، قَالَ: فَأَصَابَ أَبَانَ بْنَ عُثْمَانَ الْفَالِجُ، فَجَعَلَ الرَّجُلُ الَّذِي سَمِعَ مِنْهُ الْحَدِيثَ يَنْظُرُ إِلَيْهِ، فَقَالَ لَهُ: مَا لَكَ تَنْظُرُ إِلَيَّ؟ فَوَاللَّهِ مَا كَذَبْتُ عَلَى عُثْمَانَ، وَلَا كَذَبَ عُثْمَانُ عَلَى النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، وَلَكِنَّ الْيَوْمَ الَّذِي أَصَابَنِي فِيهِ مَا أَصَابَنِي غَضِبْتُ فَنَسِيتُ أَنْ أَقُولَهَا.",
+   "text": {
+    "en": "Abān ibn ‘Uthmān reported: I heard ‘Uthmān ibn ‘Affān (may Allah be pleased with him) say: I heard the Messenger of Allah (may Allah's peace and blessings be upon him) say: \"Whoever says three times: 'In the name of Allah, with Whose name nothing in the earth or the heaven can cause harm, and He is the All-Hearing, the All-Knowing' will not suffer sudden affliction until the morning; and whoever says it in the morning three times will not suffer sudden affliction until the evening.\" He said: Abān ibn ‘Uthmān was struck with paralysis, and the man who heard the Hadīth from him started looking at him, so, he said to him: Why are you looking at me? By Allah, I did not tell a lie about 'Uthmān, nor did ‘Uthmān tell a lie about the Prophet (may Allah's peace and blessings be upon him), but the day I was afflicted with this, I got angry and forgot to say it.",
+    "bn": "আবান ইবনু উসমান সূত্রে বর্ণিত। তিনি বলেন, আমি উসমান ইবনু আফফানকে বলতে শুনেছি: আমি রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম-কে বলতে শুনেছি: “যে ব্যক্তি সন্ধ্যায় তিনবার বলবেঃ سْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ، فِي الْأَرْضِ، وَلَا فِي السَّمَاءِ، وَهُوَ السَّمِيعُ الْعَلِيمُ ’আল্লাহর নামে যাঁর নামের বরকতে আসমান ও যমীনের কোনো বস্তুই ক্ষতি করতে পারে না, তিনি সর্বশ্রোতা ও মহাজ্ঞানী।’’ সকাল হওয়া পর্যন্ত তার প্রতি কোনো হঠাৎ বিপদ আসবে না। আর যে তা সকালে তিনবার বলবে সন্ধ্যা পর্যন্ত তার উপর কোনো হঠাৎ বিপদ আসবে না”। \nআবান পক্ষাঘাতগ্রস্ত হলে যে লোকটি তার থেকে হাদীস শুনেছিল, তার দিকে তাকাচ্ছিল। তখন আবান তাকে বললেন, তোমার কি হয়েছে? তুমি আমার দিকে তাকাচ্ছো কেন? বিশ্বাস করো, আল্লাহর কসম! আমি উসমান এর প্রতি মিথ্যা আরোপ করিনি আর উসমানও নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম-এর প্রতি মিথ্যা আরোপ করেননি। তবে যেদিন আমি পক্ষাঘাতগ্রস্ত (শরীরের একপাশ  অবশ রোগাক্রান্ত) হয়েছি সেদিন আমি রাগের বশে তা বলতে ভুলে গিয়েছি।"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Abu Dāwūd, At-Tirmidhi, and An-Nasā’i in Al-Kubra and by Ibn Mājah and Ahmad",
+      "bn": "সুনানে আবূ দাউদ, তিরমিযী, নাসায়ীর সুনানুল কুবরা, ইবনে মাজাহ ও মুসনাদে আহমদ",
+      "ar": "رواه أبو داود والترمذي والنسائي في الكبرى وابن ماجه وأحمد"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/6093"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-3008",
+   "category": "morning_evening",
+   "source": "hadeethenc",
+   "title": {
+    "en": "In the evening, the Prophet (may Allah's peace and blessings be upon him) used to say: The evening has reached, and all the dominion belongs to Allah and praise be to Allah. There is no god but Allah, alone with no partner.",
+    "bn": "আল্লাহর নবী সাল্লাল্লাহ আলাইহি ওয়াসাল্লামের অভ্যাস ছিল: সন্ধ্যায় উপনীত হলে বলতেন: (অর্থ) আমরা ও সারা রাজ্য আল্লাহর জন্য সন্ধ্যায় উপনীত হলাম। সকল প্রশংসা আল্লাহর। আল্লাহ ছাড়া কোন সত্য উপাস্য নেই, তিনি এক, তাঁর কোন শরীক নেই।",
+    "ar": "كان نبي الله صلى الله عليه وسلم إذا أمسى قال: أمسينا وأمسى الملك لله، والحمد لله، لا إله إلا الله وحده لا شريك له"
+   },
+   "arabic": "عن عبد الله بن مسعود رضي الله عنه قال: كان نبي الله صلى الله عليه وسلم إذا أمسى قال: «أمسينا وأمسى الملك لله، والحمد لله، لا إله إلا الله وحده لا شريك له» قال الراوي: أَرَاهُ قال فِيهِنَّ: «له الملك وله الحمد وهو على كل شيء قدير، ربِّ أسألك خير ما في هذه الليلة وخير ما بعدها، وأعوذ بك من شر ما في هذه الليلة وشر ما بعدها، رب أعوذ بك من الكسل، وسُوءِ الكِبَرِ، رب أعوذ بك من عذاب في النار، وعذاب في القبر»، وإذا أصبح قال ذلك أيضا «أصبحنا وأصبح الملك لله».",
+   "text": {
+    "en": "‘Abdullāh ibn Mas‘ūd (may Allah be pleased with him) reported: In the evening, the Prophet (may Allah's peace and blessings be upon him) used to say: \"The evening has reached, and all the dominion belongs to Allah and praise be to Allah. There is no god but Allah, alone without any partner.\" The narrator said: \"I believe he said along with them: 'To Him belongs the dominion, and to Him belongs praise, and He is Omnipotent over all things. My Lord, I ask You for the good of this night and the good of what follows it, and I seek refuge with You from the evil of this night and the evil of what follows it. My Lord, I seek refuge with You from laziness and woeful aging. My Lord, I seek refuge with You from torment of the fire and torment in the grave.' In the morning, he used to say: 'The morning has reached and all the dominion belongs to Allah.'\"",
+    "bn": "ইবনে মাসঊদ রাদয়িাল্লাহু ‘আনহু হতে বর্ণিত, তিনি বলেন, আল্লাহর নবী সাল্লাল্লাহ আলাইহি ওয়াসাল্লামের অভ্যাস ছিল: সন্ধ্যায় উপনীত হলে বলতেন: (অর্থ) “আমরা ও সারা রাজ্য আল্লাহর জন্য সন্ধ্যায় উপনীত হলাম। সকল প্রশংসা আল্লাহর। আল্লাহ ছাড়া কোন সত্য উপাস্য নেই, তিনি এক, তাঁর কোন শরীক নেই”। বর্ণনাকার বলেন, আমার মনে হয় এর সাথে তিনি আরো বলেছেন: “তাঁরই জন্য সমস্ত রাজত্ব, তাঁরই জন্য যাবতীয় প্রশংসা এবং তিনি সকল বস্তুর উপর সর্ব শক্তিমান। হে আমার রব! আমি তোমার নিকট এই রাতে যে কল্যাণ নিহিত আছে তা এবং তার পরে যে কল্যাণ আছে তাও প্রার্থনা করছি। আর আমি তোমার নিকট এই রাত্রে যে অকল্যাণ আছে তা এবং তারপরেও যে অকল্যাণ আছে তা হতে আশ্রয় চাচ্ছি। হে আমার রব! আমি তোমার নিকট অলসতা এবং বার্ধক্যের মন্দ হতে পানাহ চাচ্ছি। হে আমার রব! আমি তোমার নিকট জাহান্নামের এবং কবরের সকল প্রকার আযাব হতে আশ্রয় চাচ্ছি। তিনি যখন সকালে উঠতেন তখনও এই দু‘আ পাঠ করতেন; বলতেন ‘আসবাহনা ও আসবাহাল মুলকু লিল্লাহ------।"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Muslim",
+      "bn": "এটি মুসলিম বর্ণনা করেছেন।",
+      "ar": "رواه مسلم"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3008"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5508",
+   "category": "morning_evening",
+   "source": "hadeethenc",
+   "title": {
+    "en": "I said four words three times after I had left you; if they were to be weighed against what you have been saying since morning, they would outweigh them",
+    "bn": ", “আমি তোমার অবর্তমানে চারটি বাক্য তিনবার বলেছি। তুমি আজ পর্যন্ত যা বলেছো যদি তা ওজন দাও, তাহলে বাক্য চারটি সেগুলোকে হালকা করে দিবে।",
+    "ar": "لقد قلت بعدك أربع كلمات، ثلاث مرات، لو وزنت بما قلت منذ اليوم لوزنتهن"
+   },
+   "arabic": "عَنْ جُوَيْرِيَةَ أُمِّ المؤْمنينَ رَضيَ اللهُ عنها: أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ خَرَجَ مِنْ عِنْدِهَا بُكْرَةً حِينَ صَلَّى الصُّبْحَ، وَهِيَ فِي مَسْجِدِهَا، ثُمَّ رَجَعَ بَعْدَ أَنْ أَضْحَى، وَهِيَ جَالِسَةٌ، فَقَالَ: «مَا زِلْتِ عَلَى الْحَالِ الَّتِي فَارَقْتُكِ عَلَيْهَا؟» قَالَتْ: نَعَمْ، قَالَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «لَقَدْ قُلْتُ بَعْدَكِ أَرْبَعَ كَلِمَاتٍ، ثَلَاثَ مَرَّاتٍ، لَوْ وُزِنَتْ بِمَا قُلْتِ مُنْذُ الْيَوْمِ لَوَزَنَتْهُنَّ: سُبْحَانَ اللهِ وَبِحَمْدِهِ، عَدَدَ خَلْقِهِ وَرِضَا نَفْسِهِ وَزِنَةَ عَرْشِهِ وَمِدَادَ كَلِمَاتِهِ».",
+   "text": {
+    "en": "Juwayriyah, Mother of the Believers, (may Allah be pleased with her) reported: The Prophet (may Allah's peace and blessings be upon him) went out from her house in the early morning when he prayed the Morning prayer, while she was in her prayer place. Then he returned after offering the Forenoon prayer while she was still sitting. He said: \"Are you still in the state I left you in?\" She said: Yes. The Prophet (may Allah's peace and blessings be upon him) said: \"I said four words three times after I had left you; if they were to be weighed against what you have been saying since morning, they would outweigh them: Subhānallāh wa bihamdih, ‘adada khalqih, wa rida nafsih, a zinata ‘arshih, wa midāda kalimātih (Glory be to Allah and all praise is due to Him by the number of His creation, by His own pleasure, by the weight of His Throne, and by the ink of His words.).\"",
+    "bn": "উম্মুল মু’মিনীন জুওয়াইরিয়াহ রাদিয়াল্লাহু ‘আনহা থেকে বর্ণিত: নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম ফজরের সালাত আদায় করে ভোরে তার নিকট থেকে বের হলেন। এমন অবস্থায় যে, তিনি তার সালাতের জায়গায় ছিলেন। তারপর দোহার (চাশতের) সময় তিনি ফিরে আসলেন। তখনও তিনি বসাবস্থায় ছিলেন। তিনি বললেন:\n“আমি যে অবস্থায় তোমাকে রেখে গেছি সে অবস্থায় এখনো আছো?” তিনি বললেন, হ্যাঁ। নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বললেন, “আমি তোমার অবর্তমানে চারটি বাক্য তিনবার বলেছি। তুমি আজ পর্যন্ত যা বলেছো যদি তা ওজন দাও, তাহলে বাক্য চারটি সেগুলোকে হালকা করে দিবে। [বাক্যগুলোর অর্থ] “আমি আল্লাহর পবিত্রতা ও তার প্রশংসা বর্ণনা করছি- তাঁর সৃষ্ট বস্তুসমূহের সংখ্যার সমান, তাঁর নিজের সন্তুষ্টির সমান, তাঁর ‘আরশের ওজনের সমান ও তাঁর বাণীসমূহের কালির সমান (অগণিত অসংখ্য)।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Muslim",
+      "bn": "ইমাম মুসলিম এটি বর্ণনা করেছেন",
+      "ar": "رواه مسلم"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5508"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-3567",
+   "category": "dhikr",
+   "source": "hadeethenc",
+   "title": {
+    "en": "The best dhikr is lā ilāha illa Allah (there is no god but Allah), and the best supplication is Alhamdulillah (praise be to Allah)",
+    "bn": "“সর্বোত্তম  যিকির হলো লা ইলাহা ইল্লাল্লাহ (لَا إِلَهَ إِلَّا اللهُ) আর সর্বোত্তম দু‘আ হলো আলহামদু লিল্লাহ (الْحَمْدُ لِلهِ)।”",
+    "ar": "أفضل الذكر: لا إله إلا الله، وأفضل الدعاء: الحمد لله"
+   },
+   "arabic": "عن جابر رضي الله عنه قال: سمعت رسول الله صلى الله عليه وسلم يقول: «أَفْضَلُ الذِّكْرِ: لَا إِلَهَ إِلَّا اللهُ، وَأَفْضَلُ الدُّعَاءِ: الْحَمْدُ لِلهِ».",
+   "text": {
+    "en": "Jābir (may Allah be pleased with him) reported: I heard the Messenger of Allah (may Allah’s peace and blessings be upon him) say: \"The best dhikr is lā ilāha illa Allah (there is no god but Allah), and the best supplication is Alhamdulillah (praise be to Allah).\"",
+    "bn": "জাবির রাদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, তিনি বলেন, আমি রাসূলুল্লাহ সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লামকে বলতে শুনেছি: “সর্বোত্তম  যিকির হলো লা ইলাহা ইল্লাল্লাহ (لَا إِلَهَ إِلَّا اللهُ) আর সর্বোত্তম দু‘আ হলো আলহামদু লিল্লাহ (الْحَمْدُ لِلهِ)।”"
+   },
+   "grade": {
+    "en": "Hasan",
+    "bn": "হাসান",
+    "ar": "حسن"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by At-Tirmidhi and An-Nasā’i in Al-Kubra and by Ibn Mājah",
+      "bn": "সুনানে তিরমিযী, নাসায়ীর সুনানুল কুবরা ও সুনানে ইবনে মাজাহ",
+      "ar": "رواه الترمذي والنسائي في الكبرى وابن ماجه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3567"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5475",
+   "category": "dhikr",
+   "source": "hadeethenc",
+   "title": {
+    "en": "The most beloved speech to Allah are four: subhān Allah (glory be Allah), al-hamdulillāh (praise be to Allah), la ilāha illa Allah (there is no god but Allah), and Allāhu akbar (Allah is the Most Great), and it does not matter which one of them you start with",
+    "bn": "“আল্লাহর কাছে অধিকতর প্রিয় বাক্য চারটি: سُبْحَانَ اللَّهِ (আল্লাহ নিঙ্কলুষ পবিত্র), وَالْحَمْدُ لِلَّهِ (যাবতীয় প্রশংসা আল্লাহর) وَلاَ إِلَهَ إِلاَّ اللَّهُ (এক আল্লাহ ব্যতীত কোন সত্য মাবূদ নেই) এবং اللَّهُ أَكْبَرُ (আল্লাহ সর্বমহান)। এগুলোর যে কোনটি দিয়ে তুমি শুরু কর, তাতে তোমার কোন ক্ষতি নেই।”",
+    "ar": "أحب الكلام إلى الله أربع: سبحان الله، والحمد لله، ولا إله إلا الله، والله أكبر، لا يضرك بأيهن بدأت"
+   },
+   "arabic": "عن سَمُرَة بن جندبٍ رضي الله عنه قال: قال رسول الله صلى الله عليه وسلم: «أَحَبُّ الْكَلَامِ إِلَى اللهِ أَرْبَعٌ: سُبْحَانَ اللهِ، وَالْحَمْدُ لِلهِ، وَلَا إِلَهَ إِلَّا اللهُ، وَاللهُ أَكْبَرُ، لَا يَضُرُّكَ بِأَيِّهِنَّ بَدَأْتَ».",
+   "text": {
+    "en": "Samurah ibn Jundub (may Allah be pleased with him) reported: The Messenger of Allah (may Allah's peace and blessings be upon him) said: \"The most beloved speech to Allah are four: subhān Allah (glory be Allah), al-hamdulillāh (praise be to Allah), la ilāha illa Allah (there is no god but Allah), and Allāhu akbar (Allah is the Most Great), and it does not matter which one of them you start with.\"",
+    "bn": "সামুরা ইবনু জুনদুব রাদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, তিনি বলেন, রাসূলুল্লাহ সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম বলেছেন: “আল্লাহর কাছে অধিকতর প্রিয় বাক্য চারটি: سُبْحَانَ اللَّهِ (আল্লাহ নিঙ্কলুষ পবিত্র), وَالْحَمْدُ لِلَّهِ (যাবতীয় প্রশংসা আল্লাহর) وَلاَ إِلَهَ إِلاَّ اللَّهُ (এক আল্লাহ ব্যতীত কোন সত্য মাবূদ নেই) এবং اللَّهُ أَكْبَرُ (আল্লাহ সর্বমহান)। এগুলোর যে কোনটি দিয়ে তুমি শুরু কর, তাতে তোমার কোন ক্ষতি নেই।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Muslim",
+      "bn": "ইমাম মুসলিম এটি বর্ণনা করেছেন",
+      "ar": "رواه مسلم"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5475"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5507",
+   "category": "dhikr",
+   "source": "hadeethenc",
+   "title": {
+    "en": "There are two words that are light on the tongue, heavy on the scale, and dear to the Most Merciful",
+    "bn": "“দুটি কালেমা জিহ্বার উপর (উচ্চারণে) খুবই হালকা, মীযানের পাল্লায় অত্যন্ত ভারী, রাহমান (পরম দয়ালু আল্লাহ) এর কাছে খুবই প্রিয়",
+    "ar": "كلمتان خفيفتان على اللسان، ثقيلتان في الميزان، حبيبتان إلى الرحمن"
+   },
+   "arabic": "عن أبي هريرة رضي الله عنه عن النبي صلى الله عليه وسلم قال: «كَلِمَتَانِ خَفِيفَتَانِ عَلَى اللِّسَانِ، ثَقِيلَتَانِ فِي الْمِيزَانِ، حَبِيبَتَانِ إِلَى الرَّحْمَنِ: سُبْحَانَ اللهِ الْعَظِيمِ، سُبْحَانَ اللهِ وَبِحَمْدِهِ».",
+   "text": {
+    "en": "Abu Hurayrah (may Allah be pleased with him) reported: The Prophet (may Allah's peace and blessings be upon him) said: \"There are two words that are light on the tongue, heavy on the scale, and dear to the Most Merciful: subhān Allah al-‘azhīm (glory be to Allah, the Majestic), subhān Allah wa bihamdih (glory and praise be to Allah).\"",
+    "bn": "আবূ হুরায়রা রাদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, নবী সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম বলেছেন: “দুটি কালেমা জিহ্বার উপর (উচ্চারণে) খুবই হালকা, মীযানের পাল্লায় অত্যন্ত ভারী, রাহমান (পরম দয়ালু আল্লাহ) এর কাছে খুবই প্রিয়। তা হলো: سُبْحَانَ اللَّهِ وَبِحَمْدِهِ سُبْحَانَ اللَّهِ الْعَظِيمِ (আমি আল্লাহ তা‘আলার জন্য প্রশংসা সহ তাঁর(সকল ত্রুটি থেকে) পবিত্রতা ঘোষণা করছি, আমি ঘোষণা করছি মহান আল্লাহ(সকল দোষ থেকে) পূত-পবিত্র।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Agreed upon",
+      "bn": "সহীহ বুখারী ও মুসলিম",
+      "ar": "متفق عليه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5507"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-6211",
+   "category": "dhikr",
+   "source": "hadeethenc",
+   "title": {
+    "en": "To say 'subhān Allah wa al-hamdulillāh wa lā ilāha illa Allah wa Allāhu akbar (Glory be to Allah, praise be to Allah, there is no god but Allah, and Allah is the Most Great)' is more beloved to me than everything upon which the sun rises",
+    "bn": "আমার এ কথাগুলো (سُبْحَانَ اللهِ، وَالْحَمْدُ لِلهِ، وَلَا إِلَهَ إِلَّا اللهُ، وَاللهُ أَكْبَرُ) অর্থাৎ ‘আল্লাহ সব দোষ থেকে পবিত্র, সমস্ত প্রশংসা আল্লাহর এবং আল্লাহ ব্যতীত কোন সত্য মাবূদ নেই, আল্লাহ সবচেয়ে বড়’ বলা বেশি প্রিয় সে সব কিছু থেকে, যার উপর সূর্য উদিত হয়।”",
+    "ar": "لأن أقول: سبحان الله، والحمد لله، ولا إله إلا الله، والله أكبر، أحب إلي مما طلعت عليه الشمس"
+   },
+   "arabic": "عن أبي هريرة رضي الله عنه قال: قال رسول الله صلى الله عليه وسلم: «لَأَنْ أَقُولَ: سُبْحَانَ اللهِ، وَالْحَمْدُ لِلهِ، وَلَا إِلَهَ إِلَّا اللهُ، وَاللهُ أَكْبَرُ، أَحَبُّ إِلَيَّ مِمَّا طَلَعَتْ عَلَيْهِ الشَّمْسُ».",
+   "text": {
+    "en": "Abu Hurayrah (may Allah be pleased with him) reported: The Messenger of Allah (may Allah's peace and blessings be upon him) said: \"To say 'subhān Allah wa al-hamdulillāh wa lā ilāha illa Allah wa Allāhu akbar (Glory be to Allah, praise be to Allah, there is no god but Allah, and Allah is the Most Great)' is more beloved to me than everything upon which the sun rises.\"",
+    "bn": "আবূ হুরায়রা রদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, তিনি বলেন, রাসূলুল্লাহ সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম বলেছেন: আমার এ কথাগুলো (سُبْحَانَ اللهِ، وَالْحَمْدُ لِلهِ، وَلَا إِلَهَ إِلَّا اللهُ، وَاللهُ أَكْبَرُ) অর্থাৎ ‘আল্লাহ সব দোষ থেকে পবিত্র, সমস্ত প্রশংসা আল্লাহর এবং আল্লাহ ব্যতীত কোন সত্য মাবূদ নেই, আল্লাহ সবচেয়ে বড়’ বলা বেশি প্রিয় সে সব কিছু থেকে, যার উপর সূর্য উদিত হয়।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Muslim",
+      "bn": "ইমাম মুসলিম এটি বর্ণনা করেছেন",
+      "ar": "رواه مسلم"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/6211"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5477",
+   "category": "dhikr",
+   "source": "hadeethenc",
+   "title": {
+    "en": "The lasting good deeds are the statements: There is no god but Allah, glory be to Allah, Allah is the greatest, praise be to Allah, there is no power or might except with Allah",
+    "bn": "স্থায়ী সৎকর্মসমূহ হল, লা ইলাহা ইল্লাল্লাহ, সুবাহানাল্লাহ, আল্লাহু আকবর, আল-হামদু লিল্লাহ আর লা হাওলা ওয়ালা কুওয়াতা ইল্লা বিল্লাহ",
+    "ar": "الْبَاقِيَاتُ الصَّالِحَاتُ لَا إلَهَ إلَّا اللَّهُ وَسُبْحَانَ اللَّهِ، وَاَللَّهُ أَكْبَرُ وَالْحَمْدُ لِلَّهِ وَلَا حَوْلَ وَلَا قُوَّةَ إلَّا بِاَللَّهِ"
+   },
+   "arabic": "عن أبي سعيد الخدري رضي الله عنه قال: قال رسول الله صلى الله عليه وسلم : \"الْبَاقِيَاتُ الصَّالِحَاتُ، لَا إلَهَ إلَّا اللَّهُ، وَسُبْحَانَ اللَّهِ، وَاَللَّهُ أَكْبَرُ، وَالْحَمْدُ لِلَّهِ، وَلَا حَوْلَ وَلَا قُوَّةَ إلَّا بِاَللَّهِ\".",
+   "text": {
+    "en": "Abu Sa‘īd al-Khudri (may Allah be pleased with him) reported that the Prophet (may Allah's peace and blessings be upon him) said: \"The lasting good deeds are the statements: There is no god but Allah, glory be to Allah, Allah is the greatest, praise be to Allah, there is no power or might except with Allah.\"",
+    "bn": "স্থায়ী সৎকর্মসমূহ হল, লা ইলাহা ইল্লাল্লাহ, সুবাহানাল্লাহ, আল্লাহু আকবর, আল-হামদু লিল্লাহ আর লা হাওলা ওয়ালা কুওয়াতা ইল্লা বিল্লাহ"
+   },
+   "grade": {
+    "en": "Authentic for being narrated by another companion",
+    "bn": "শাওয়াহেদ (সমঅর্থে আরও) হাদীস থাকার কারণে সহীহ",
+    "ar": "صحيح بشواهده"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Ibn Hebban - Al-Haakim - An-Nasaa’i",
+      "bn": "ইবন হিব্বান এটি বর্ণনা করেছেন। - এটি হাকিম বর্ণনা করেছেন। - এটি নাসাঈ বর্ণনা করেছেন।",
+      "ar": "رواه ابن حبان والحاكم، أما النسائي فرواه في الكبرى لكن من حديث أبي هريرة"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5477"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-6273",
+   "category": "dhikr",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Whoever says \"there is no god but Allah, and Allah is Greatest,\" his Lord affirms it, saying: There is no god but Me, and I am Greatest",
+    "bn": "কেউ যখন বলে, (لَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ) আল্লাহ ব্যতীত কোনো সত্য ইলাহ নেই আর আল্লাহ মহান। তখন তার রব তার এ কথা সত্যায়ন করে বলেন, (لَا إِلَهَ إِلَّا أَنَا، وَأَنَا أَكْبَرُ) হ্যাঁ, আমি ব্যতীত কোনো সত্য ইলাহ নেই আর আমি মহান।",
+    "ar": "من قال: لا إله إلا الله والله أكبر. صدقه ربه فقال: لا إله إلا أنا وأنا أكبر"
+   },
+   "arabic": "عن أبي سعيد الخدري وأبي هريرة رضي الله عنهما أَنهُما شَهِدَا عَلَى رسول اللَّه -صَلّى اللهُ عَلَيْهِ وسَلَّم- أَنه قالَ: «من قال: لا إله إلا الله والله أكبر، صَدَّقه ربه، فقال: لا إله إلا أنا وأنا أكبر. وإذا قال: لا إله إلا الله وحده لا شريك له، قال: يقول: لا إله إلا أنا وَحدِي لا شريك لي. وإذا قال: لا إله إلا الله له الملك وله الحمد، قال: لا إله إلا أنا لي الملك ولي الحمد. وإذا قال: لا إله إلا الله ولا حول ولا قوة إلا بالله، قال: لا إله إلا أنا ولا حول ولا قوة إلا بي» وكان يقول: «من قالها في مرضه ثم مات لم تَطْعَمْهُ النار».",
+   "text": {
+    "en": "Abu Sa‘īd al-Khudri and Abu Hurayrah (may Allah be pleased with both of them) reported that they directly heard the Messenger of Allah (may Allah’s peace and blessings be upon him) saying: \"Whoever says, 'there is no god but Allah, and Allah is Greatest,' his Lord affirms it, saying: 'There is no god but Me, and I am Greatest.' When one says, 'there is no god but Allah alone; He has no partner,' Allah says, 'there is no god but Me alone; I have no partner.' When one says: 'There is no god but Allah. To Him is the dominion and to Him is praise,' Allah says: 'There is no god but Me. To Me is the dominion, and to Me is praise.' When one says, 'there is no god but Allah, and there is no might nor power save with Allah,' Allah says: 'There is no god but Me, and there is no might nor power save with Me.' He (the Prophet) used to say: 'Anyone who says this in his illness then dies, the Fire will not consume him.'\"",
+    "bn": "আবূ সা‘ঈদ খুদরী ও আবু হুরায়রা রাদিয়াল্লাহু ‘আনহুমা থেকে বর্ণিত, তারা বলেন, রাসূলুল্লাহ সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম বলেছেন, কেউ যখন বলে, আল্লাহ ব্যতীত কোনো সত্য ইলাহ নেই আর আল্লাহ মহান। তখন তার রব তার এ কথা সত্যায়ন করে বলেন, হ্যাঁ, আমি ব্যতীত কোনো সত্য ইলাহ নেই আর আমি মহান। সে যখন বলে, একমাত্র আল্লাহ ব্যতীত কোনো সত্য ইলাহ নেই, তাঁর কোনো শরীক নেই। তখন আল্লাহ বলেন, একমাত্র আমি ছাড়া কোনো সত্য ইলাহ নেই, আমার কোনো শরীক নেই। যখন সে বলে, আল্লাহ ছাড়া কোনো সত্য ইলাহ নেই, যাবতীয় রাজত্ব তারই আর তারই সব প্রশংসা। তখন আল্লাহ বলেন, আমি ছাড়া কোনো সত্য ইলাহ নেই, রাজত্ব আমারই আর আমারই সব প্রশংসা। যখন সে বলে, আল্লাহ ছাড়া কোনো সত্য ইলাহ নেই, কারো সামর্থ্য নেই, কারো শক্তি নেই আল্লাহ ছাড়া। তখন আল্লাহ বলেন, আমি ব্যতীত কোনো সত্য ইলাহ নেই আমি ছাড়া, কারো সামর্থ্য নেই কারো শক্তি নেই। রাসূলুল্লাহ সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম আরো বলতেন, কেউ যদি তার রোগশয্যায় এই কথাগুলো বলে এরপর সে মারা যায় তবে জাহান্নামের আগুন তাকে গ্রাস করবে না।"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Ibn Majah - Narrated by At-Termedhy",
+      "bn": "এটি ইবন মাজাহ বর্ণনা করেছেন। - এটি তিরমিযী বর্ণনা করেছেন।",
+      "ar": "رواه الترمذي وابن ماجه.\nملحوظة: ذكر النووي الحديث بتغيير يسير في لفظه عما في كتب التخريج المسندة، كما أن للحديث عدة ألفاظ"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/6273"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5511",
+   "category": "dhikr",
+   "source": "hadeethenc",
+   "title": {
+    "en": "No people sit in a gathering in which they do not remember Allah and do not invoke blessings upon their Prophet, except that it will be a source of regret for them. If He wills, He will punish them, and if He wills, He will forgive them",
+    "bn": "“যে সমস্ত লোক কোন দরবারে বসেছে অথচ তারা আল্লাহ তা’আলার যিকর করেনি এবং তাদের নবীর প্রতি দরূদও পড়েনি, তারা বিপদগ্রস্ত ও আশাহত হবে। আল্লাহ তা’আলা চাইলে তাদেরকে শাস্তিও দিতে পারেন কিংবা মাফও করতে পারেন”।",
+    "ar": "ما جلس قوم مجلسا لم يذكروا الله فيه ولم يصلوا على نبيهم إلا كان عليهم ترة، فإن شاء عذبهم وإن شاء غفر لهم"
+   },
+   "arabic": "عَنْ أَبِي هُرَيْرَةَ رضي الله عنه، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: «مَا جَلَسَ قَوْمٌ مَجْلِسًا لَمْ يَذْكُرُوا اللَّهَ فِيهِ وَلَمْ يُصَلُّوا عَلَى نَبِيِّهِمْ إِلاَّ كَانَ عَلَيْهِمْ تِرَةً، فَإِنْ شَاءَ عَذَّبَهُمْ وَإِنْ شَاءَ غَفَرَ لَهُمْ».",
+   "text": {
+    "en": "Abu Hurayrah (may Allah be pleased with him) reported that the Prophet (may Allah's peace and blessings be upon him) said: \"No people sit in a gathering in which they do not remember Allah and do not invoke blessings upon their Prophet, except that it will be a source of regret for them. If He wills, He will punish them, and if He wills, He will forgive them.\"",
+    "bn": "আবূ হুরায়রা রদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, নবী সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম বলেছেন: “যে সমস্ত লোক কোন দরবারে বসেছে অথচ তারা আল্লাহ তা’আলার যিকর করেনি এবং তাদের নবীর প্রতি দরূদও পড়েনি, তারা বিপদগ্রস্ত ও আশাহত হবে। আল্লাহ তা’আলা চাইলে তাদেরকে শাস্তিও দিতে পারেন কিংবা মাফও করতে পারেন”।"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Abu Dāwūd, At-Tirmidhi, and An-Nasā’i in Al-Kubra",
+      "bn": "এটি আবূ দাঊদ, তিরমিযী ও নাসাঈ তার সুনানুল কুবরায় বর্ণন করেছেন।",
+      "ar": "رواه أبو داود والترمذي والنسائي في الكبرى"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5511"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-65906",
+   "category": "dhikr",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Whoever says: Radītu billāhi rabban, wa bil-Islāmi dīnan, wa bi Muhammadin rasūla (I am pleased with Allah as a Lord, with Islam as a religion, with Muhammad as a Messenger), Paradise is guaranteed for him",
+    "bn": "“যে ব্যক্তি বলে: আমি আল্লাহকে রব হিসেবে, ইসলামকে দীন হিসেবে ও মুহাম্মাদ সাল্লাল্লাহু আলাইহি ওয়া সাল্লামকে নবী হিসেবে পেয়ে সন্তুষ্ট, তার জন্য জান্নাত অবধারিত হয়ে যাবে।”",
+    "ar": "من قال: رضيت بالله ربا، وبالإسلام دينا، وبمحمد رسولا، وجبت له الجنة"
+   },
+   "arabic": "عَن أَبي سَعِيدٍ الْخُدْرِيِّ رَضِيَ اللَّهُ عَنْهُ أَنَّ رَسُولَ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: «مَنْ قَالَ: رَضِيتُ بِاللَّهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ رَسُولًا، وَجَبَتْ لَهُ الْجَنَّةُ».",
+   "text": {
+    "en": "Abu Sa‘īd al-Khudri (may Allah be pleased with him) reported that the Messenger of Allah (may Allah's peace and blessings be upon him) said: \"Whoever says: Radītu billāhi rabban, wa bil-Islāmi dīnan, wa bi Muhammadin rasūla (I am pleased with Allah as a Lord, with Islam as a religion, with Muhammad as a Messenger), Paradise is guaranteed for him.\"",
+    "bn": "আবূ সা‘ঈদ খুদরী রদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, তিনি বলেন: রাসূলুল্লাহ সাল্লাল্লাহু ‘আলাইহি ওয়া সাল্লাম বলেছেন: “যে ব্যক্তি বলে: আমি আল্লাহকে রব হিসেবে, ইসলামকে দীন হিসেবে ও মুহাম্মাদ সাল্লাল্লাহু আলাইহি ওয়া সাল্লামকে নবী হিসেবে পেয়ে সন্তুষ্ট, তার জন্য জান্নাত অবধারিত হয়ে যাবে।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Abu Dāwūd",
+      "bn": "আবু দাউদ এটি বর্ণনা করেছেন",
+      "ar": "رواه أبو داود"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/65906"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-3037",
+   "category": "home_mosque",
+   "source": "hadeethenc",
+   "title": {
+    "en": "When one mentions Allah's name upon entering his house and upon eating, the devil says (to his companions): 'There is no night shelter nor supper here for you",
+    "bn": "“মানুষ যখন নিজ বাড়িতে প্রবেশ করার সময় এবং খাবার সময় আল্লাহর নাম স্মরণ করে (‘বিসমিল্লাহ’ বলে), তখন শয়তান (তার সঙ্গীদেরকে) বলে: ’তোমাদের জন্য রাত্রিযাপনের স্থানও নেই এবং রাতের খাবারও নেই।",
+    "ar": "إذا دخل الرجل بيته، فذكر الله عند دخوله وعند طعامه، قال الشيطان: لا مبيت لكم، ولا عشاء"
+   },
+   "arabic": "عَنْ جَابِرِ بْنِ عَبْدِ اللهِ رضي الله عنهما أَنَّهُ سَمِعَ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: «إِذَا دَخَلَ الرَّجُلُ بَيْتَهُ، فَذَكَرَ اللهَ عِنْدَ دُخُولِهِ وَعِنْدَ طَعَامِهِ، قَالَ الشَّيْطَانُ: لَا مَبِيتَ لَكُمْ، وَلَا عَشَاءَ، وَإِذَا دَخَلَ، فَلَمْ يَذْكُرِ اللهَ عِنْدَ دُخُولِهِ، قَالَ الشَّيْطَانُ: أَدْرَكْتُمُ الْمَبِيتَ، وَإِذَا لَمْ يَذْكُرِ اللهَ عِنْدَ طَعَامِهِ، قَالَ: أَدْرَكْتُمُ الْمَبِيتَ وَالْعَشَاءَ».",
+   "text": {
+    "en": "Jābir ibn ‘Abdullah (may Allah be pleased with him and his father) reported that he heard the Prophet (may Allah's peace and blessings be upon him) say: \"When one mentions Allah's name upon entering his house and upon eating, the devil says (to his companions): 'There is no night shelter nor supper here for you.' However, when one does not mention Allah's name upon entering his house, the devil says: 'You have found yourselves a night shelter.' If one does not mention Allah's name when starting to eat, the devil says: 'You have found yourselves both a night shelter and supper.'\"",
+    "bn": "জাবির বিন আব্দুল্লাহ রাদিয়াল্লাহু ‘আনহুমা থেকে বর্ণিত, তিনি নবী সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লামকে বলতে শুনেছেন: “মানুষ যখন নিজ বাড়িতে প্রবেশ করার সময় এবং খাবার সময় আল্লাহর নাম স্মরণ করে (‘বিসমিল্লাহ’ বলে), তখন শয়তান (তার সঙ্গীদেরকে) বলে: ’তোমাদের জন্য রাত্রিযাপনের স্থানও নেই এবং রাতের খাবারও নেই।’ যখন সে বাড়ি প্রবেশ করার সময়  আল্লাহর নাম না নেয় , তখন শয়তান বলে: ’তোমরা রাতের খাবার পেলে।’ আর যখন সে খাবার সময়েও আল্লাহর নাম না নেয়, তখন শয়তান বলে: ’তোমরা রাত্রিযাপনের জায়গাও পেলে এবং খাবারও পেলে।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Muslim",
+      "bn": "ইমাম মুসলিম এটি বর্ণনা করেছেন",
+      "ar": "رواه مسلم"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3037"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-3504",
+   "category": "home_mosque",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Whoever says (upon leaving his house) \"In the name of Allah; I rely on Allah; there is no might and no power save in Allah\", it will be said to him: \"You are guided, sufficed, and protected\", and the devil will go far away from him",
+    "bn": "যে ব্যক্তি বলল -অর্থাৎ ঘর থেকে বের হওয়ার সময়: তাওয়াক্কালতু আলাল্লাহ, অলা হাওলা অলা কুউওয়াতা ইল্লা বিল্লাহ।’ (আমি আল্লাহর উপর ভরসা করলাম। আল্লাহর সাহায্য ছাড়া পাপ থেকে ফিরা ও পুণ্য করা সম্ভব নয়।) তাকে বলা হয়, ‘তোমাকে সঠিক পথ দেওয়া হল, তোমাকে যথেষ্টতা দান করা হল এবং তোমাকে বাঁচিয়ে নেওয়া হল।’ আর শয়তান তার নিকট থেকে দূরে সরে যায়।",
+    "ar": "من قال -يعني: إذا خرج من بيته-: بسم الله توكلت على الله، ولا حول ولا قوة إلا بالله، يقال له: هديت وكفيت ووقيت، وتنحى عنه الشيطان"
+   },
+   "arabic": "عن أنس بن مالك رضي الله عنه مرفوعًا: «من قال -يعني: إذا خَرج من بَيتِه-: بِسم الله تَوَكَّلتُ على اللهِ، وَلاَ حول ولا قُوَّة إِلَّا بالله، يُقَال له: هُدِيتَ وَكُفِيتَ وَوُقِيتَ، وَتَنَحَّى عَنه الشَّيطَان».\nزاد أبو داود: «فيقول -يعني: الشيطان- لِشَيطان آخر: كَيف لَك بِرَجلٍ قَد هُدِيَ وكُفِيَ ووُقِيَ؟».",
+   "text": {
+    "en": "Anas ibn Mālik (may Allah be pleased with him) reported that the Prophet (may Allah's peace and blessings be upon him) said: \"Whoever says (upon leaving his house) 'In the name of Allah; I rely on Allah; there is no might and no power save in Allah', it will be said to him: 'You are guided, sufficed, and protected', and the devil will go far away from him.\"\nThe narration by Abu Dawūd has the following addition: \"So he (the devil) says to another devil: How can you approach a man who has been guided, granted relief, and protected?”",
+    "bn": "আনাস রাদিয়াল্লাহু ‘আনহু হতে মারফু হিসেবে বর্ণিত, “যে ব্যক্তি স্বীয় গৃহ থেকে বের হওয়ার সময় বলে, ‘বিসমিল্লাহি তাওয়াক্কালতু আলাল্লাহ, অলা হাওলা অলা কুউওয়াতা ইল্লা বিল্লাহ।’ (আমি আল্লাহর উপর ভরসা করলাম। আল্লাহর সাহায্য ছাড়া পাপ থেকে ফিরা ও পুণ্য করা সম্ভব নয়।) তাকে বলা হয়, ‘তোমাকে সঠিক পথ দেওয়া হল, তোমাকে যথেষ্টতা দান করা হল এবং তোমাকে বাঁচিয়ে নেওয়া হল।’ আর শয়তান তার নিকট থেকে দূরে সরে যায়।” আবূ দাউদ এই শব্দগুলি বাড়তি বর্ণনা করেছেন, “ফলে শয়তান অন্য শয়তানকে বলে যে, ‘ঐ ব্যক্তির উপর তোমার কিরূপে কর্তৃত্ব চলবে, যাকে সঠিক পথ প্রদর্শন করা হয়েছে, যাকে যথেষ্টতা দান করা হয়েছে এবং যাকে (সকল অমঙ্গল) থেকে বাঁচানো হয়েছে?’"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by At-Termedhy - Narrated by Abu Daoud",
+      "bn": "এটি তিরমিযী বর্ণনা করেছেন। - এটি আবূ দাঊদ বর্ণনা করেছেন।",
+      "ar": "رواه أبو داود والترمذي"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3504"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-8294",
+   "category": "home_mosque",
+   "source": "hadeethenc",
+   "title": {
+    "en": "When the Prophet (may Allah's peace and blessings be upon him) entered the mosque, he would say: \"a‘ūdhu billāhi al-‘azhīm wa biwajhihi al-karīm wa sultānihi al-qadīm min ash-shaytān ar-rajīm\" (I seek refuge in Allah, the Majestic, and in His noble Countenance, and in His eternal dominion, from the accursed devil)",
+    "bn": "যখন মসজিদে প্রবেশ করতেন, তখন বলতেন, «أعوذ بالله العظيم، وبوجهه الكريم، وسلطانه القديم، من الشيطان الرَّجِيم» “আমি মহান আল্লাহর কাছে তাঁর সম্মানিত চেহারা ও প্রাচীন ক্ষমতার উসীলায় বিতাড়িত শয়তান থেকে আশ্রয় প্রার্থনা করছি”",
+    "ar": "كان إذا دخل المسجد قال: أعوذ بالله العظيم، وبوجهه الكريم، وسلطانه القديم، من الشيطان الرجيم"
+   },
+   "arabic": "عن عبد الله بن عمرو بن العاص رضي الله عنهما: عن النبي صلى الله عليه وسلم أنه كان إذا دخل المسجد قال: «أعوذ بالله العظيم، وبوجهه الكريم، وسلطانه القديم، من الشيطان الرَّجِيم»، قال: أَقَطُّ؟ قلت: نعم، قال: فإذا قال ذلك قال الشيطان: حُفِظَ منِّي سائر اليوم.",
+   "text": {
+    "en": "‘Abdullāh ibn ‘Amr ibn al-‘Ās (may Allah be pleased with him) reported: When the Prophet (may Allah's peace and blessings be upon him) entered the mosque, he would say: \"a‘ūdhu billāhi al-‘azhīm wa biwajhihi al-karīm wa sultānihi al-qadīm min ash-shaytān ar-rajīm\" (I seek refuge in Allah, the Majestic, and in His noble Countenance, and in His eternal dominion, from the accursed devil) He said: \"Is that all?\" I said: 'Yes.' He said: \"And when he says that, the devil says: \"He is protected from me for the rest of the day.\"",
+    "bn": "আবদুল্লাহ ইবন ‘আমর ইবনুল ‘আস রাদিয়াল্লাহু ‘আনহুমা নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম থেকে বর্ণনা করেন, তিনি যখন মসজিদে প্রবেশ করতেন, তখন বলতেন, «أعوذ بالله العظيم، وبوجهه الكريم، وسلطانه القديم، من الشيطان الرَّجِيم» “আমি মহান আল্লাহর কাছে তাঁর সম্মানিত চেহারা ও প্রাচীন ক্ষমতার উসীলায় বিতাড়িত শয়তান থেকে আশ্রয় প্রার্থনা করছি”। তিনি বলেন: এরূপই কি? আমি বললাম হ্যাঁ। তিনি বলেন, যখন এ দো‘আটি বলে তখন শয়তান বলে সারা দিনের জন্যে সে আমার থেকে নিরাপত্তা লাভ করল।"
+   },
+   "grade": {
+    "en": "Hasan",
+    "bn": "হাসান",
+    "ar": "حسن"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Abu Dāwūd",
+      "bn": "আবু দাউদ এটি বর্ণনা করেছেন",
+      "ar": "رواه أبو داود"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/8294"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-65092",
+   "category": "home_mosque",
+   "source": "hadeethenc",
+   "title": {
+    "en": "When any of you enters the mosque, let him say: 'Allahumma iftah li abwāba rahmatik' (O Allah, open for me the gates of Your mercy). And when he leaves, let him say: 'Allahumma inni as’aluka min fadlik' (O Allah, I ask You of Your bounty)",
+    "bn": "“তোমাদের কেউ যখন মসজিদে প্রবেশ করবে তখন সে বলবে, اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ (অর্থাৎ- হে আল্লাহ! তুমি তোমার অনুগ্রহের দরজা আমার জন্য খুলে দাও।) যখন হবে, তখন বলবে- اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ (অর্থাৎ- আমি আপনার কাছে আপনার অনুগ্রহপ্রার্থনা করছি)”।",
+    "ar": "إذا دخل أحدكم المسجد فليقل: اللهم افتح لي أبواب رحمتك، وإذا خرج فليقل: اللهم إني أسألك من فضلك"
+   },
+   "arabic": "عَنْ ‌أَبِي حُمَيْدٍ أَوْ عَنْ ‌أَبِي أُسَيْدٍ قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «إِذَا دَخَلَ أَحَدُكُمُ الْمَسْجِدَ فَلْيَقُلِ: اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ، وَإِذَا خَرَجَ فَلْيَقُلِ: اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ».",
+   "text": {
+    "en": "Abu Humayd or Abu Usayd reported: The Messenger of Allah (may Allah’s peace and blessings be upon him) said: \"When any of you enters the mosque, let him say: 'Allahumma iftah li abwāba rahmatik' (O Allah, open for me the gates of Your mercy). And when he leaves, let him say: 'Allahumma inni as’aluka min fadlik' (O Allah, I ask You of Your bounty).\"",
+    "bn": "আবূ হুমাইদ বা আবূ উসায়দ থেকে বর্ণিত, তিনি বলেন, রাসূলুল্লাহ সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম বলেছেন, “তোমাদের কেউ যখন মসজিদে প্রবেশ করবে তখন সে বলবে, اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ (অর্থাৎ- হে আল্লাহ! তুমি তোমার অনুগ্রহের দরজা আমার জন্য খুলে দাও।) যখন হবে, তখন বলবে- اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ (অর্থাৎ- আমি আপনার কাছে আপনার অনুগ্রহপ্রার্থনা করছি)”।"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Muslim",
+      "bn": "ইমাম মুসলিম এটি বর্ণনা করেছেন",
+      "ar": "رواه مسلم"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/65092"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5932",
+   "category": "occasions",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Whoever alights somewhere and then says: '‘A‘ūdhu bi kalimātillāh at-tāmmāti min sharri ma khalaq (I seek refuge in the perfect words of Allah from the evil of what He has created)', nothing will harm him until he leaves that place",
+    "bn": "“যে ব্যক্তি কোন স্থানে নেমে এই দো’আ পড়বে, (أَعُوذُ بِكَلِمَاتِ اللهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ) অর্থাৎ আল্লাহর পরিপূর্ণ কালেমাসমূহের অসীলায় তাঁর সৃষ্টির অনিষ্ট থেকে আমি আশ্রয় চাচ্ছি,তাহলে সে স্থান থেকে অন্যত্র রওনা হওয়া পর্যন্ত কোন জিনিস তার কোন ক্ষতি করতে পারবে না।”",
+    "ar": "من نزل منزلا ثم قال: أعوذ بكلمات الله التامات من شر ما خلق، لم يضره شيء حتى يرتحل من منزله ذلك"
+   },
+   "arabic": "عن خَوْلَةَ بِنْتَ حَكِيمٍ السُّلَمِيَّةَ قَالتْ: سَمِعْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: «مَنْ نَزَلَ مَنْزِلًا ثُمَّ قَالَ: أَعُوذُ بِكَلِمَاتِ اللهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ، لَمْ يَضُرَّهُ شَيْءٌ حَتَّى يَرْتَحِلَ مِنْ مَنْزِلِهِ ذَلِكَ».",
+   "text": {
+    "en": "Khawlah bint Hakīm (may Allah be pleased with her) reported: I heard the Messenger of Allah (may Allah's peace and blessings be upon him) say: \"Whoever alights somewhere and then says: '‘A‘ūdhu bi kalimātillāh at-tāmmāti min sharri ma khalaq (I seek refuge in the perfect words of Allah from the evil of what He has created)', nothing will harm him until he leaves that place.\"",
+    "bn": "খাওলা বিনতে হাকীম আস-সুলামিয়্যাহ রাদিয়াল্লাহু ’আনহা হতে বর্ণিত, তিনি বলেন, আমি রাসূলুল্লাহ সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লামকে বলতে শুনেছি: “যে ব্যক্তি কোন স্থানে নেমে এই দো’আ পড়বে, (أَعُوذُ بِكَلِمَاتِ اللهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ) অর্থাৎ আল্লাহর পরিপূর্ণ কালেমাসমূহের অসীলায় তাঁর সৃষ্টির অনিষ্ট থেকে আমি আশ্রয় চাচ্ছি,তাহলে সে স্থান থেকে অন্যত্র রওনা হওয়া পর্যন্ত কোন জিনিস তার কোন ক্ষতি করতে পারবে না।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Muslim",
+      "bn": "ইমাম মুসলিম এটি বর্ণনা করেছেন",
+      "ar": "رواه مسلم"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5932"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-3578",
+   "category": "occasions",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Verily, I know a word; if he said it, his rage would go away. If he said: I seek refuge with Allah from the devil, his rage would go away",
+    "bn": "“আমি এমন একটি বাক্য জানি, যদি এ লোকটি তা পড়ে তবে তার রাগ দূর হয়ে যাবে। সে যদি পড়ে আ‘ঊযুবিল্লাহি মিনাশ শায়তান’’-আমি শয়তান হতে আল্লাহর নিকট আশ্রয় চাই। তবে তার রাগ চলে যাবে”",
+    "ar": "إني لأعلم كلمة لو قالها ذهب عنه ما يجد، لو قال: أعوذ بالله من الشيطان، ذهب عنه ما يجد"
+   },
+   "arabic": "عَنْ سُلَيْمَانَ بْنِ صُرَدٍ رضي الله عنه قَالَ: كُنْتُ جَالِسًا مَعَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَرَجُلاَنِ يَسْتَبَّانِ، فَأَحَدُهُمَا احْمَرَّ وَجْهُهُ، وَانْتَفَخَتْ أَوْدَاجُهُ، فَقَالَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «إِنِّي لَأَعْلَمُ كَلِمَةً لَوْ قَالَهَا ذَهَبَ عَنْهُ مَا يَجِدُ، لَوْ قَالَ: أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ، ذَهَبَ عَنْهُ مَا يَجِدُ» فَقَالُوا لَهُ: إِنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: «تَعَوَّذْ بِاللَّهِ مِنَ الشَّيْطَانِ»، فَقَالَ: وَهَلْ بِي جُنُونٌ؟",
+   "text": {
+    "en": "Sulaymān ibn Surad (may Allah be pleased with him) reported: I was sitting with the Prophet (may Allah's peace and blessings be upon him) when two men started to insult each other, and the face of one of them turned red and his jugular veins got swollen. The Prophet (may Allah's peace and blessings be upon him) said: \"Verily, I know a word; if he said it, his rage would go away. If he said: I seek refuge with Allah from the devil, his rage would go away.\" They said to him: The Prophet (may Allah's peace and blessings be upon him) said: \"Seek refuge with Allah from the devil.\" Thereupon he said: Am I mad?",
+    "bn": "সুলাইমান ইবন সুরাদ রাদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, তিনি বলেন: আমি নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম-এর সঙ্গে বসা ছিলাম। তখন দু’জন লোক গালাগালি করছিল। তাদের এক জনের চেহারা লাল হয়ে গিয়েছিল এবং তার রগগুলো ফুলে গিয়েছিল। তখন নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বললেন: “আমি এমন একটি বাক্য জানি, যদি এ লোকটি তা পড়ে তবে তার রাগ দূর হয়ে যাবে। সে যদি পড়ে আ‘ঊযুবিল্লাহি মিনাশ শায়তান’’-আমি শয়তান হতে আল্লাহর নিকট আশ্রয় চাই। তবে তার রাগ চলে যাবে” তখন তারা তাকে বলল, নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলেছেন, “তুমি আল্লাহর নিকট শয়তান থেকে আশ্রয় চাও”। সে বলল, আমি কি পাগল হয়েছি?"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Agreed upon",
+      "bn": "সহীহ বুখারী ও মুসলিম",
+      "ar": "متفق عليه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3578"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5403",
+   "category": "occasions",
+   "source": "hadeethenc",
+   "title": {
+    "en": "The miser is the one in whose presence I am mentioned, but he does not invoke Allah's blessings upon me",
+    "bn": "প্রকৃত কৃপণ সেই ব্যক্তি, যার কাছে আমি উল্লিখিত হলাম [আমার নাম উচ্চারিত হল], অথচ সে আমার প্রতি দরূদ পাঠ করল না”।",
+    "ar": "البخيل من ذكرت عنده فلم يصل علي"
+   },
+   "arabic": "عَنِ الحُسَينِ بنِ عَلِيٍّ بنِ أَبِي طَالِبٍ رضي الله عنهما قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «الْبَخِيلُ مَنْ ذُكِرْتُ عِنْدَهُ فَلَمْ يُصَلِّ عَلَيَّ».",
+   "text": {
+    "en": "Al-Husayn ibn ‘Ali ibn Abi Tālib (may Allah be pleased with him and his father) reported: The Messenger of Allah (may Allah's peace and blessings be upon him) said: \"The miser is the one in whose presence I am mentioned, but he does not invoke Allah's blessings upon me.\"",
+    "bn": "হুসাইন ইবনু আলী ইবনু আবী তলিব রাদিয়াল্লাহু আনহুমা হতে বর্ণিত, তিনি বলেন, রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলেছেন: প্রকৃত কৃপণ সেই ব্যক্তি, যার কাছে আমি উল্লিখিত হলাম [আমার নাম উচ্চারিত হল], অথচ সে আমার প্রতি দরূদ পাঠ করল না”।"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by At-Tirmidhi and An-Nasā’i in Al-Kubra and by Ahmad",
+      "bn": "সুনানে তিরমিযী, নাসায়ীর সুনানুল কুবরা এবং মুসনাদে আহমদ",
+      "ar": "رواه الترمذي والنسائي في الكبرى وأحمد"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5403"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5431",
+   "category": "occasions",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Whoever eats food and says 'Alhamdulillah al-ladhi at‘amani hadha wa razaqneih min ghayri hawl li wala quwwah (Praise be to Allah who fed me and provided me with this food through no might or power on my part)', his past sins will be forgiven",
+    "bn": "“যে লোক আহার করার পর বলল, الحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ قُوَّةٍ (সকল প্রশংসা আল্লাহ তা’আলার জন্য যিনি আমাকে এটা আহার করিয়েছেন এবং এটা আমাকে রিযক দিয়েছেন, আমার তা লাভ করার কোন শক্তি ও সামর্থ ব্যতীত), তার আগের সকল অপরাধ ক্ষমা করা হয়।",
+    "ar": "من أكل طعاما فقال: الحمد لله الذي أطعمني هذا ورزقنيه من غير حول مني ولا قوة، غفر له ما تقدم من ذنبه"
+   },
+   "arabic": "عَنْ سَهْلِ بْنِ مُعَاذِ بْنِ أَنَسٍ عَنْ أَبِيهِ قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: «مَنْ أَكَلَ طَعَامًا فَقَالَ: الحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ قُوَّةٍ، غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ».",
+   "text": {
+    "en": "Sahl ibn Mu‘ādh ibn Anas related from his father that the Messenger of Allah (may Allah's peace and blessings be upon him) said: \"Whoever eats food and says 'Alhamdulillah al-ladhi at‘amani hadha wa razaqneih min ghayri hawl li wala quwwah (Praise be to Allah who fed me and provided me with this food through no might or power on my part)', his past sins will be forgiven.\"",
+    "bn": "সাহল ইবনু মু’আয ইবনু আনাস হতে তার পিতার সনদে বর্ণিত আছে, তিনি বলেন, রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলেছেনঃ “যে লোক আহার করার পর বলল, الحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ قُوَّةٍ (সকল প্রশংসা আল্লাহ তা’আলার জন্য যিনি আমাকে এটা আহার করিয়েছেন এবং এটা আমাকে রিযক দিয়েছেন, আমার তা লাভ করার কোন শক্তি ও সামর্থ ব্যতীত), তার আগের সকল অপরাধ ক্ষমা করা হয়।"
+   },
+   "grade": {
+    "en": "Hasan",
+    "bn": "হাসান",
+    "ar": "حسن"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Abu Dāwūd, At-Tirmidhi, Ibn Mājah, and Ahmad",
+      "bn": "এটি আবূ দাউদ, তিরমিযী, ইবনে মাজাহ ও আহমাদ বর্ণনা করেছেন।",
+      "ar": "رواه أبو داود والترمذي وابن ماجه وأحمد"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5431"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5879",
+   "category": "occasions",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Whenever the Messenger of Allah (may Allah’s peace and blessings be upon him) went to his bed, he would blow into his hands, recite the Mu‘awwidhāt, and then pass his hands over his body",
+    "bn": "রাসূলুল্লাহ সাল্লাল্লাহ আলাইহি ওয়াসাল্লাম যখন শয্যা-গ্রহণ করতেন, তখন নিজ হাত দু’টিতে সূরা নাস ও ফালাক পড়ে ফুঁ দিতেন এবং তার দ্বারা নিজ সমগ্র শরীরে বুলাতেন।",
+    "ar": "أن رسول الله صلى الله عليه وسلم كان إذا أخذ مضجعه نفث في يديه، وقرأ بالمُعَوِّذَاتِ، ومسح بهما جسده"
+   },
+   "arabic": "عن عائشة رضي الله عنها أن النبي صلى الله عليه وسلم كان إذا أخذ مَضْجَعَهُ نَفَثَ في يديه، وقرأ بالمُعَوِّذَاتِ، ومسح بهما جسده. \nوفي رواية: أن النبي صلى الله عليه وسلم كان إذا أَوَى إلى فِرَاشِهِ كل ليلة جَمَعَ كَفَّيْهِ، ثم نَفَثَ فيهما فقرأ فيهما: «قل هو الله أحد، وقل أعوذ برب الفلق، وقل أعوذ برب الناس» ثم مسح بهما ما استطاع من جسده، يبدأ بهما على رأسه ووجهه، وما أَقْبَلَ من جسده، يفعل ذلك ثلاث مرات.",
+   "text": {
+    "en": "‘Ā’ishah (may Allah be pleased with her) reported: Whenever the Messenger of Allah (may Allah’s peace and blessings be upon him) went to his bed, he would blow into his hands, recite the Mu‘awwidhāt (Sūrat al-Ikhlās, Sūrat al-Falaq, and Sūrat An-Nās), and then pass his hands over his body.\nIn another narration: “Whenever the Prophet (may Allah's peace and blessings be upon him) went to his bed every night, he would join his hands together, blow into them, and recite in them Sūrat al-Ikhlās, Sūrat al-Falaq, and Sūrat An-Nās. He would then pass his hands over as much of his body as he could reach, beginning from his head, face, and the front of his body. He would do this three times.”",
+    "bn": "আয়েশা রাদিয়াল্লাহু আনহা হতে বর্ণিত, রাসূলুল্লাহ সাল্লাল্লাহ আলাইহি ওয়াসাল্লাম যখন শয্যা-গ্রহণ করতেন, তখন নিজ হাত দু’টিতে সূরা নাস ও ফালাক পড়ে ফুঁ দিতেন এবং তার দ্বারা নিজ সমগ্র শরীরে বুলাতেন। এক অন্য বর্ণনায় আছে, নবী সাল্লাল্লাহ আলাইহি ওয়াসাল্লাম প্রত্যেক রাতে যখন ঘুমাবার জন্য শয্যা গ্রহণ করতেন তখন দু’ হাতের চেটো একত্রে জমা করতেন এবং তাতে তিন কুল পড়ে ফুঁ দিতেন। তারপর তার দ্বারা দেহের ওপর যতদূর সম্ভব বুলাতেন; মাথা, চেহারা ও দেহের সামনের অংশ থেকে শুরু করতেন। এরূপ তিনি তিনবার করতেন।"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Bukhari",
+      "bn": "এটি বুখারী বর্ণনা করেছেন।",
+      "ar": "رواه البخاري بالروايتين"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5879"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5882",
+   "category": "occasions",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Praise be to Allah Who gave us food and drink, provided for us sufficiently, and gave us shelter, for how many there are who have no one to provide for them or to give them shelter",
+    "bn": "সেই আল্লাহর সমস্ত প্রশংসা যিনি আমাদেরকে পানাহার করিয়েছেন, তিনি আমাদের জন্য যথেষ্ট হয়েছেন এবং আশ্রয় দিয়েছেন। অথচ কত এমন লোক আছে যাদের যথেষ্ট-কারী ও আশ্রয়দাতা নেই।",
+    "ar": "الحمد لله الذي أطعمنا وسقانا، وكفانا وآوانَا، فَكَمْ مِمَّنْ لا كَافِيَ لَهُ وَلاَ مُؤْوِيَ"
+   },
+   "arabic": "عن أنس رضي الله عنه أن رسول الله صلى الله عليه وسلم كان إذا أوى إلى فراشه، قال: «الحمد لله الذي أطعمنا وسقانا، وكفانا وآوانَا، فَكَمْ مِمَّنْ لا كَافِيَ له وَلاَ مُؤْوِيَ».",
+   "text": {
+    "en": "Anas ibn Mālik (may Allah be pleased with him) reported that the Prophet (may Allah's peace and blessings be upon him) said: ''Praise be to Allah Who gave us food and drink, provided for us sufficiently, and gave us shelter, for how many there are who have no one to provide for them or to give them shelter.''",
+    "bn": "আনাস রাদিয়াল্লাহু আনহু থেকে মরফূ‘ হিসেবে বর্ণিত, “আলহামদু লিল্লা-হিল্লাযী আত্বআমানা অ সাক্বা-না অকাফা-না অ আ-ওয়া-না, ফাকাম মিম্মাল লা কা-ফিয়া লাহু অলা মু’বী।” (অর্থ) সেই আল্লাহর সমস্ত প্রশংসা যিনি আমাদেরকে পানাহার করিয়েছেন, তিনি আমাদের জন্য যথেষ্ট হয়েছেন এবং আশ্রয় দিয়েছেন। অথচ কত এমন লোক আছে যাদের যথেষ্ট-কারী ও আশ্রয়দাতা নেই।"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Muslim",
+      "bn": "এটি মুসলিম বর্ণনা করেছেন।",
+      "ar": "رواه مسلم"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5882"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-6076",
+   "category": "occasions",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Let me guide you to something better than what you asked for. When you go to bed, say ‘Subhān Allah' (glory be to Allah) thirty-three times, ‘Alhamdulillāh' (praise be to Allah) thirty-three times, and ‘Allāhu Akbar' (Allah is the Most Great) thirty-four times. This is better for you than a servant",
+    "bn": "তোমরা যা চেয়েছ তার চেয়ে কল্যাণকর বিষয় সম্পর্কে তোমাদের কি জানাবো না? তোমরা যখন তোমাদের শয্যাস্থানে যাবে, অথবা বললেনঃ তোমরা যখন তোমাদের বিছানায় আশ্রয় নিবে, তখন তেত্রিশবার ’সুবহানাল্লাহ’,তেত্রিশবার ’আল্ হাম্দুলিল্লাহ’ এবং চৌত্রিশবার ’আল্লাহু আকবার’ বলবে। এটা খাদিম অপেক্ষা তোমাদের জন্য অধিক কল্যাণদায়ক”।",
+    "ar": "ألا أدلكما على خير مما سألتما؟ إذا أخذتما مضاجعكما أو أويتما إلى فراشكما فسبحا ثلاثا وثلاثين، واحمدا ثلاثا وثلاثين، وكبرا أربعا وثلاثين، فهو خير لكما من خادم"
+   },
+   "arabic": "عَنْ عَلِيٍّ رضي الله عنه: أَنَّ فَاطِمَةَ رَضيَ اللهُ عنْها أَتَتِ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ تَشْكُو إِلَيْهِ مَا تَلْقَى فِي يَدِهَا مِنَ الرَّحَى، وَبَلَغَهَا أَنَّهُ جَاءَهُ رَقِيقٌ، فَلَمْ تُصَادِفْهُ، فَذَكَرَتْ ذَلِكَ لِعَائِشَةَ، فَلَمَّا جَاءَ أَخْبَرَتْهُ عَائِشَةُ، قَالَ: فَجَاءَنَا وَقَدْ أَخَذْنَا مَضَاجِعَنَا، فَذَهَبْنَا نَقُومُ، فَقَالَ: «عَلَى مَكَانِكُمَا» فَجَاءَ فَقَعَدَ بَيْنِي وَبَيْنَهَا، حَتَّى وَجَدْتُ بَرْدَ قَدَمَيْهِ عَلَى بَطْنِي، فَقَالَ: «أَلاَ أَدُلُّكُمَا عَلَى خَيْرٍ مِمَّا سَأَلْتُمَا؟ إِذَا أَخَذْتُمَا مَضَاجِعَكُمَا -أَوْ أَوَيْتُمَا إِلَى فِرَاشِكُمَا- فَسَبِّحَا ثَلاَثًا وَثَلاَثِينَ، وَاحْمَدَا ثَلاَثًا وَثَلاَثِينَ، وَكَبِّرَا أَرْبَعًا وَثَلاَثِينَ، فَهُوَ خَيْرٌ لَكُمَا مِنْ خَادِمٍ».",
+   "text": {
+    "en": "‘Ali (may Allah be pleased with him) reported: Fātimah (may Allah be pleased with her) went to the Prophet (may Allah's peace and blessings be upon him) to complain about the effect of the grinding-stone on her hand, as she heard that he had acquired some slaves. She did not find him. So, she mentioned the matter to ‘Ā’ishah. When he came, ‘Ā’ishah informed him. He related: So, he visited us when we had gone to bed, and as we were about to get up, he said: \"Stay where you are.\" He came and sat down between her and me, and I felt the coldness of his feet on my belly. He said: \"Let me guide you to something better than what you asked for. When you go to bed, say ‘Subhān Allah' (glory be to Allah) thirty-three times, ‘Alhamdulillāh' (praise be to Allah) thirty-three times, and ‘Allāhu Akbar' (Allah is the Most Great) thirty-four times. This is better for you than a servant.\"",
+    "bn": "’আলী রাদিয়াল্লাহু আনহু হতে বর্ণিত: একদা ফাতিমাহ রাদিয়াল্লাহু আনহা যাঁতা ব্যবহারে তাঁর হাতে যে কষ্ট পেতেন তার অভিযোগ নিয়ে নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম-এর কাছে আসলেন। তাঁর কাছে নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম-এর নিকট দাস আসার খবর পৌঁছে ছিল। কিন্তু তিনি নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম-কে পেলেন না। তখন তিনি তাঁর অভিযোগ ’আয়িশাহর ( রা.) কাছে বললেন। নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম ঘরে আসলে ’আয়িশাহ (রা.)  তাঁকে জানালেন। ’আলী রা. বলেনঃ রাতে আমরা যখন শুয়ে পড়েছিলাম, তখন তিনি আমাদের কাছে আসলেন। আমরা উঠতে চাইলাম, কিন্তু তিনি বললেনঃ তোমরা উভয়ে নিজ স্থানে থাক। তিনি এসে আমার ও ফাতিমার মাঝখানে বসলেন। এমনকি আমি আমার পেটে তাঁর দুপায়ের শীতলতা উপলব্ধি করলাম। তারপর তিনি বললেনঃ “তোমরা যা চেয়েছ তার চেয়ে কল্যাণকর বিষয় সম্পর্কে তোমাদের কি জানাবো না? তোমরা যখন তোমাদের শয্যাস্থানে যাবে, অথবা বললেনঃ তোমরা যখন তোমাদের বিছানায় আশ্রয় নিবে, তখন তেত্রিশবার ’সুবহানাল্লাহ’,তেত্রিশবার ’আল্ হাম্দুলিল্লাহ’ এবং চৌত্রিশবার ’আল্লাহু আকবার’ বলবে। এটা খাদিম অপেক্ষা তোমাদের জন্য অধিক কল্যাণদায়ক”।"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Agreed upon",
+      "bn": "সহীহ বুখারী ও মুসলিম",
+      "ar": "متفق عليه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/6076"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-8956",
+   "category": "occasions",
+   "source": "hadeethenc",
+   "title": {
+    "en": "O Allah, I ask You for its good and the good of what is in it and the good of the purpose for which it was sent; and I seek Your refuge from its evil and the evil of what is in it and the evil of the purpose for which it was sent",
+    "bn": "হে আল্লাহ! আমি আপনার কাছে এ মেঘের কল্যাণ কামনা করছি এবং এর মধ্যে যে সব কল্যাণ রয়েছে এবং যে কল্যাণের উদ্দেশ্যে প্রেরিত হয়েছে তাও এবং আমি আপনার আশ্রয় প্রার্থনা করছি এর ক্ষতি ও ধ্বংস থেকে এবং যে মন্দের জন্য একে পাঠানো হয়েছে তা থেকেও।",
+    "ar": "اللَّهُمَّ إنِّي أسْأَلُك خَيرها وخير ما فيها وخَير ما أُرسِلت به، وأعوذ بك من شرِّها وشرِّ ما فيها وشرِّ ما أُرسِلت به"
+   },
+   "arabic": "عن عائشة رضي الله عنها ، قالت: كان النبي صلى الله عليه وسلم إذا عَصَفَت الرِّيح قال: «اللَّهُمَّ إنِّي أسْأَلُك خَيرها وخير ما فيها وخَير ما أُرسِلت به، وأعوذ بك من شرِّها وشرِّ ما فيها وشرِّ ما أُرسِلت به».",
+   "text": {
+    "en": "‘Ā'ishah (may Allah be pleased with her) reported that whenever the wind blew strongly, the Prophet (may Allah's peace and blessings be upon him) would say: \"O Allah, I ask You for its good and the good of what is in it and the good of the purpose for which it was sent; and I seek Your refuge from its evil and the evil of what is in it and the evil of the purpose for which it was sent.”",
+    "bn": "আয়েশা রাদিয়াল্লাহু ‘আনহা থেকে বর্ণিত, তিনি বলেন, যে দিন ঝড়ো হাওয়া প্রবাহিত হতো সে দিন নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলতেন, হে আল্লাহ! আমি আপনার কাছে এ মেঘের কল্যাণ কামনা করছি এবং এর মধ্যে যে সব কল্যাণ রয়েছে এবং যে কল্যাণ নিয়ে তা প্রেরিত হয়েছে তাও এবং আমি আপনার কাছে আশ্রয় প্রার্থনা করছি এর ক্ষতি থেকে, এর মাঝে যে ক্ষতি রয়েছে তা থেকে এবং যে মন্দের জন্য একে পাঠানো হয়েছে তা থেকেও।"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Muslim",
+      "bn": "এটি মুসলিম বর্ণনা করেছেন।",
+      "ar": "رواه مسلم"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/8956"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-8957",
+   "category": "occasions",
+   "source": "hadeethenc",
+   "title": {
+    "en": "The wind is from the blessings of Allah. It brings mercy, and it brings punishment. When you see it, do not swear at it, but ask Allah for its goodness and seek Allah's refuge from its evil",
+    "bn": "বায়ু আল্লাহর আশীষ, যা রহমত আনে এবং আযাবও আনে। কাজেই তোমরা যখন তা প্রবাহিত হতে দেখবে, তখন তাকে গালি দিও না; বরং আল্লাহর নিকট তার কল্যাণ প্রার্থনা কর এবং তার অনিষ্ট থেকে আশ্রয় চাও।”",
+    "ar": "الرِّيحُ من رَوْحِ الله، تأتي بالرَّحمة، وتأتي بالعَذَاب، فإذا رَأَيْتُمُوهَا فَلاَ تَسُبُّوهَا، وسَلُوا الله خَيرها، واسْتَعِيذُوا بالله من شرِّها"
+   },
+   "arabic": "عن أبي هريرة رضي الله عنه قال: سمعت رسول الله صلى الله عليه وسلم يقول: « الرِّيحُ من رَوْحِ الله، تأتي بالرَّحمة، وتأتي بالعَذَاب، فإذا رَأَيْتُمُوهَا فَلاَ تَسُبُّوهَا، وسَلُوا الله خَيرها، واسْتَعِيذُوا بالله من شرِّها».",
+   "text": {
+    "en": "Abu Hurayrah (may Allah be pleased with him) reported: I heard the Messenger of Allah (may Allah’s peace and blessings be upon him) say: \"The wind is from the blessings of Allah. It brings mercy, and it brings punishment. When you see it, do not swear at it, but ask Allah for its goodness and seek Allah's refuge from its evil.\"",
+    "bn": "আবূ হুরায়রা রাদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, তিনি বলেন, আমি রাসূলুল্লাহ সাল্লাল্লাহ আলাইহি ওয়াসাল্লামকে বলতে শুনেছি যে, “বায়ু আল্লাহর আশীষ, যা রহমত আনে এবং আযাবও আনে। কাজেই তোমরা যখন তা প্রবাহিত হতে দেখবে, তখন তাকে গালি দিও না। বরং আল্লাহর নিকট তার কল্যাণ প্রার্থনা কর এবং তার অনিষ্ট থেকে আশ্রয় চাও।”"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "An-Nasaa’i - Narrated by Abu Daoud - Narrated by Ahmad",
+      "bn": "এটি নাসাঈ বর্ণনা করেছেন। - এটি আবূ দাঊদ বর্ণনা করেছেন। - এটি আহমাদ বর্ণনা করেছেন।",
+      "ar": "رواه أبو داود والنسائي وأحمد"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/8957"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-65105",
+   "category": "occasions",
+   "source": "hadeethenc",
+   "title": {
+    "en": "That is Satan who is known as Khinzab. If you perceive his effect, seek refuge with Allah from him and spit three times to your left",
+    "bn": "এটা এক (প্রকারের) শয়তান— যার নাম ’খিনযিব’। যে সময় তুমি তার উপস্থিতি বুঝতে পারবে তখন (আউয়ুবিল্লাহ পড়ে) তার অনিষ্ট হতে আল্লাহর কাছে আশ্রয় চেয়ে তিনবার তোমার বাম পাশে থুথু ফেলবে",
+    "ar": "ذاك شيطان يقال له خنزب، فإذا أحسسته فتعوذ بالله منه، واتفل على يسارك ثلاثا"
+   },
+   "arabic": "عن عُثْمَانَ بْنَ أَبِي الْعَاصِ رضي الله عنه: أنه أَتَى النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَقَالَ: يَا رَسُولَ اللهِ، إِنَّ الشَّيْطَانَ قَدْ حَالَ بَيْنِي وَبَيْنَ صَلَاتِي وَقِرَاءَتِي يَلْبِسُهَا عَلَيَّ، فَقَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «ذَاكَ شَيْطَانٌ يُقَالُ لَهُ خِنْزَِبٌ، فَإِذَا أَحْسَسْتَهُ فَتَعَوَّذْ بِاللهِ مِنْهُ، وَاتْفُلْ عَلَى يَسَارِكَ ثَلَاثًا»، قَالَ: فَفَعَلْتُ ذَلِكَ فَأَذْهَبَهُ اللهُ عَنِّي.",
+   "text": {
+    "en": "‘Uthmān ibn Abi al-‘Ās (may Allah be pleased with him) reported: I came to the Prophet (may Allah's peace and blessings be upon him) and said: \"O Messenger of Allah, Satan intervenes between me and my prayer and my recitation of the Qur'an, confounding me.\" So, the Messenger of Allah (may Allah's peace and blessings be upon him) said: \"That is Satan who is known as Khinzab. If you perceive his effect, seek refuge with Allah from him and spit three times to your left.\" He said: I did that, and Allah caused him to depart from me.",
+    "bn": "উসমান ইবনু আবূল আস রাদিয়াল্লাহু ‘আনহু হতে বর্ণিত, তিনি নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম এর নিকট এসে বললেন- হে আল্লাহর রসূল ! শয়তান আমার মাঝে , আমার সালাতের মাঝে ও কিরাআতের মাঝে বাধা হয়ে দাঁড়ায় এবং গোলমাল বাধিয়ে দেয় । তখন রসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বললেনঃ “এটা এক (প্রকারের) শয়তান— যার নাম ’খিনযিব’। যে সময় তুমি তার উপস্থিতি বুঝতে পারবে তখন (আউয়ুবিল্লাহ পড়ে) তার অনিষ্ট হতে আল্লাহর কাছে আশ্রয় চেয়ে তিনবার তোমার বাম পাশে থুথু ফেলবে”। তিনি বলেন, তারপরে আমি তা করলাম আর আল্লাহ আমার হতে তা দূর করে দিলেন।"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Muslim",
+      "bn": "ইমাম মুসলিম এটি বর্ণনা করেছেন",
+      "ar": "رواه مسلم"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/65105"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-3492",
+   "category": "occasions",
+   "source": "hadeethenc",
+   "title": {
+    "en": "A man came to the Prophet (may Allah's peace and blessings be upon him) and said: O Messenger of Allah, I intend to go on a journey, so give me provision. He said: May Allah grant you piety as your provision",
+    "bn": "একটি লোক নবী সাল্লাল্লাহ আলাইহি ওয়াসাল্লাম-এর নিকট এসে নিবেদন করল, ‘হে আল্লাহর রাসূল! আমি সফরে যাব, সুতরাং আমাকে পাথেয় দিন।’ তিনি উত্তরে এই দু‘আ দিলেন, আল্লাহ তোমাকে তাকওয়া অবলম্বনের পাথেয় দান করুন।",
+    "ar": "جاء رجل إلى النبي صلى الله عليه وسلم فقال: يا رسول الله، إني أريد سفرًا، فزودني، فقال: زودك الله التقوى"
+   },
+   "arabic": "عن أنس بن مالك رضي الله عنه قال: جاء رجل إلى النبي صلى الله عليه وسلم فقال: يا رسول الله، إني أريد سَفَرًا، فَزَوِّدْنِي، فقال: «زَوَّدَكَ الله التقوى» قال: زِدْنِي قال: «وَغَفَرَ ذَنْبَكَ» قال: زِدْنِي، قال: «ويَسَّرَ لك الخيَر حَيْثُمَا كنتَ».",
+   "text": {
+    "en": "Anas ibn Mālik (may Allah be pleased with him) reported: 'A man came to the Prophet (may Allah's peace and blessings be upon him) and said: \"O Messenger of Allah, I intend to go on a journey, so give me provision.\" He said: \"May Allah grant you piety as your provision!\" He said: \"Give me more.\" He said: \"And may He forgive your sin!\" He said: \"Give me more.\" He said: \"And may He make goodness easy for you wherever you are!\"",
+    "bn": "আনাস ইবন মালিক রাদিয়াল্লাহু ‘আনহু হতে বর্ণিত, তিনি বলেন, একটি লোক নবী সাল্লাল্লাহ আলাইহি ওয়াসাল্লাম-এর নিকট এসে নিবেদন জানাল, ‘হে আল্লাহর রসূল! আমি সফরে যাব, সুতরাং আমাকে পাথেয় দিন।’ তিনি উত্তরে এই দুআ দিলেন, ‘যাউওয়াদাকাল্লা-হুত্ তাকগুওয়া।’ অর্থাৎ, আল্লাহ তোমাকে তাকওয়ার পাথেয় দান করুন। লোকটি পুনরায় বলল, ‘আমাকে আরো পাথেয় দিন।’ তিনি দুআ দিয়ে বললেন, ‘অগাফারা যামবাকা।’ অর্থাৎ, আল্লাহ তোমার অপরাধ ক্ষমা করুন। লোকটি আবার নিবেদন করল, ‘আমাকে আরো দিন।’ তিনি পুনরায় দুআ দিয়ে বললেন, ‘অয়্যাস্সারা লাকাল খাইরা হাইসুমা কুন্ত্।’ অর্থাৎ, তুমি যেখানেই থাক, আল্লাহ যেন তোমার জন্য কল্যাণ সহজ ক’রে দেন।"
+   },
+   "grade": {
+    "en": "Hasan Ghareeb/Sound-Rare",
+    "bn": "হাসান, গরীব",
+    "ar": "حسن غريب"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by At-Termedhy - Ad-Daarimi",
+      "bn": "এটি তিরমিযী বর্ণনা করেছেন। - এটি দারিমী বর্ণনা করেছেন",
+      "ar": "رواه الترمذي والدارمي"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3492"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-4828",
+   "category": "occasions",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Whenever the Prophet (may Allah's peace and blessings be upon him) finished eating, he would say: Allah be praised with an abundant, sincere, and blessed praise. O our Lord, You are not in need of anyone, and we cannot do without Your favor nor dispense with it",
+    "bn": "নবী সাল্লাল্লাহ আলাইহি ওয়াসাল্লাম যখন দস্তরখানা গুটাতেন, তখন এই দো‘আ পড়তেন: আল্লাহর জন্য অগণিত পবিত্র ও বরকতপূর্ণ প্রশংসা। এ প্রশংসাই যথেষ্ট নয় এবং এটাই শেষ নয়। হে আমাদের রব! তার থেকে আমরা অমুখাপেক্ষী নয়।",
+    "ar": "أَنَّ النبيَّ صلى الله عليه وسلم كَانَ إذا رَفَعَ مَائِدَتَهُ، قال: الحَمْدُ للهِ حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ، غَيْرَ مَكْفِيٍّ، وَلَا مُوَدَّعٍ، وَلَا مُسْتَغْنًى عَنْهُ رَبَّنَا"
+   },
+   "arabic": "عن أبي أمامة رضي الله عنه أن النبي صلى الله عليه وسلم كَانَ إذا رَفَعَ مَائِدَتَهُ، قال: «الحَمْدُ للهِ حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ، غَيْرَ مَكْفِيٍّ، وَلَا مُوَدَّعٍ، وَلَا مُسْتَغْنًى عَنْهُ رَبَّنَا».",
+   "text": {
+    "en": "Abu Umāmah (may Allah be pleased with him) reported: Whenever the Prophet (may Allah's peace and blessings be upon him) finished eating, he would say: \"Allah be praised with an abundant, sincere, and blessed praise. O our Lord, You are not in need of anyone, and we cannot do without Your favor nor dispense with it.\"",
+    "bn": "আবূ উমামাহ রাদিয়াল্লাহু ‘আনহু কর্তৃক বর্ণিত, নবী সাল্লাল্লাহ আলাইহি ওয়াসাল্লাম যখন দস্তরখানা গুটাতেন, তখন এই দো‘আ পড়তেন: আল্লাহর জন্য অগণিত পবিত্র ও বরকতপূর্ণ প্রশংসা। এ প্রশংসাই যথেষ্ট নয় এবং এটাই শেষ নয়। হে আমাদের রব! তার থেকে আমরা অমুখাপেক্ষী নয়।"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Bukhari",
+      "bn": "এটি বুখারী বর্ণনা করেছেন।",
+      "ar": "رواه البخاري"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/4828"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5271",
+   "category": "occasions",
+   "source": "hadeethenc",
+   "title": {
+    "en": "A mount was brought to ‘Ali (may Allah be pleased with him) to ride on, and when he put his foot in the stirrup, he said: In the name of Allah",
+    "bn": "আলী রাদিয়াল্লাহু ‘আনহুর নিকট যখন আরোহণ করার উদ্দেশ্যে বাহন আনা হলো তখন তিনি বাহনের পাদানীতে স্বীয় পা রেখে ‘বিসমিল্লাহ’ বললেন।",
+    "ar": "أن علي رضي الله عنه أتي بدابة ليركبها فلما وضع رجله في الركاب قال: بسم الله"
+   },
+   "arabic": "عن علي بن ربيعة، قال: شهدت علي بن أبي طالب رضي الله عنه أتي بدابة ليركبها، فلما وضع رجله في الركاب، قال: بسم الله، فلما استوى على ظهرها، قال: الحمد لله الذي سخر لنا هذا وما كنا له مُقْرِنين، وإنا إلى ربنا لمنقلبون، ثم قال: الحمد لله، ثلاث مرات، ثم قال: الله أكبر، ثلاث مرات، ثم قال: سبحانك إني ظلمت نفسي فاغفر لي إنه لا يغفر الذنوب إلا أنت، ثم ضحك، فقيل: يا أمير المؤمنين، من أي شيء ضحكت؟ قال: رأيت النبي صلى الله عليه وسلم فعل كما فعلت ثم ضحك، فقلت: يا رسول الله، من أي شيء ضحكت؟ قال: «إن ربك تعالى يَعجب من عبده إذا قال: اغفر لي ذنوبي، يعلم أنه لا يغفر الذنوب غيري»",
+   "text": {
+    "en": "‘Ali ibn Rabī‘ah reported: I was there when a mount was brought to ‘Ali ibn Abi Tālib (may Allah be pleased with him) to ride on. When he put his foot in the stirrup, he said: \"In the name of Allah\". When he settled himself on its back, he recited: \"Exalted is He who has subjected this to us, and we could not have otherwise subdued it. And indeed we, to our Lord, will surely return.\" He then recited: \"Praise be to Allah\" three times, and then: \"Allah is the Greatest\" three times. Then he said: \"Exalted are You above any imperfection. I have wronged myself, so forgive me, for none but You can forgive sins\" and then he laughed. It was asked: \"O Commander of the Believers, what made you laugh?\" He replied: \"I saw the Prophet (may Allah's peace and blessings be upon him) doing as I have done then he laughed.\" I asked him: ”O Messenger of Allah, what made you laugh?” He said: “Your Lord, the Exalted, is pleased when His slave seeks His forgiveness; he (the slave) knows that none can forgive sins except Allah.\"",
+    "bn": "আলী ইবন রাবী‘আহ রাদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, তিনি বলেন, আমি আলী ইবন আবূ তালিব রাদিয়াল্লাহু ‘আনহুর নিকট হাযির ছিলাম। যখন তার নিকট আরোহণ করার উদ্দেশ্যে বাহন আনা হলো এবং যখন তিনি বাহনের পাদানীতে স্বীয় পা রাখলেন তখন ‘বিসমিল্লাহ’ বললেন। অতঃপর যখন তার পিঠে স্থির হয়ে সোজাভাবে বসলেন তখন বললেন, ‘আলহামদু লিল্লাহিল্লাযী সাখ্খারা লানা হা-যা অমা কুন্না লাহু মুকরিনীন। অইন্না ইলা রাব্বিনা লামুনকালিবূন।’ অতঃপর তিনবার ‘আলহামদুলিল্লাহ’ পড়লেন। তিনবার ‘আল্লাহু আকবার’ পড়লেন। অতঃপর পড়লেন, ‘সুবহানাকা ইন্নী যালামতু নাফ্সী ফাগফিরলী, ইন্নাহু লা ইয়াগফিরুয্ যুনূবা ইল্লা আনতা।’ অতঃপর তিনি হাসলেন। তাকে জিজ্ঞেস করা হলো, ‘হে আমীরুল মু’মিনীন! আপনি হাসলেন কেন?’ তিনি বললেন, ‘আমি নবী সাল্লাল্লাহ আলাইহি ওয়াসাল্লামকে দেখলাম, তিনি তাই করলেন, যা আমি করলাম। অতঃপর তিনি হাসলেন। আমি প্রশ্ন করলাম, ‘হে আল্লাহর রাসূল! আপনি হাসলেন কেন?’ তিনি বললেন, “তোমার মহান রব্ব তাঁর সেই বান্দার প্রতি আশ্চার্যান্বিত হন, যখন সে বলে, ‘ইগফিরলী যুনূবী’ (অর্থাৎ আমার গুনাহসমূহ ক্ষমা করে দাও।) সে জানে যে, আমি (আল্লাহ) ছাড়া পাপরাশি আর কেউ ক্ষমা করতে পারে না।”"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by At-Termedhy - Narrated by Abu Daoud - Narrated by Ahmad",
+      "bn": "এটি তিরমিযী বর্ণনা করেছেন। - এটি আবূ দাঊদ বর্ণনা করেছেন। - এটি আহমাদ বর্ণনা করেছেন।",
+      "ar": "رواه أبو داود والترمذي وأحمد"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5271"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-6034",
+   "category": "occasions",
+   "source": "hadeethenc",
+   "title": {
+    "en": "When any one of you goes to his bed, let him dust off his bed with the end of his lower garment, for indeed he does not know what came unto it after he had left it",
+    "bn": "“যখন তোমাদের কেউ শয্যা গ্রহণ করবে, তখন সে যেন নিজ লুঙ্গির একাংশ দ্বারা তার বিছানাটা ঝেড়ে নেয়। কারণ, সে জানে না যে, তার অনুপস্থিতিতে কী কী জিনিস সেখানে এসেছে।",
+    "ar": "إذا أوى أحدكم إلى فراشه فَليَنْفُضْ فِرَاشَهُ بِدَاخِلَةِ إزَارِهِ فإنَّهُ لا يدري ما خلفه عليه"
+   },
+   "arabic": "عن أبي هريرة رضي الله عنه مرفوعاً: «إذا أوى أحدكم إلى فراشه فَليَنْفُضْ فِرَاشَهُ بِدَاخِلَةِ إزَارِهِ فإنَّهُ لا يدري ما خلفه عليه، ثم يقول: باسمك ربي وضعت جنبي، وبك أرفعه، إن أمسكت نفسي فارحمها، وإن أرسلتها، فاحفظها بما تحفظ به عبادك الصالحين».",
+   "text": {
+    "en": "Abu Hurayrah (may Allah be pleased with him) reported that the Prophet (may Allah's peace and blessings be upon him) said: \"When any one of you goes to his bed, let him dust off his bed with the end of his lower garment, for indeed he does not know what came unto it after he had left it. Then one should say: 'In Your Name, O my Lord, I place my side (on the bed), and by You I will lift it. If You take my soul, then have mercy on it, and if You send it, then protect it as You protect Your righteous slaves.'\"",
+    "bn": "আবূ হুরায়রা রাদিয়াল্লাহু ‘আনহু হতে মারফু‘ হিসেবে বর্ণিত, তিনি বলেন, রাসূলুল্লাহ সাল্লাল্লাহ আলাইহি ওয়াসাল্লাম বলেছেন, “যখন তোমাদের কেউ শয্যা গ্রহণ করবে, তখন সে যেন নিজ লুঙ্গির একাংশ দ্বারা তার বিছানাটা ঝেড়ে নেয়। কারণ, সে জানে না যে, তার অনুপস্থিতিতে কী কী জিনিস সেখানে এসেছে। তারপর এই দু‘আ পড়বে। অর্থাৎ, হে আমার রব! আমি তোমারই নামে আমার পার্শ্ব রাখলাম এবং তোমারই নামে তা উঠাব। অতএব যদি তুমি আমার আত্মাকে আবদ্ধ করে নাও, তাহলে তার প্রতি করুণা করো। আর যদি তা ছেড়ে দাও, তাহলে তাকে ঐ জিনিস দ্বারা হিফাযত কর, যার দ্বারা তুমি তোমার নেক বান্দাদের করে থাক।”"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Bukhari & Muslim",
+      "bn": "মুত্তাফাকুন ‘আলাইহি (বুখারী ও মুসলিম)।",
+      "ar": "متفق عليه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/6034"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-6206",
+   "category": "occasions",
+   "source": "hadeethenc",
+   "title": {
+    "en": "When we ascended (a high land), we used to say Takbīr, and when we descended, we used to say Tasbīh",
+    "bn": "আমরা উপরে উঠলে বলতাম, আল্লাহু আকবর। আর নিচে নামলে বলতাম সুবহানাল্লাহ।",
+    "ar": "كنا إذا صعدنا كبرنا، وإذا نزلنا سبحنا"
+   },
+   "arabic": "عن جابر رضي الله عنه قَالَ: كُنَّا إِذَا صَعِدْنَا كَبَّرْنَا، وَإِذَا نَزَلْنَا سَبَّحْنَا. \nعن ابن عمر رضي الله عنهما قالَ: كانَ النبيُّ صلى الله عليه وسلم وجيُوشُهُ إِذَا عَلَوا الثَّنَايَا كَبَّرُوا، وَإِذَا هَبَطُوا سَبَّحُوا.",
+   "text": {
+    "en": "Jābir (may Allah be pleased with him) reported: When we ascended (a high land), we used to say Takbīr, and when we descended, we used to say Tasbīh.\nIbn ‘Umar (may Allah be pleased with him) reported: When the Prophet (may Allah's peace and blessings be upon him) and his armies, ascended hills, they would say Takbīr, and when they descended, they  would say Tasbīh.",
+    "bn": "জাবির রাদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, তিনি বলেন, আমরা উপরে উঠলে বলতাম, আল্লাহু আকবর। আর নিচে নামলে বলতাম সুবহানাল্লাহ। ইবন উমার রাদিয়াল্লাহু আনহুমা থেকে বর্ণিত, তিনি বলেন, রাসূলুল্লাহ সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম বলেছেন, রাসূলুল্লাহ সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লামের সেনাদল যখন ‘সানায়া’ এর উপর উঠতেন তখন তাঁরা সকলে তাকবীর দিতেন। আর তা হতে নামতেন তখন তাসবীহ পাঠ করতেন।"
+   },
+   "grade": {
+    "en": "Sahih/Authentic with its two versions",
+    "bn": "উভয় বর্ণনাসহ সহীহ",
+    "ar": "صحيحان"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Bukhari - Narrated by Abu Daoud",
+      "bn": "এটি বুখারী বর্ণনা করেছেন। - এটি আবূ দাঊদ বর্ণনা করেছেন।",
+      "ar": "حديث جابر -رضي الله عنه- رواه البخاري.\nحديث ابن عمر -رضي الله عنهما- رواه أبو داود"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/6206"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-6335",
+   "category": "occasions",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Abu Sālih used to order us that if anyone of us wanted to sleep, he should lie on his right side",
+    "bn": "আমাদের কেউ যখন ঘুমানোর ইচ্ছা করত তখন আবূ সালেহ আমাদের নির্দেশ দিতেন যে, সে যেন তার ডান কাতের উপর শয়ন করে।",
+    "ar": "كان أبو صالح يأمرنا إذا أراد أحدنا أن ينام أن يضطجع على شقه الأيمن"
+   },
+   "arabic": "عن سهيل، قال: كان أبو صالح يأمرنا، إذا أراد أحدُنا أن ينامَ، أن يضطجعَ على شِقِّه الأيمن، ثم يقول: «اللهم ربَّ السماواتِ وربَّ الأرض وربَّ العرش العظيم، ربَّنا وربِّ كلِّ شيء، فالقَ الحَبِّ والنَّوى، ومُنْزِلَ التوراة والإنجيل والفُرقان، أعوذ بك من شرِّ كل شيء أنت آخذٌ بناصيتِه، اللهم أنت الأولُ فليس قبلك شيء، وأنت الآخرُ فليس بعدك شيء، وأنت الظاهرُ فليس فوقك شيء، وأنت الباطن فليس دونك شيء، اقضِ عنَّا الدِّينَ، وأغنِنا من الفقر» وكان يروي ذلك عن أبي هريرة، عن النبي صلى الله عليه وسلم .",
+   "text": {
+    "en": "Suhayl reported: Abu Sālih used to order us that if anyone of us wanted to sleep, he should lie on his right side, and then say: \"O Allah, Lord of the heavens and Lord of the earth and Lord of the Magnificent Throne! Our Lord, and the Lord of everything, the Cleaver of grains and date seeds, the Revealer of the Torah, the Gospel, and the Criterion (the Qur'an), I seek refuge with You from the evil of everything that You have grasp of its forelock (You have full control over it). O Allah, You are the First, there is nothing before You, You are the Last and there is nothing after You, You are the Highest and there is nothing above You, and You are the Nearest and there is nothing nearer than You. Remove the burden of debt from us and relieve us of poverty.\" Abu Sālih used to narrate this from Abu Hurayrah, who narrated it from the Prophet (may Allah's peace and blessings be upon him).",
+    "bn": "সুহাইল থেকে বর্ণিত, তিনি বলেন, আমাদের কেউ যখন ঘুমানোর ইচ্ছা করত তখন আবূ সালেহ আমাদের নির্দেশ দিতেন যে, সে যেন তার ডান কাতের উপর শয়ন করে। অতঃপর এ দো‘আ পাঠ করে, «اللهم ربَّ السماواتِ وربَّ الأرض وربَّ العرش العظيم، ربَّنا وربِّ كلِّ شيء، فالقَ الحَبِّ والنَّوى، ومُنْزِلَ التوراة والإنجيل والفُرقان، أعوذ بك من شرِّ كل شيء أنت آخذٌ بناصيتِه، اللهم أنت الأولُ فليس قبلك شيء، وأنت الآخرُ فليس بعدك شيء، وأنت الظاهرُ فليس فوقك شيء، وأنت الباطن فليس دونك شيء، اقضِ عنَّا الدِّينَ، وأغنِنا من الفقر» “হে আল্লাহ! হে সপ্ত আকাশের রব্ব, যমীনের রব্ব, মহান ‘আরশের রব্ব, আমাদের রব্ব ও প্রত্যেক বস্তুর রব্ব, হে শস্য-বীজ ও আঁটি বিদীর্ণকারী, হে তাওরাত, ইঞ্জীল ও কুরআন নাযিলকারী, আমি প্রত্যেক এমন বস্তুর অনিষ্ট থেকে আপনার নিকট আশ্রয় প্রার্থনা করি, যার (মাথার) অগ্রভাগ আপনি ধরে রেখেছেন (নিয়ন্ত্রণ করছেন)। হে আল্লাহ! আপনিই প্রথম, আপনার পূর্বে কিছুই ছিল না, আপনি সর্বশেষ, আপনার পরে কোনো কিছু থাকবে না, আপনি সব কিছুর উপরে, আপনার উপরে কিছুই নেই; আপনি সর্ব নিকটে, আপনার চেয়ে নিকটবর্তী কিছু নেই, আপনি আমাদের সমস্ত ঋণ পরিশোধ করে দিন এবং আমাদেরকে অভাবগ্রস্ততা থেকে অভাবমুক্ত করুন। এটি আবূ হুরায়রা রাদিয়াল্লাহু সূত্রে নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম থেকে বর্ণনা করা হতো।"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Muslim",
+      "bn": "এটি মুসলিম বর্ণনা করেছেন।",
+      "ar": "رواه مسلم"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/6335"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-3102",
+   "category": "occasions",
+   "source": "hadeethenc",
+   "title": {
+    "en": "These are the signs which Allah sends, not on account of the death of anyone or life of any one, but Allah sends them to frighten His servants thereby. So when you see any such thing, hasten to remember Him, supplicate Him, and beg pardon from Him",
+    "bn": "একবার রাসূলুল্লাহ সাল্লাল্লাহু আলাইইহ ওয়াসাল্লামের যুগে র্সূযগ্রহণ হল, তখন তিনি ভীত অবস্থায় উঠলনে ও কিয়ামত সংঘটিত হবার ভয় করতে লাগলেন, অবশেষে তিনি মাসজিদে আসেন ও দাঁড়িয়ে যান এবং সবচেয়ে দীর্ঘ কিয়াম ও সাজদা দ্বারা সালাত আদায় করেন। আমি কখনো তাকে তার সালাতে এরূপ করতে দেখেনি। অতঃপর তিনি বললেন, এগুলো হল নিদর্শন যা আল্লাহ্ পাঠিয়ে থাকেন, তা কারো মৃত্যু বা জন্মের কারণে হয় না। বরং আল্লাহ্ তা‘আলা এর মাধ্যমে তাঁর বান্দাদের সতর্ক করেন। কাজেই যখন তোমরা এর কিছু দেখতে পাবে, তখন ভীত অবস্থায় আল্লাহর যিকির, দু‘আ ও ইস্তিগ্ফারের দিকে ধাবিত হবে।",
+    "ar": "إن هذه الآيات التي يُرْسِلُهَا الله عز وجل : لا تكون لموت أحد ولا لحياته، ولكن الله يُرْسِلُهَا يُخَوِّفُ بها عباده، فإذا رأيتم منها شيئا فَافْزَعُوا إلى ذكر الله ودُعَائِهِ وَاسْتِغْفَارِهِ"
+   },
+   "arabic": "عن أبي موسى الأشعري رضي الله عنه قال: خَسَفَت الشمس على زمان رسول الله صلى الله عليه وسلم . فقام فَزِعًا، ويخشى أن تكون الساعة، حتى أتى المسجد، فقام، فصلى بأطول قيام وسجود، ما رأيته يفعله في صلاته قطُّ، ثم قال: إن هذه الآيات التي يُرْسِلُهَا الله عز وجل : لا تكون لموت أحد ولا لحياته، ولكن الله يُرْسِلُهَا يُخَوِّفُ بها عباده، فإذا رأيتم منها شيئا فَافْزَعُوا إلى ذكر الله و دُعَائِهِ وَاسْتِغْفَارِهِ.",
+   "text": {
+    "en": "Abu Mūsa al-Ash‘ari (may Allah be pleased with him) reported: The sun eclipsed during the time of the Messenger of Allah (may Allah's peace and blessings be upon him). He stood in great anxiety fearing that it might be the Doomsday, till he came to the mosque. He stood up to pray with prolonged standing and prostration such as I never saw him doing in prayer; and then he said: \"These are the signs which Allah sends, not on account of the death of anyone or life of any one, but Allah sends them to frighten His servants thereby. So when you see any such thing, hasten to remember Him, supplicate Him, and beg pardon from Him.\"",
+    "bn": "আবূ মূসা আল আশ‘আরী রাদয়ািল্লাহু আনহু হতে র্বণতি। তিনি বলনে, একবার রাসূলুল্লাহ সাল্লাল্লাহু আলাইইহ ওয়াসাল্লামের যুগে র্সূযগ্রহণ হল, তখন তিনি ভীত অবস্থায় উঠলনে ও কিয়ামত সংঘটিত হবার ভয় করতে লাগলেন, অবশেষে তিনি মাসজিদে আসেন ও দাঁড়িয়ে যান এবং সবচেয়ে দীর্ঘ কিয়াম ও সাজদা দ্বারা সালাত আদায় করেন। আমি কখনো তাকে তার সালাতে এরূপ করতে দেখেনি। অতঃপর তিনি বললেন, এগুলো হল নিদর্শন যা আল্লাহ্ পাঠিয়ে থাকেন, তা কারো মৃত্যু বা জন্মের কারণে হয় না। বরং আল্লাহ্ তা‘আলা এর মাধ্যমে তাঁর বান্দাদের সতর্ক করেন। কাজেই যখন তোমরা এর কিছু দেখতে পাবে, তখন ভীত অবস্থায় আল্লাহর যিকির, দু‘আ ও ইস্তিগ্ফারের দিকে ধাবিত হবে।"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Bukhari & Muslim",
+      "bn": "মুত্তাফাকুন ‘আলাইহি (বুখারী ও মুসলিম)।",
+      "ar": "متفق عليه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3102"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5976",
+   "category": "occasions",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Do not curse the wind. If you see what you dislike, then say: Allāhumma inna nas’aluka min khayri hādhihi ar-rīh wa khayri ma fīha wa khayri ma ’umirat bih, wa na’ūdhu bika min sharri hādhihi ar-rīh wa sharri ma fīha wa sharri ma ’umirat bih (O Allah, we ask you for the good of this wind, the good that is in it, and the good that it has been commanded to bring; and we seek refuge with You from the evil of this wind, the evil that is in it, and the evil it has been commanded to bring)",
+    "bn": "“তোমরা বাতাসকে গালি দিয়ো না, যখন তোমরা অপছন্দ কিছু দেখ, তখন বলো: হে আল্লাহ, তোমার নিকট এই বাতাস ও তার ভেতরে থাকা কল্যাণ এবং তাকে যে নির্দেশ করা হয়েছে, তার কল্যাণ প্রার্থনা করি আর তোমার নিকট এই বাতাস ও তার ভেতরে থাকা অনিষ্ট এবং তাকে যে নির্দেশ করা হয়েছে, তার অনিষ্ট থেকে পানাহ চাই।”",
+    "ar": "لا تسبوا الريح، فإذا رأيتم ما تكرهون فقولوا: اللهم إنا نسألك من خير هذه الريح وخير ما فيها وخير ما أمرت به، ونعوذ بك من شر هذه الريح وشر ما فيها وشر ما أمرت به"
+   },
+   "arabic": "عَنْ أُبَيِّ بْنِ كَعْبٍ رضي الله عنه قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: «لاَ تَسُبُّوا الرِّيحَ، فَإِذَا رَأَيْتُمْ مَا تَكْرَهُونَ فَقُولُوا: اللَّهُمَّ إِنَّا نَسْأَلُكَ مِنْ خَيْرِ هَذِهِ الرِّيحِ وَخَيْرِ مَا فِيهَا وَخَيْرِ مَا أُمِرَتْ بِهِ، وَنَعُوذُ بِكَ مِنْ شَرِّ هَذِهِ الرِّيحِ وَشَرِّ مَا فِيهَا وَشَرِّ مَا أُمِرَتْ بِهِ».",
+   "text": {
+    "en": "’Ubayy ibn Ka‘b (may Allah be pleased with him) reported: The Messenger of Allah (may Allah's peace and blessings be upon him) said: \"Do not curse the wind. If you see what you dislike, then say: Allāhumma inna nas’aluka min khayri hādhihi ar-rīh wa khayri ma fīha wa khayri ma ’umirat bih, wa na’ūdhu bika min sharri hādhihi ar-rīh wa sharri ma fīha wa sharri ma ’umirat bih (O Allah, we ask you for the good of this wind, the good that is in it, and the good that it has been commanded to bring; and we seek refuge with You from the evil of this wind, the evil that is in it, and the evil it has been commanded to bring).\"",
+    "bn": "উবাই ইবনু কা‘ব রদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলেছেন: “তোমরা বাতাসকে গালি দিয়ো না, যখন তোমরা অপছন্দ কিছু দেখ, তখন বলো: হে আল্লাহ, তোমার নিকট এই বাতাস ও তার ভেতরে থাকা কল্যাণ এবং তাকে যে নির্দেশ করা হয়েছে, তার কল্যাণ প্রার্থনা করি আর তোমার নিকট এই বাতাস ও তার ভেতরে থাকা অনিষ্ট এবং তাকে যে নির্দেশ করা হয়েছে, তার অনিষ্ট থেকে পানাহ চাই।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by At-Tirmidhi",
+      "bn": "এটি তিরমিযী বর্ণনা করেছেন।",
+      "ar": "رواه الترمذي"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5976"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-6014",
+   "category": "occasions",
+   "source": "hadeethenc",
+   "title": {
+    "en": "May a man's nose be rubbed in dust who, when I am mentioned in his presence, does not invoke blessings upon me. And may a man's nose be rubbed in dust who witnesses the month of Ramadan, then it passes without him being forgiven. And may a man's nose be rubbed in dust who has both his parents reach old age with him, yet they do not cause him to enter Paradise",
+    "bn": "“তার নাক ভূলুষ্ঠিত হোক যার কাছে আমার নাম উল্লেখিত হল, কিন্তু সে আমার উপর দরূদ পাঠ করেনি। ভূলুষ্ঠিত হোক তার নাক যার নিকট রমযান মাস এলো অথচ তার গুনাহ মাফ হয়ে যাওয়ার পূর্বেই তা পার হয়ে গেল। আর ভূলুষ্ঠিত হোক তার নাক যার নিকট তার বাবা-মা বৃদ্ধে উপনিত হলো, কিন্তু তারা তাকে জান্নাতে প্রবেশ করায়নি (সে তাদের সঙ্গে ভাল আচরণ করে জান্নাত অর্জন করেনি)”।",
+    "ar": "رغم أنف رجل ذكرت عنده فلم يصل علي، ورغم أنف رجل دخل عليه رمضان ثم انسلخ قبل أن يغفر له، ورغم أنف رجل أدرك عنده أبواه الكبر فلم يدخلاه الجنة"
+   },
+   "arabic": "عَنْ أَبِي هُرَيْرَةَ رضي الله عنه قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: «رَغِمَ أَنْفُ رَجُلٍ ذُكِرْتُ عِنْدَهُ فَلَمْ يُصَلِّ عَلَيَّ، وَرَغِمَ أَنْفُ رَجُلٍ دَخَلَ عَلَيْهِ رَمَضَانُ ثُمَّ انْسَلَخَ قَبْلَ أَنْ يُغْفَرَ لَهُ، وَرَغِمَ أَنْفُ رَجُلٍ أَدْرَكَ عِنْدَهُ أَبَوَاهُ الكِبَرَ فَلَمْ يُدْخِلاَهُ الجَنَّةَ».",
+   "text": {
+    "en": "Abu Hurayrah (may Allah be pleased with him) reported: The Messenger of Allah (may Allah's peace and blessings be upon him) said: \"May a man's nose be rubbed in dust who, when I am mentioned in his presence, does not invoke blessings upon me. And may a man's nose be rubbed in dust who witnesses the month of Ramadan, then it passes without him being forgiven. And may a man's nose be rubbed in dust who has both his parents reach old age with him, yet they do not cause him to enter Paradise.\"",
+    "bn": "আবূ হুরাইরা রদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, তিনি বলেন, রাসূলুল্লাহ সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম বলেছেন: “তার নাক ভূলুষ্ঠিত হোক যার কাছে আমার নাম উল্লেখিত হল, কিন্তু সে আমার উপর দরূদ পাঠ করেনি। ভূলুষ্ঠিত হোক তার নাক যার নিকট রমযান মাস এলো অথচ তার গুনাহ মাফ হয়ে যাওয়ার পূর্বেই তা পার হয়ে গেল। আর ভূলুষ্ঠিত হোক তার নাক যার নিকট তার বাবা-মা বৃদ্ধে উপনিত হলো, কিন্তু তারা তাকে জান্নাতে প্রবেশ করায়নি (সে তাদের সঙ্গে ভাল আচরণ করে জান্নাত অর্জন করেনি)”।"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by At-Tirmidhi and Ahmad",
+      "bn": "এটি তিরিমিযী ও আহমাদ বর্ণনা করেছেন।",
+      "ar": "رواه الترمذي وأحمد"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/6014"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5024",
+   "category": "hardship",
+   "source": "hadeethenc",
+   "title": {
+    "en": "O Allah, You are my Supporter and my Helper. With Your help I get strength, and with Your help I pounce upon the enemy and defeat it, and with Your help I fight",
+    "bn": "হে আল্লাহ! আপনি আমার সহযোগী ও সাহায্যকারী, কেবল আপনার সাহায্যেই অবস্থার পরিবর্তন করি, কেবল আপনার সাহায্যেই আক্রমণ করি এবং কেবল আপনার সাহায্যেই যুদ্ধ করি।",
+    "ar": "اللهم أنت عضدي ونصيري، بك أحول، وبك أصول، وبك أقاتل"
+   },
+   "arabic": "عن أنس بن مالك رضي الله عنه قال: كان رسول الله صلى الله عليه وسلم إذا غزا، قال: «اللهم أنت عَضُدِي ونَصِيرِي، بِكَ أَحُول، وبِكَ أَصُول، وبك أقاتل».",
+   "text": {
+    "en": "Anas ibn Mālik (may Allah be pleased with him) reported: Whenever the Messenger of Allah (may Allah's peace and blessings be upon him) set out to participate in war, he would say: \"O Allah, You are my Supporter and my Helper. With Your help I get strength, and with Your help I pounce upon the enemy and defeat it, and with Your help I fight.\"",
+    "bn": "আনাস ইবন মালিক রাদিয়াল্লাহু ‘আনহু থেকে মারফূ‘ সনদে বর্ণিত, রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম যখন যুদ্ধ আরম্ভ করতেন তখন বলতেন, “হে আল্লাহ! আপনি আমার সহযোগী ও সাহায্যকারী, কেবল আপনার সাহায্যেই অবস্থার পরিবর্তন করি, কেবল আপনার সাহায্যেই আক্রমণ করি এবং কেবল আপনার সাহায্যেই যুদ্ধ করি।”"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by At-Termedhy - Narrated by Abu Daoud",
+      "bn": "এটি তিরমিযী বর্ণনা করেছেন। - এটি আবূ দাঊদ বর্ণনা করেছেন।",
+      "ar": "رواه أبو داود والترمذي"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5024"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5473",
+   "category": "hardship",
+   "source": "hadeethenc",
+   "title": {
+    "en": "O Allah, we ask You to ward them off (from their throats), and we seek Your protection against their evil",
+    "bn": "হে আল্লাহ আমরা তাদের মোকাবিলায় আপনাকেই তাদের গলায় রাখছি এবং তাদের অনিষ্ট থেকে আপনার কাছে আশ্রয় চাচ্ছি।",
+    "ar": "اللهم إنا نجعلك في نحورهم ونعوذ بك من شرورهم"
+   },
+   "arabic": "عن أبي موسى الأشعري رضي الله عنه كَانَ إذا خَافَ قوماً، قالَ: «اللَّهُمَّ إنَّا نَجْعَلُكَ في نُحُورِهِمْ، وَنَعُوذُ بِكَ مِنْ شُرُورِهِمْ».",
+   "text": {
+    "en": "Abu Mūsa al-Ash‘ari (may Allah be pleased with him) reported: When he feared mischief from some people, he would say: \"O Allah, We ask You to ward them off (from their throats), and we seek Your protection against their evil.\"",
+    "bn": "আবূ মুসা আশ‘আরী রাদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, রাসূলুল্লাহ সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম যখন কোনো সম্প্রদায়ের দ্বারা ক্ষতির আশংকা করতেন তখন বলতেন, “হে আল্লাহ আমরা তাদের মোকাবিলায় আপনাকেই তাদের গলায় রাখছি এবং তাদের অনিষ্ট থেকে আপনার কাছে আশ্রয় চাচ্ছি।”"
+   },
+   "grade": {
+    "en": "Its chain of narrators is Sahih/Authentic",
+    "bn": "হাদীসটির সনদ সহীহ।",
+    "ar": "إسناده صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "An-Nasaa’i - Narrated by Abu Daoud - Narrated by Ahmad",
+      "bn": "এটি নাসাঈ বর্ণনা করেছেন। - এটি আবূ দাঊদ বর্ণনা করেছেন। - এটি আহমাদ বর্ণনা করেছেন।",
+      "ar": "رواه أبو داود والنسائي وأحمد"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5473"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-4949",
+   "category": "hardship",
+   "source": "hadeethenc",
+   "title": {
+    "en": "How can I be at ease when the one with the trumpet has put his lips to the trumpet waiting to hear the order to blow it?",
+    "bn": "‘‘আমি কেমন করে হাসিখুশি করব, অথচ শিঙ্গা ওয়ালা (ইস্রাফীল তো ফুৎকার দেওয়ার জন্য) শিঙ্গা মুখে ধরে আছেন। আর তিনি কান লাগিয়ে আছেন যে, তাঁকে কখন ফুৎকার দেওয়ার আদেশ দেওয়া হবে এবং তিনি ফুৎকার দেবেন।’",
+    "ar": "كَيْفَ أَنْعَمُ! وصَاحِبُ القَرْنِ قَدِ التَقَمَ القَرْنَ، واسْتَمَعَ الإِذْنَ مَتَى يُؤْمَرُ بالنَّفْخِ فَيَنْفُخُ"
+   },
+   "arabic": "عن أبي سعيد الخدري رضي الله عنه مرفوعاً: «كَيْفَ أَنْعَمُ! وصَاحِبُ القَرْنِ قَدِ التَقَمَ القَرْنَ، واسْتَمَعَ الإِذْنَ مَتَى يُؤْمَرُ بالنَّفْخِ فَيَنْفُخُ»، فَكَأَنَّ ذَلِكَ ثَقُلَ على أصحابِ رسولِ اللهِ صلى الله عليه وسلم فقال لهم: «قُولُوا: حَسْبُنَا اللهُ ونِعْمَ الوَكِيلُ».",
+   "text": {
+    "en": "Abu Sa‘īd al-Khudri (may Allah be pleased with him) reported that the Prophet (may Allah's peace and blessings be upon him) said: \"How can I be at ease when the one with the trumpet has put his lips to the trumpet waiting to hear the order to blow it?\" This very much distressed the Companions, so he said to them: \"Say: {Sufficient for us is Allah, and (He is) the best Disposer of affairs}.\"",
+    "bn": "আবূ সা‘ঈদ খুদরী রাদিয়াল্লাহু ‘আনহু বলেন, রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলেছেন, ‘‘আমি কেমন করে হাসিখুশি করব, অথচ শিঙ্গা ওয়ালা (ইস্রাফীল তো ফুৎকার দেওয়ার জন্য) শিঙ্গা মুখে ধরে আছেন। আর তিনি কান লাগিয়ে আছেন যে, তাঁকে কখন ফুৎকার দেওয়ার আদেশ দেওয়া হবে এবং তিনি ফুৎকার দেবেন।’’ অতঃপর এ কথা যেন রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম এর সাহাবীদের জন্য ভারী বোধ হল। সুতরাং তিনি তাঁদেরকে বললেন, ‘‘তোমরা বল, ‘হাসবুনাল্লাহু অনি‘মাল অকীল।’ অর্থাৎ আল্লাহই আমাদের জন্য যথেষ্ট এবং উত্তম সাহায্যকারী।’’"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by At-Termedhy - Narrated by Ahmad",
+      "bn": "এটি তিরমিযী বর্ণনা করেছেন। - এটি আহমাদ বর্ণনা করেছেন।",
+      "ar": "رواه الترمذي وأحمد"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/4949"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5141",
+   "category": "hardship",
+   "source": "hadeethenc",
+   "title": {
+    "en": "The Prophet of Allah (may Allah's peace and blessings be upon him) used to say during times of distress: \"There is no god but Allah, the Most Great, the Forbearing. There is no god but Allah, the Lord of the Mighty Throne. There is no god but Allah, the Lord of the heavens, the Lord of the earth, and the Lord of the Noble Throne",
+    "bn": "নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বিপদের সময় বলতেন, «لَا إِلَهَ إِلَّا اللهُ الْعَظِيمُ الْحَلِيمُ، لَا إِلَهَ إِلَّا اللهُ رَبُّ الْعَرْشِ الْعَظِيمِ، لَا إِلَهَ إِلَّا اللهُ رَبُّ السَّمَاوَاتِ وَرَبُّ الْأَرْضِ وَرَبُّ الْعَرْشِ الْكَرِيمِ» “আল্লাহ ছাড়া কোনো সত্য ইলাহ নেই, যিনি মহান ও পরম সহিষ্ণু। আল্লাহ ব্যতীত কোনো সত্য ইলাহ নেই, তিনি মহা ‘আরশের রব। আল্লাহ ব্যতীত কোনো সত্য ইলাহ নেই, তিনি আসমানের রব, জমিনের রব এবং মর্যাদাবান ‘আরশের রব।”",
+    "ar": "أن نبي الله صلى الله عليه وسلم كان يقول عند الكرب: لا إله إلا الله العظيم الحليم، لا إله إلا الله رب العرش العظيم، لا إله إلا الله رب السماوات ورب الأرض ورب العرش الكريم"
+   },
+   "arabic": "عَنِ ابْنِ عَبَّاسٍ رضي الله عنهما: أَنَّ نَبِيَّ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ كَانَ يَقُولُ عِنْدَ الْكَرْبِ: «لَا إِلَهَ إِلَّا اللهُ الْعَظِيمُ الْحَلِيمُ، لَا إِلَهَ إِلَّا اللهُ رَبُّ الْعَرْشِ الْعَظِيمِ، لَا إِلَهَ إِلَّا اللهُ رَبُّ السَّمَاوَاتِ وَرَبُّ الْأَرْضِ وَرَبُّ الْعَرْشِ الْكَرِيمِ».",
+   "text": {
+    "en": "Ibn ‘Abbās (may Allah be pleased with him and his father) reported: The Prophet of Allah (may Allah's peace and blessings be upon him) used to say during times of distress: \"There is no god but Allah, the Most Great, the Forbearing. There is no god but Allah, the Lord of the Mighty Throne. There is no god but Allah, the Lord of the heavens, the Lord of the earth, and the Lord of the Noble Throne.\"",
+    "bn": "ইবনু ’আব্বাস রদিয়াল্লাহু ‘আনহুমা থেকে বর্ণিত, নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বিপদের সময় বলতেন, «لَا إِلَهَ إِلَّا اللهُ الْعَظِيمُ الْحَلِيمُ، لَا إِلَهَ إِلَّا اللهُ رَبُّ الْعَرْشِ الْعَظِيمِ، لَا إِلَهَ إِلَّا اللهُ رَبُّ السَّمَاوَاتِ وَرَبُّ الْأَرْضِ وَرَبُّ الْعَرْشِ الْكَرِيمِ» “আল্লাহ ছাড়া কোনো সত্য ইলাহ নেই, যিনি মহান ও পরম সহিষ্ণু। আল্লাহ ব্যতীত কোনো সত্য ইলাহ নেই, তিনি মহা ‘আরশের রব। আল্লাহ ব্যতীত কোনো সত্য ইলাহ নেই, তিনি আসমানের রব, জমিনের রব এবং মর্যাদাবান ‘আরশের রব।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Agreed upon",
+      "bn": "সহীহ বুখারী ও মুসলিম",
+      "ar": "متفق عليه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5141"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-2932",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "O ‘Abbās, O uncle of the Messenger of Allah, ask Allah for safety in this life and the Hereafter",
+    "bn": "“হে আব্বাস, হে আল্লাহর রাসূলের চাচা! আল্লাহ তা’আলার নিকট আপনি পৃথিবী ও আখিরাতের শান্তি ও নিরাপত্তা প্রার্থনা করুন”।",
+    "ar": "يا عباس، يا عم رسول الله، سل الله العافية في الدنيا والآخرة"
+   },
+   "arabic": "عَنِ العَبَّاسِ بْنِ عَبْدِ الْمُطَّلِبِ رَضيَ اللهُ عنهُ قَالَ: قُلْتُ: يَا رَسُولَ اللهِ، عَلِّمْنِي شَيْئًا أَسْأَلُهُ اللَّهَ عَزَّ وَجَلَّ. قَالَ: «سَلِ اللَّهَ العَافِيَةَ»، فَمَكَثْتُ أَيَّامًا ثُمَّ جِئْتُ فَقُلْتُ: يَا رَسُولَ اللهِ، عَلِّمْنِي شَيْئًا أَسْأَلُهُ اللَّهَ. فَقَالَ لِي: «يَا عَبَّاسُ، يَا عَمَّ رَسُولِ اللهِ، سَلِ اللَّهَ العَافِيَةَ فِي الدُّنْيَا وَالآخِرَةِ».",
+   "text": {
+    "en": "Al-‘Abbās ibn ‘Abdul-Muttalib (may Allah be pleased with him) reported: I said: \"O Messenger of Allah, teach me something that I may ask Allah Almighty for.\" He said: \"Ask Allah for safety.\" After some days, I went to him and said: \"O Messenger of Allah, teach me something that I may ask Allah for.\" He said to me: \"O ‘Abbās, O uncle of the Messenger of Allah, ask Allah for safety in this life and the Hereafter.\"",
+    "bn": "আল-আব্বাস ইবনু আবদিল মুত্তালিব রাদিয়াল্লাহু হতে বর্ণিত আছে, তিনি বলেন, আমি বললাম, হে আল্লাহর রাসূল! এমন কিছু আমাকে শিখিয়ে দিন, যা আল্লাহ তা’আলার নিকট আমি প্রার্থনা করতে পারি। তিনি বললেনঃ “আল্লাহ তা’আলার নিকট আপনি শান্তি ও নিরাপত্তা কামনা করুন”। কিছু দিন যাওয়ার পর আবার গিয়ে আমি বললাম, হে আল্লাহর রাসূল! এমন কিছু আমাকে শিখিয়ে দিন যা আমি আল্লাহ তা’আলার কাছে প্রার্থনা করতে পারি। তিনি আমাকে বললেনঃ “হে আব্বাস, হে আল্লাহর রাসূলের চাচা! আল্লাহ তা’আলার নিকট আপনি পৃথিবী ও আখিরাতের শান্তি ও নিরাপত্তা প্রার্থনা করুন”।"
+   },
+   "grade": {
+    "en": "Sahih/Authentic by virtue of corroborating evidence",
+    "bn": "সহীহ লি-গাইরিহী",
+    "ar": "صحيح لغيره"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by At-Tirmidhi and Ahmad",
+      "bn": "এটি তিরিমিযী ও আহমাদ বর্ণনা করেছেন।",
+      "ar": "رواه الترمذي وأحمد"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/2932"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-3142",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "The Messenger of Allah (may Allah's peace and blessings be upon him) would often say: \"O Turner of the hearts, make my heart firm upon Your religion",
+    "bn": "রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম যে দু’আ অধিক পাঠ করতেনঃ«يَا مُقَلِّبَ القُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ» “হে অন্তরসমূহের পরিবর্তনকারী! আমার অন্তরকে তোমার দীনের উপর প্রতিষ্ঠিত (দৃঢ়) রাখো।",
+    "ar": "كان رسول الله صلى الله عليه وسلم يكثر أن يقول: يا مقلب القلوب ثبت قلبي على دينك"
+   },
+   "arabic": "عَنْ أَنَسٍ رضي الله عنه قَالَ: كَانَ رَسُولُ اللهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُكْثِرُ أَنْ يَقُولَ: «يَا مُقَلِّبَ القُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ»، فَقُلْتُ: يَا رَسُولَ اللهِ، آمَنَّا بِكَ وَبِمَا جِئْتَ بِهِ فَهَلْ تَخَافُ عَلَيْنَا؟ قَالَ: «نَعَمْ، إِنَّ القُلُوبَ بَيْنَ أُصْبُعَيْنِ مِنْ أَصَابِعِ اللهِ يُقَلِّبُهَا كَيْفَ يَشَاءُ».",
+   "text": {
+    "en": "Anas (may Allah be pleased with him) reported: The Messenger of Allah (may Allah's peace and blessings be upon him) would often say: \"O Turner of the hearts, make my heart firm upon Your religion.\" I said: \"O Messenger of Allah, we have believed in you and what you have come with. Do you fear for us?\" He said: \"Yes! Indeed, the hearts are between two of the Fingers of Allah and He turns them as He wishes.\"",
+    "bn": "আনাস রদিয়াল্লাহু ‘আনহু হতে বর্ণিত, তিনি বলেছেন: রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম যে দু’আ অধিক পাঠ করতেনঃ«يَا مُقَلِّبَ القُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ» “হে অন্তরসমূহের পরিবর্তনকারী! আমার অন্তরকে তোমার দীনের উপর প্রতিষ্ঠিত (দৃঢ়) রাখো। আমি বললাম, হে আল্লাহর রাসূল (সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম)। আমরা ঈমান এনেছি আপনার উপর এবং আপনি যা নিয়ে এসেছেন তার উপর। আপনি আমাদের ব্যাপারে কি কোনরকম আশংকা করেন? তিনি বললেনঃ হ্যাঁ, কেননা, আল্লাহ তা’আলার আঙ্গুলসমূহের মধ্যকার দুটি আঙ্গুলের মাঝে সমস্ত অন্তরই অবস্থিত। তিনি যেভাবে ইচ্ছা তা পরিবর্তন করেন”।"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by At-Tirmidhi and Ahmad",
+      "bn": "এটি তিরিমিযী ও আহমাদ বর্ণনা করেছেন।",
+      "ar": "رواه الترمذي وأحمد"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3142"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5482",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "O Allah, set right for me my religion that is the safeguard of my affairs",
+    "bn": "“হে আল্লাহ! আপনি আমার দ্বীনকে শুধরে দিন যা আমার সকল কর্মের হিফাযতকারী",
+    "ar": "اللهم أصلح لي ديني الذي هو عصمة أمري"
+   },
+   "arabic": "عَنْ أَبِي هُرَيْرَةَ رضي الله عنه قَالَ: كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: «اللهُمَّ أَصْلِحْ لِي دِينِي الَّذِي هُوَ عِصْمَةُ أَمْرِي، وَأَصْلِحْ لِي دُنْيَايَ الَّتِي فِيهَا مَعَاشِي، وَأَصْلِحْ لِي آخِرَتِي الَّتِي فِيهَا مَعَادِي، وَاجْعَلِ الْحَيَاةَ زِيَادَةً لِي فِي كُلِّ خَيْرٍ، وَاجْعَلِ الْمَوْتَ رَاحَةً لِي مِنْ كُلِّ شَرٍّ».",
+   "text": {
+    "en": "Abu Hurayrah (may Allah be pleased with him) reported: The Messenger of Allah (may Allah's peace and blessings be upon him) used to say: \"O Allah, set right for me my religion that is the safeguard of my affairs, and set right for me my world wherein my living is, and set right for me my Hereafter wherein my return is, and make life an increase for me in every good, and make death a relief for me from every evil.\"",
+    "bn": "আবূ হুরাইরা রদিয়াল্লাহু আনহু থেকে বর্ণিত, তিনি বলেন: রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলতেন: “হে আল্লাহ! আপনি আমার দ্বীনকে শুধরে দিন যা আমার সকল কর্মের হিফাযতকারী। আমার পার্থিব জীবনকে শুধরে দিন যাতে আমার জীবিকা রয়েছে। আমার পরকালকে শুধরে দিন যাতে আমার প্রত্যাবর্তনস্থল রয়েছে। আমার জন্য হায়াতকে প্রত্যেক কল্যাণে বৃদ্ধি করুন এবং মৃত্যুকে প্রত্যেক অকল্যাণ থেকে পরিত্রাণদায়ক করুন।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Muslim",
+      "bn": "ইমাম মুসলিম এটি বর্ণনা করেছেন",
+      "ar": "رواه مسلم"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5482"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5483",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "O Lord, forgive me my sin, my ignorance, my excess in all of my affairs, and whatever You are better aware of than me. O Allah, forgive me my sins, my deliberate sins, my ignorant sins, my humorous sins, and all of this I have committed. O Allah, forgive what I have done and what I have left undone, what I have committed secretly and what I have committed openly; You are the Advancer and You are the Delayer, and You have absolute power over everything",
+    "bn": "“হে আল্লাহ! আপনি ক্ষমা করে দিন আমার অনিচ্ছাকৃত গুনাহ, আমার অজ্ঞতা, আমার কাজের সকল বাড়াবাড়ি এবং আমার যেসব গুনাহ আপনি আমার চেয়ে অধিক জানেন। হে আল্লাহ! আপনি ক্ষমা করে দিন আমার ভুল-ত্রুটি, আমার ইচ্ছাকৃত গুনাহ ও আমার অজ্ঞতা এবং আমার উপহাসমূলক গুনাহ আর এ রকম গুনাহ যা আমার মধ্যে আছে। হে আল্লাহ! আপনি আমাকে ক্ষমা করে দিন যেসব গুনাহ আমি আগে করেছি ও পরে করবো এবং যা আমি গোপনে করেছি ও প্রকাশ্যে করেছি। আপনিই অগ্রবর্তী করেন, আপনিই পশ্চাদবর্তী করেন এবং আপনিই সব বিষয়োপরি সর্বশক্তিমান”।",
+    "ar": "رب اغفر لي خطيئتي وجهلي، وإسرافي في أمري كله، وما أنت أعلم به مني، اللهم اغفر لي خطاياي، وعمدي وجهلي وهزلي، وكل ذلك عندي، اللهم اغفر لي ما قدمت وما أخرت، وما أسررت وما أعلنت، أنت المقدم وأنت المؤخر، وأنت على كل شيء قدير"
+   },
+   "arabic": "عَنِ أَبِي مُوسَى رضي الله عنه، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَنَّهُ كَانَ يَدْعُو بِهَذَا الدُّعَاءِ: «رَبِّ اغْفِرْ لِي خَطِيئَتِي وَجَهْلِي، وَإِسْرَافِي فِي أَمْرِي كُلِّهِ، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي، اللَّهُمَّ اغْفِرْ لِي خَطَايَايَ، وَعَمْدِي وَجَهْلِي وَهَزْلِي، وَكُلُّ ذَلِكَ عِنْدِي، اللَّهُمَّ اغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ، وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ، أَنْتَ المُقَدِّمُ وَأَنْتَ المُؤَخِّرُ، وَأَنْتَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ».",
+   "text": {
+    "en": "Abu Mūsa (may Allah be pleased with him) reported that the Prophet (may Allah's peace and blessings be upon him) used to invoke Allah with this supplication: \"O Lord, forgive me my sin, my ignorance, my excess in all of my affairs, and whatever You are better aware of than me. O Allah, forgive me my sins, my deliberate sins, my ignorant sins, my humorous sins, and all of this I have committed. O Allah, forgive what I have done and what I have left undone, what I have committed secretly and what I have committed openly; You are the Advancer and You are the Delayer, and You have absolute power over everything.\"",
+    "bn": "আবূ মূসা রাদিয়াল্লাহু আনহু হতে বর্ণিত যে, নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম এ দু’আ করতেন: “হে আল্লাহ! আপনি ক্ষমা করে দিন আমার অনিচ্ছাকৃত গুনাহ, আমার অজ্ঞতা, আমার কাজের সকল বাড়াবাড়ি এবং আমার যেসব গুনাহ আপনি আমার চেয়ে অধিক জানেন। হে আল্লাহ! আপনি ক্ষমা করে দিন আমার ভুল-ত্রুটি, আমার ইচ্ছাকৃত গুনাহ ও আমার অজ্ঞতা এবং আমার উপহাসমূলক গুনাহ আর এ রকম গুনাহ যা আমার মধ্যে আছে। হে আল্লাহ! আপনি আমাকে ক্ষমা করে দিন যেসব গুনাহ আমি আগে করেছি ও পরে করবো এবং যা আমি গোপনে করেছি ও প্রকাশ্যে করেছি। আপনিই অগ্রবর্তী করেন, আপনিই পশ্চাদবর্তী করেন এবং আপনিই সব বিষয়োপরি সর্বশক্তিমান”।"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Agreed upon",
+      "bn": "সহীহ বুখারী ও মুসলিম",
+      "ar": "متفق عليه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5483"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5485",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "O Allah, I ask You for well-being in this world and the Hereafter",
+    "bn": "’’হে আল্লাহ! আমি আপনার নিকট দুনিয়া ও আখিরাতে নিরাপত্তা চাই",
+    "ar": "اللهم إني أسألك العافية في الدنيا والآخرة"
+   },
+   "arabic": "عَنِ ابنِ عُمَرَ رضي الله عنهما قَالَ: لَمْ يَكُنْ رَسُولُ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَدَعُ هَؤُلَاءِ الدَّعَوَاتِ، حِينَ يُمْسِي وَحِينَ يُصْبِحُ: «اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي، اللَّهُمَّ اسْتُرْ عَوْرَتِي -أَو: عَوْرَاتِي- وَآمِنْ رَوْعَاتِي، اللَّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَيَّ، وَمِنْ خَلْفِي، وَعَنْ يَمِينِي، وَعَنْ شِمَالِي، وَمِنْ فَوْقِي، وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي».",
+   "text": {
+    "en": "Ibn ‘Umar (may Allah be pleased with him and his father) reported: The Messenger of Allah (may Allah's peace and blessings be upon him) never abandoned these supplications in the evening and the morning: \"O Allah, I ask You for well-being in this world and the Hereafter. O Allah, I ask You for pardon and well-being in my religion, my worldly life, my family, and my wealth. O Allah, conceal my imperfection—or  my imperfections—and secure my fears. O Allah, protect me from before me, from behind me, from my right, from my left, and from above me, and I seek refuge with Your greatness from being suddenly killed from beneath me.\"",
+    "bn": "ইবনু উমার রাদিয়াল্লাহু ‘আনহুমা থেকে বর্ণিত, তিনি বলেন: রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম সকাল ও সন্ধ্যায় উপনীত হয়ে এ দু’আগুলো পড়া ছেড়ে দিতেন না: ’’হে আল্লাহ! আমি আপনার নিকট দুনিয়া ও আখিরাতে নিরাপত্তা চাই। হে আল্লাহ! আমি আপনার নিকট ক্ষমা এবং আমার দ্বীন , দুনিয়া, পরিবার ও সম্পদের নিরাপত্তা চাই। হে আল্লাহ! আপনি আমার দোষত্রুটিগুলো ঢেকে রাখুন এবং ভীতিপ্রদ বিষয়সমূহ থেকে আমাকে নিরাপদ রাখুন। হে আল্লাহ! আপনি আমাকে হেফাযাত করুন আমার সম্মুখ থেকে, আমার পিছন দিক থেকে, আমার ডান দিক থেকে, আমার বাম দিক থেকে এবং আমার উপর দিক থেকে। হে আল্লাহ! আমি আপনার মর্যাদার ওয়াসিলায় মাটিতে ধসে যাওয়া থেকে আপনার কাছে আশ্রয় চাইছি”।"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Abu Dāwūd, An-Nasā’i, Ibn Mājah, and Ahmad",
+      "bn": "এটি আবূ দাঊদ, নাসায়ী, ইবনে মাজাহ ও আহমাদ বর্ণনা করেছেন।",
+      "ar": "رواه أبو داود والنسائي وابن ماجه وأحمد"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5485"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5487",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "O Allah, I ask You for all that is good, the immediate and the deferred thereof, what I know and what I do not know. And I seek refuge with You from all that is evil, the immediate and the deferred thereof, what I know and what I do not know",
+    "bn": "“হে আল্লাহ! আমি আপনার নিকট আমার জানা-অজানা এখন ও পরে ইহকাল ও পরকালের যাবতীয় কল্যাণ প্রার্থনা করি। হে আল্লাহ! আমি আপনার নিকট আমার জানা-অজানা এখন ও পরে ইহকাল ও পরকালের যাবতীয় অনিষ্ট থেকে আশ্রয় প্রার্থনা করি",
+    "ar": "اللهم إني أسألك من الخير كله، عاجله وآجله، ما علمت منه وما لم أعلم، وأعوذ بك من الشر كله، عاجله وآجله، ما علمت منه وما لم أعلم"
+   },
+   "arabic": "عَنْ عَائِشَةَ أُمِّ المُؤْمِنينَ رضي الله عنها أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَلَّمَهَا هَذَا الدُّعَاءَ: «اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ الْخَيْرِ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْتُ مِنْهُ وَمَا لَمْ أَعْلَمْ، وَأَعُوذُ بِكَ مِنْ الشَّرِّ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْتُ مِنْهُ وَمَا لَمْ أَعْلَمْ، اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ خَيْرِ مَا سَأَلَكَ عَبْدُكَ وَنَبِيُّكَ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا عَاذَ بِهِ عَبْدُكَ وَنَبِيُّكَ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ، وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ أَوْ عَمَلٍ، وَأَعُوذُ بِكَ مِنْ النَّارِ، وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ أَوْ عَمَلٍ، وَأَسْأَلُكَ أَنْ تَجْعَلَ كُلَّ قَضَاءٍ قَضَيْتَهُ لِي خَيْرًا».",
+   "text": {
+    "en": "‘Ā’ishah, Mother of the Believers (may Allah be pleased with her), reported that the Messenger of Allah (may Allah's peace and blessings be upon him) taught her this supplication: \"O Allah, I ask You for all that is good, the immediate and the deferred thereof, what I know and what I do not know. And I seek refuge with You from all that is evil, the immediate and the deferred thereof, what I know and what I do not know. O Allah, I ask You for the good that Your slave and Prophet asked You for, and I seek refuge with You from the evil that Your slave and Prophet sought refuge from. O Allah, I ask You for Paradise and what brings one closer to it of words or deeds, and I seek refuge with You from the Fire and from what brings one closer to it of words or deeds, and I ask You to make every decree that You have decreed for me good.\"",
+    "bn": "’আয়িশাহ রাদিয়াল্লাহু আনহা থেকে বর্ণিত, নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম তাঁকে এই দু’আ শিখিয়েছেন: “হে আল্লাহ! আমি আপনার নিকট আমার জানা-অজানা এখন ও পরে ইহকাল ও পরকালের যাবতীয় কল্যাণ প্রার্থনা করি। হে আল্লাহ! আমি আপনার নিকট আমার জানা-অজানা এখন ও পরে ইহকাল ও পরকালের যাবতীয় অনিষ্ট থেকে আশ্রয় প্রার্থনা করি। হে আল্লাহ! আপনার বান্দা ও আপনার নবী মুহাম্মদ সাল্লাল্লাহ আলাইহি ওয়াসাল্লাম আপনার নিকট যেসব কল্যাণ প্রার্থনা করেছেন আমিও আপনার নিকট সেসব কল্যাণ প্রার্থনা করি। আর আপনার বান্দা ও নবী যে সব ক্ষতি থেকে আশ্রয় প্রার্থনা করেছেন আমিও আপনার নিকট সে সব ক্ষতি থেকে আশ্রয় প্রার্থনা করি। হে আল্লাহ! আমি আপনার নিকট জান্নাত এবং যেসব কথা ও কাজ জান্নাতের নিকটবর্তী করে দেয় তা প্রার্থনা করি। আর আমি আপনার নিকট জাহান্নাম থেকে এবং যে সব কথা ও কাজ জাহান্নামের নিকটবর্তী করে দেয় তা থেকে আশ্রয় চাই। আমি আপনার কাছে চাই যে, আপনি আমার জন্য যেসব ফায়সালা করেন তার প্রত্যেকটিকে কল্যাণকর করুন।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Ibn Mājah and Ahmad",
+      "bn": "এটি ইবনে মাজাহ ও আহমদ বর্ণনা করেছেন।",
+      "ar": "رواه ابن ماجه وأحمد"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5487"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5488",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "O Allah, I seek refuge with You from the removal of Your favor, the change of Your well-being, the suddenness of Your calamity, and all of Your wrath",
+    "bn": "হে আল্লাহ! আমি তোমার নিকট আশ্রয় চাই নি’আমাত দূর হয়ে যাওয়া হতে, তোমার দেয়া সুস্থতা এমনকি নিরাপত্তা পরিবর্তন হয়ে যাওয়া থেকে, তোমার অকস্মাৎ শাস্তি আসা হতে এবং তোমার সকল প্রকার অসন্তুষ্টি থেকে\"।",
+    "ar": "اللهم إني أعوذ بك من زوال نعمتك، وتحول عافيتك، وفجاءة نقمتك، وجميع سخطك"
+   },
+   "arabic": "عَنْ عَبْدِ اللهِ بْنِ عُمَرَ رضي الله عنهما قَالَ: كَانَ مِنْ دُعَاءِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «اللهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ، وَتَحَوُّلِ عَافِيَتِكَ، وَفُجَاءَةِ نِقْمَتِكَ، وَجَمِيعِ سَخَطِكَ».",
+   "text": {
+    "en": "‘Abdullah ibn ‘Umar (may Allah be pleased with him and his father) reported: The Messenger of Allah (may Allah's peace and blessings be upon him) used to supplicate, saying: \"O Allah, I seek refuge with You from the removal of Your favor, the change of Your well-being, the suddenness of Your calamity, and all of Your wrath.\"",
+    "bn": "আবদুল্লাহ ইবনু উমার রাদিয়াল্লাহু আনহুমা থেকে বর্ণিত, তিনি বলেনে, রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম এর দু’আর মধ্যে একটি ছিল: \"হে আল্লাহ! আমি তোমার নিকট আশ্রয় চাই নি’আমাত দূর হয়ে যাওয়া হতে, তোমার দেয়া সুস্থতা এমনকি নিরাপত্তা পরিবর্তন হয়ে যাওয়া থেকে, তোমার অকস্মাৎ শাস্তি আসা হতে এবং তোমার সকল প্রকার অসন্তুষ্টি থেকে\"।"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Muslim",
+      "bn": "ইমাম মুসলিম এটি বর্ণনা করেছেন",
+      "ar": "رواه مسلم"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5488"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5489",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "O Allah, I seek refuge with You from the dominance of debt, the dominance of the enemy, and the gloat of the enemies",
+    "bn": "হে আল্লাহ, আমি ঋণের বোঝা, শত্রুর জয়ী হওয়া এবং শত্রুদের উল্লাস থেকে আপনার আশ্রয় প্রার্থনা করছি।",
+    "ar": "اللهم إني أعوذ بك من غلبة الدين، وغلبة العدو، وشماتة الأعداء"
+   },
+   "arabic": "عَنْ عَبْدِ اللَّهِ بْنِ عَمْرِو بْنِ الْعَاصِ رضي الله عنهما أَنَّ رَسُولَ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ كَانَ يَدْعُو بِهَؤُلَاءِ الْكَلِمَاتِ: «اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ غَلَبَةِ الدَّيْنِ، وَغَلَبَةِ الْعَدُوِّ، وَشَمَاتَةِ الْأَعْدَاءِ».",
+   "text": {
+    "en": "‘Abdullah ibn ‘Amr ibn al-‘Ās (may Allah be pleased with him and his father) reported that the Messenger of Allah (may Allah's peace and blessings be upon him) used to supplicate with these words: \"O Allah, I seek refuge with You from the dominance of debt, the dominance of the enemy, and the gloat of the enemies.\"",
+    "bn": "আব্দুল্লাহ ইবনু আমর ইবনুল আস রাদিয়াল্লাহু আনহুমা হতে বর্ণিত, রাসূলুল্লাহ সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম এই বাক্যগুলো দ্বারা দোয়া করতেন: \"হে আল্লাহ, আমি ঋণের বোঝা, শত্রুর জয়ী হওয়া এবং শত্রুদের উল্লাস থেকে আপনার আশ্রয় প্রার্থনা করছি।\""
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by An-Nasā’i and Ahmad",
+      "bn": "এটি নাসাঈ ও আহমাদ বর্ণনা করেছেন।",
+      "ar": "رواه النسائي وأحمد"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5489"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5502",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "The supplication that the Prophet (may Allah's peace and blessings be upon him) recited most was: \"Allāhumma rabbana ātina fi ad-dunya hasanah wa fi al-ākhirati hasanah wa qina ‘adhāb an-nār (O Allah our Lord, give us in this world that which is good and in the Hereafter that which is good and protect us from the torment of the Fire)",
+    "bn": "নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লামের সবচেয়ে বেশি পড়া দো‘আ হলো,«اللَّهُمَّ رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ» “হে আমাদের রব, আমাদেরকে দুনিয়াতে কল্যাণ দিন। আর আখিরাতেও কল্যাণ দিন এবং আমাদেরকে জাহান্নামের আযাব থেকে রক্ষা করুন।”",
+    "ar": "كان أكثر دعاء النبي صلى الله عليه وسلم: اللهم ربنا آتنا في الدنيا حسنة، وفي الآخرة حسنة، وقنا عذاب النار"
+   },
+   "arabic": "عَنْ أَنَسٍ رضي الله عنه قَالَ: كَانَ أَكْثَرُ دُعَاءِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «اللَّهُمَّ رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ».",
+   "text": {
+    "en": "Anas (may Allah be pleased with him) reported The supplication that the Prophet (may Allah's peace and blessings be upon him) recited most was: \"Allāhumma rabbana ātina fi ad-dunya hasanah wa fi al-ākhirati hasanah wa qina ‘adhāb an-nār (O Allah our Lord, give us in this world that which is good and in the Hereafter that which is good and protect us from the torment of the Fire).\"",
+    "bn": "আনাস রদিয়াল্লাহু ‘আনহু হতে বর্ণিত, তিনি বলেছেন: নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লামের সবচেয়ে বেশি পড়া দো‘আ হলো,«اللَّهُمَّ رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ» “হে আমাদের রব, আমাদেরকে দুনিয়াতে কল্যাণ দিন। আর আখিরাতেও কল্যাণ দিন এবং আমাদেরকে জাহান্নামের আযাব থেকে রক্ষা করুন।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Agreed upon",
+      "bn": "সহীহ বুখারী ও মুসলিম",
+      "ar": "متفق عليه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5502"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5915",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Say: O Allah, guide me and make me adhere to the straight path, and when asking for Huda (guidance), think of your being guided to the right path, and Sadād (adherence to the straight path) is the straightness of the arrow",
+    "bn": "“বল اللَّهُمَّ اهْدِنِي وَسَدِّدْنِي (হে আল্লাহ! আপনি আমাকে সঠিক পথপ্রদর্শন করুন, আমাকে সোজা পথে পরিচালিত করুন)।” তিনি আমাকে আরও বলেছেন, “আপনার হিদায়াতকে সঠিক পথের মাধ্যমে এবং তীর সোজা করাকে সরলতার মাধ্যমে স্মরণ করুন।",
+    "ar": "قل اللهم اهدني وسددني، واذكر بالهدى هدايتك الطريق، والسداد سداد السهم"
+   },
+   "arabic": "عَنْ عَلِيٍّ رضي الله عنه قَالَ: قَالَ لِي رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «قُلِ اللهُمَّ اهْدِنِي وَسَدِّدْنِي، وَاذْكُرْ بِالْهُدَى هِدَايَتَكَ الطَّرِيقَ، وَالسَّدَادِ سَدَادَ السَّهْمِ».",
+   "text": {
+    "en": "‘Ali (may Allah be pleased with him) reported: The Messenger of Allah (may Allah's peace and blessings be upon him) said to me: \"Say: O Allah, guide me and make me adhere to the straight path, and when asking for Huda (guidance), think of your being guided to the right path, and Sadād (adherence to the straight path) is the straightness of the arrow.\"",
+    "bn": "আলী রাদিয়াল্লাহু আনহু থেকে বর্ণিত, তিনি বলেন: আমাকে রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলেছেন: “বল اللَّهُمَّ اهْدِنِي وَسَدِّدْنِي (হে আল্লাহ! আপনি আমাকে সঠিক পথপ্রদর্শন করুন, আমাকে সোজা পথে পরিচালিত করুন)।” তিনি আমাকে আরও বলেছেন, “আপনার হিদায়াতকে সঠিক পথের মাধ্যমে এবং তীর সোজা করাকে সরলতার মাধ্যমে স্মরণ করুন।\""
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Muslim",
+      "bn": "ইমাম মুসলিম এটি বর্ণনা করেছেন",
+      "ar": "رواه مسلم"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5915"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-6047",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "The Prophet (may Allah's peace and blessings be upon him) used to say: O Allah, I seek refuge in You from leucoderma, insanity, leprosy, and evil diseases",
+    "bn": "নবী সাল্লাল্লাহ আলাইহি ওয়াসাল্লাম এই দুআ পড়তেন, اللهم إني أعوذ بك مِنَ البَرَصِ، والجُنُونِ، والجُذَامِ، وَسَيِّيءِ الأسْقَامِ অর্থাৎ, হে আল্লাহ! অবশ্যই আমি তোমার নিকট শেত, উম্মাদ, কুষ্ঠরোগ এবং সকল প্রকার কঠিন ব্যাধি থেকে আশ্রয় প্রার্থনা করছি।",
+    "ar": "أن النبي صلى الله عليه وسلم كان يقول: اللهم إني أعوذ بك مِنَ البَرَصِ، والجُنُونِ، والجُذَامِ، وَسَيِّيءِ الأسْقَامِ"
+   },
+   "arabic": "عن أنس بن مالك رضي الله عنه قال: كَانَ رَسُولُ اللهِ -صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ- يَقُولُ: «اللهم إني أعوذ بك من البَرَصِ، والجُنُونِ، والجُذَامِ، وَسَيِّئِ الأسْقَامِ».",
+   "text": {
+    "en": "Anas ibn Mālik (may Allah be pleased with him) reported that the Prophet (may Allah's peace and blessings be upon him) used to say: \"O Allah, I seek refuge in You from leucoderma, insanity, leprosy, and evil diseases.\"",
+    "bn": "আনাস ইবন মালিক রাদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, নবী সাল্লাল্লাহ আলাইহি ওয়াসাল্লাম বলতেন, «اللهم إني أعوذ بك من البَرَصِ، والجُنُونِ، والجُذَامِ، وَسَيِّئِ الأسْقَامِ» অর্থাৎ, হে আল্লাহ! অবশ্যই আমি তোমার নিকট শ্বেতী, উম্মাদ, কুষ্ঠরোগ এবং সকল প্রকার কঠিন ব্যাধি থেকে আশ্রয় প্রার্থনা করছি।"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "An-Nasaa’i - Narrated by Abu Daoud - Narrated by Ahmad",
+      "bn": "এটি নাসাঈ বর্ণনা করেছেন। - এটি আবূ দাঊদ বর্ণনা করেছেন। - এটি আহমাদ বর্ণনা করেছেন।",
+      "ar": "رواه أبو داود والنسائي وأحمد"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/6047"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-6112",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Say: La ilāha illallāhu wahdahu la sharīka lah, Allāhu akbar kabīra, wa al-hamdulillāhi kathīra, subhānallāhi Rabbi al-‘ālamīn, la hawla wa la quwwata illa billāhi al-‘azīz al-hakīm (There is no god but Allah, alone with no partner. Allah is the Greatest with all greatness, and abundant praise is due to Allah. Allah, the Lord of the worlds, is exalted above imperfection. There is no might nor power except with Allah, the Mighty and the All-Wise)",
+    "bn": "তুমি পড়বে:\n«لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، اللهُ أَكْبَرُ كَبِيرًا، وَالْحَمْدُ لِلَّهِ كَثِيرًا، سُبْحَانَ اللهِ رَبِّ الْعَالَمِينَ، لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ الْعَزِيزِ الْحَكِيمِ» \nঅর্থ: “আল্লাহ ছাড়া কোন প্রকৃত মাবূদ নেই, তিনি একক, তার কোনই শরীক নেই। আল্লাহ অনেক বড়, আল্লাহর জন্য অনেক প্রশংসা, আমি পবিত্রতা ঘোষণা করি সে আল্লাহর যিনি সৃষ্টিজগতের রব, কারো কোন উপায় বা শক্তি নেই আল্লাহ ছাড়া, যিনি প্রতাপান্বিত ও প্রজ্ঞাবান।”",
+    "ar": "قل: لا إله إلا الله وحده لا شريك له، الله أكبر كبيرا، والحمد لله كثيرا، سبحان الله رب العالمين، لا حول ولا قوة إلا بالله العزيز الحكيم"
+   },
+   "arabic": "عَنْ سَعْدٍ رضي الله عنها قَالَ: جَاءَ أَعْرَابِيٌّ إِلَى رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ: عَلِّمْنِي كَلَامًا أَقُولُهُ، قَالَ: «قُلْ: لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، اللهُ أَكْبَرُ كَبِيرًا، وَالْحَمْدُ لِلَّهِ كَثِيرًا، سُبْحَانَ اللهِ رَبِّ الْعَالَمِينَ، لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ الْعَزِيزِ الْحَكِيمِ» قَالَ: فَهَؤُلَاءِ لِرَبِّي، فَمَا لِي؟ قَالَ: «قُلْ: اللهُمَّ اغْفِرْ لِي وَارْحَمْنِي وَاهْدِنِي وَارْزُقْنِي».",
+   "text": {
+    "en": "Sa‘d (may Allah be pleased with him) reported: A Bedouin came to the Messenger of Allah (may Allah's peace and blessings be upon him) and said: Teach me words to say. He said: \"Say: La ilāha illallāhu wahdahu la sharīka lah, Allāhu akbar kabīra, wa al-hamdulillāhi kathīra, subhānallāhi Rabbi al-‘ālamīn, la hawla wa la quwwata illa billāhi al-‘azīz al-hakīm (There is no god but Allah, alone with no partner. Allah is the Greatest with all greatness, and abundant praise is due to Allah. Allah, the Lord of the worlds, is exalted above imperfection. There is no might nor power except with Allah, the Mighty and the All-Wise).\" The Bedouin said: Those words are for my Lord. But what is for me? Thereupon, he said: \"Say: Allāhumma ighfirli, warhamni, wahdini, warzuqni. (O Allah, forgive me, have mercy upon me, guide me, and give me provision).\"",
+    "bn": "সা‘দ রাদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, তিনি বলেন: একদিন এক বেদুঈন রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লামের নিকট এসে বলল: হে আল্লাহর রাসূল! আমাকে এমন কিছু দু’আ-কালাম শিখিয়ে দিন যা আমি পড়তে পারি। তিনি (সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম) বললেন, তুমি পড়বে:\n«لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، اللهُ أَكْبَرُ كَبِيرًا، وَالْحَمْدُ لِلَّهِ كَثِيرًا، سُبْحَانَ اللهِ رَبِّ الْعَالَمِينَ، لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ الْعَزِيزِ الْحَكِيمِ» \nঅর্থ: “আল্লাহ ছাড়া কোন প্রকৃত মাবূদ নেই, তিনি একক, তার কোনই শরীক নেই। আল্লাহ অনেক বড়, আল্লাহর জন্য অনেক প্রশংসা, আমি পবিত্রতা ঘোষণা করি সে আল্লাহর যিনি সৃষ্টিজগতের রব, কারো কোন উপায় বা শক্তি নেই আল্লাহ ছাড়া, যিনি প্রতাপান্বিত ও প্রজ্ঞাবান।”\n(রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লামের শেখানো দু’আ শুনে) সে বেদুঈনটি বলল: হে আল্লাহর রাসূল! এটা তো আমার রবের জন্য (তাঁর প্রশংসা), আমার জন্য কী? তখন তিনি (সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম) বললেন, তুমি পড়বে:اللهُمَّ اغْفِرْ لِي وَارْحَمْنِي وَاهْدِنِي وَارْزُقْنِي».\n“হে আল্লাহ! তুমি আমাকে মাফ কর, দয়া কর, হিদায়াত দান কর এবং আমাকে রিযিক দাও)।"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Muslim",
+      "bn": "ইমাম মুসলিম এটি বর্ণনা করেছেন",
+      "ar": "رواه مسلم"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/6112"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-6163",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "I said: O Messenger of Allah, teach me a supplication. He said: Say O Allah, I seek refuge in You from the evil of my hearing, from the evil of my sight, from the evil of my tongue, from the evil of my heart, and from the evil of my semen",
+    "bn": "একদা আমি বললাম, ‘হে আল্লাহর রাসূল! আমাকে একটি দো‘আ শিখিয়ে দিন।’ তিনি বললেন, বল, ‘আল্লা-হুম্মা ইন্নী আঊযু বিকা মিন শার্রি সাম্য়ী, ওয়া মিন শার্রি বাসারী, ওয়া মিন শার্রি লিসানী, ওয়া মিন শার্রি ক্বালবী, ওয়া মিন শার্রি মানিইয়্যী।",
+    "ar": "قلت: يا رسول الله، علمني دعاء، قال: قل: اللهم إني أعوذ بك من شر سمعي، ومن شر بصري، ومن شر لساني، ومن شر قلبي، ومن شر منيي"
+   },
+   "arabic": "عن شكل بن حميد رضي الله عنه قال: قلت: يا رسول الله، عَلِّمْنِي دعاء، قال: (قل: اللهم إني أعوذ بك من شر سمعي، ومن شر بصري، ومن شر لساني، ومن شر قلبي، ومن شر مَنِيِّي).",
+   "text": {
+    "en": "ShakI ibn Humayd (may Allah be pleased with him) reported: I said: \"O Messenger of Allah, teach me a supplication.\" He said: \"Say: O Allah, I seek refuge in You from the evil of my hearing, from the evil of my sight, from the evil of my tongue, from the evil of my heart, and from the evil of my semen (i.e. my lust).\"",
+    "bn": "শাকাল ইবন হুমাইদ রাদিয়াল্লাহু আনহু থেকে বর্ণিত, তিনি বলেন, একদা আমি বললাম, ‘হে আল্লাহর রাসূল! আমাকে একটি দো‘আ শিখিয়ে দিন।’ তিনি বললেন, (বল, ‘আল্লা-হুম্মা ইন্নী আঊযু বিকা মিন শার্রি সাম্য়ী, ওয়া মিন শার্রি বাসারী, ওয়া মিন শার্রি লিসানী, ওয়া মিন শার্রি ক্বালবী, ওয়া মিন শার্রি মানিইয়্যী।) “হে আল্লাহ! অবশ্যই আমি তোমার নিকট আমার কর্ণ, চক্ষু, রসনা, অন্তর এবং বীর্য (যৌনাঙ্গে)র অনিষ্ট থেকে আশ্রয় চাচ্ছি।”"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by At-Termedhy - An-Nasaa’i - Narrated by Abu Daoud - Narrated by Ahmad",
+      "bn": "এটি তিরমিযী বর্ণনা করেছেন। - এটি নাসাঈ বর্ণনা করেছেন। - এটি আবূ দাঊদ বর্ণনা করেছেন। - এটি আহমাদ বর্ণনা করেছেন।",
+      "ar": "رواه أبو داود والترمذي والنسائي وأحمد"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/6163"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-11206",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "They spoke the truth. They are tormented, and their torment can be heard by all animals",
+    "bn": "তারা সত্য বলেছে, তাদেরকে এমন শাস্তি দেওয়া হয় যা সব চতুষ্পদ জন্তু শুনতে পায়।",
+    "ar": "صدقتا، إنهم يعذبون عذابا تسمعه البهائم كلها"
+   },
+   "arabic": "عن عائشة رضي الله عنها ، قالت: دخلت عليَّ عجوزان من عُجُز يهود المدينة، فَقَالَتا لي: إنَّ أهلَ القبور يُعذَّبون في قبورهم، فكذَّبتُهما، ولم أُنْعِم أنْ أُصَدِّقهما، فَخَرَجَتَا، ودخل عليَّ النبي صلى الله عليه وسلم ، فقلت له: يا رسول الله، إنَّ عجوزين، وذكرتُ له، فقال: «صَدَقَتَا، إنَّهم يُعذَّبون عذابًا تَسْمَعُه البهائم كلُّها» فما رأيتُه بعْدُ في صلاة إلا تعوَّذ من عذاب القبر.",
+   "text": {
+    "en": "‘Ā’ishah (may Allah be pleased with her) reported: There came to me two old women from the old Jewesses of Madīnah and said: \"The grave dwellers are tormented in their graves.\" I did not believe them and I did not deem it proper to believe them. They went away and the Messenger of Allah (may Allah’s peace and blessings be upon him) came to me and I said to him: \"O Messenger of Allah, there came to me two old women\", and I mentioned to him what they had said. The Prophet (may Allah's peace and blessings be upon him) said: \"They spoke the truth. They are tormented, and their torment can be heard by all animals.\" Never did I see him afterwards in prayer except that he would seek refuge (in Allah) from the torment of the grave.",
+    "bn": "আয়েশা রাদিয়াল্লাহু ‘আনহা থেকে বর্ণিত, তিনি বলেন, মদীনার ইয়াহুদীদের থেকে দুইজন বৃদ্ধা আমার নিকট প্রবেশ করল। তারা আমাকে বলল, কবরবাসীদেরকে কবরে শাস্তি দেওয়া হয়। আমি তাদের কথাকে প্রত্যাখ্যান করলাম। তাদের বিশ্বাস করাকে ভালো মনে করলাম না। তারা চলে গেলে রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম আমার নিকট প্রবেশ করলে আমি বললাম, হে আল্লাহর রাসূল! দুইজন বৃদ্ধা এবং তারা যা বলল তা উল্লেখ করলাম। তখন তিনি বললেন, তারা সত্য বলেছে, তাদেরকে এমন শাস্তি দেওয়া হয় যা সব চতুষ্পদ জন্তু শুনতে পায়। তারপর প্রতি সালাতে কবরের শাস্তি থেকে তিনি আশ্রয় চাইতেন।"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Bukhari & Muslim",
+      "bn": "মুত্তাফাকুন ‘আলাইহি (বুখারী ও মুসলিম)।",
+      "ar": "متفق عليه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/11206"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-3167",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Recite frequently: Yādha al-jalāl wa al-ikrām (O Possessor of Majesty and Bounty)",
+    "bn": "তোমরা ‘ইয়া যাল জালালি ওয়াল-ইকরাম’ বাক্যটিকে সর্বদা অধিক হারে বলো।",
+    "ar": "أَلِظُّوا بـ ياذا الجلال والإكرام"
+   },
+   "arabic": "عن أنس رضي الله عنه قَالَ: قَالَ رسُولُ الله صلى الله عليه وسلم : «ألِظُّوا بـ (يَاذا الجَلاَلِ والإكْرامِ)».",
+   "text": {
+    "en": "Anas (may Allah be pleased with him) reported that the Messenger of Allah (may Allah’s peace and blessings be upon him) said: \"Recite frequently: Yādha al-jalāl wa al-ikrām (O Possessor of Majesty and Bounty).”",
+    "bn": "আনাস রাদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, তিনি বলেন, রাসূলুল্লাহ সাল্লাল্লাহ আলাইহি ওয়াসাল্লাম বলেছেন, “ইয়া যাল জালালি ওয়াল-ইকরাম’ বাক্যটিকে তোমরা সর্বদা অধিক হারে বলো।”"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by At-Termedhy - An-Nasaa’i - Narrated by Ahmad",
+      "bn": "এটি তিরমিযী বর্ণনা করেছেন। - এটি নাসাঈ বর্ণনা করেছেন। - এটি আহমাদ বর্ণনা করেছেন।",
+      "ar": "ملاحظة: رواية النسائي وأحمد عن ربيعة بن عامر"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3167"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5329",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Allāhumma inni a‘ūdhu bika min munkarāti al-akhlāqi wal-a‘māli wal-ahwā’ (O Allah, I seek refuge with You from evil morals, deeds, and desires)",
+    "bn": "“হে আল্লাহ! আমি তোমার নিকটে গৰ্হিত চরিত্র, গৰ্হিত কাজ ও কু-প্রবৃত্তি হতে আশ্রয় চাই”।",
+    "ar": "اللهم إني أعوذ بك من منكرات الأخلاق والأعمال والأهواء"
+   },
+   "arabic": "عَن قُطْبَةَ بنِ مَالِكٍ رَضيَ اللهُ عنه قَالَ: كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: «اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ مُنْكَرَاتِ الأَخْلاَقِ وَالأَعْمَالِ وَالأَهْوَاءِ».",
+   "text": {
+    "en": "Qutbah ibn Mālik (may Allah be pleased with him) reported: The Prophet (may Allah's peace and blessings be upon him) used to say: \"Allāhumma inni a‘ūdhu bika min munkarāti al-akhlāqi wal-a‘māli wal-ahwā’ (O Allah, I seek refuge with You from evil morals, deeds, and desires).\"",
+    "bn": "কুতবাহ ইবনু মালিক রাদিয়াল্লাহু আনহু হতে বর্ণিত, তিনি বলেন, নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলতেন: “হে আল্লাহ! আমি তোমার নিকটে গৰ্হিত চরিত্র, গৰ্হিত কাজ ও কু-প্রবৃত্তি হতে আশ্রয় চাই”।"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by At-Tirmidhi",
+      "bn": "এটি তিরমিযী বর্ণনা করেছেন।",
+      "ar": "رواه الترمذي"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5329"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5491",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "O Allah, just as You made my external form beautiful, make my character beautiful as well",
+    "bn": "হে আল্লাহ! আমার গঠন\nকে যেমন সুন্দর করেছেন অনুরূপ আমার চরিত্রকেও সুন্দর করুন।",
+    "ar": "اللَّهُمَّ كَمَا حَسَّنْت خَلْقِي فَحَسِّنْ خُلُقِي"
+   },
+   "arabic": "عن عبد الله بن مسعود رضي الله عنه قال: قال رسول الله صلى الله عليه وسلم :«اللهم كما حَسَّنْت خَلْقِي فَحَسِّنْ خُلُقِي».",
+   "text": {
+    "en": "‘Abdullāh ibn Mas‘ūd (may Allah be pleased with him) reported that the Prophet (may Allah's peace and blessings be upon him) said: \"O Allah, just as You made my external form beautiful, make my character beautiful as well.\"",
+    "bn": "আব্দুল্লাহ ইবনে মাসউদ রাদিয়াল্লাহু আনহু হতে মারফু হিসেবে বর্ণিত, “হে আল্লাহ! আপনি আমার গঠনকে যেমন সুন্দর করেছেন, অনুরূপ আমার চরিত্রকেও সুন্দর করুন।”"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Ahmad",
+      "bn": "এটি আহমাদ বর্ণনা করেছেন।",
+      "ar": "رواه أحمد"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5491"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5878",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Allāhumma inni a‘ūdhu bika min al-‘ajzi wal-kasal, wal-jubni wal-bukhl, wal-harami wa ‘adhāb al-qabr. Allāhumma āti nafsi taqwāha, wa zakkiha anta khayru man zakkāha, anta waliyyuha wa mawlāha. Allāhumma inni a‘ūdhu bika min ‘ilmin la yanfa‘, wa min qalbin la yakhsha‘, wa min nafsin la tashba‘, wa min da‘watin la yustajābu laha\" (O Allah, I seek refuge with You from inability, indolence, cowardice, miserliness, decrepitude, and torment of the grave. O Allah, grant me the sense of piety and purify my soul as You are the Best to purify it. You are its Protector and its Guardian. O Allah, I seek refuge with You from knowledge that is not beneficial, from a heart that does not fear, from a soul that is not satisfied, and from a supplication that is not answered)",
+    "bn": "হে আল্লাহ! আমি আপনার নিকট পানাহ চাই অপারগতা, অলসতা, ভীরুতা, বখিলতা, বার্ধক্যতা এবং কবরের শাস্তি থেকে। হে আল্লাহ! আপনি আমার অন্তরে পরহেযগারিতা দান করুন এবং একে সংশোধন করে দিন। আপনি একমাত্র সর্বোত্তম সংশোধনকারী এবং আপনিই একমাত্র তার মালিক ও আশ্রয়স্থল। হে আল্লাহ! আমি আপনার নিকট পানাহ চাই এমন ইলম হতে যা কোন উপকারে আসবে না ও এমন অন্তঃকরণ থেকে যা আল্লাহর ভয়ে ভীত হয় না; এমন আত্মা থেকে যা কক্ষনও তৃপ্ত হয় না। আর এমন দু’আ থেকে যা কবুল হয় না।",
+    "ar": "اللهم إني أعوذ بك من العجز والكسل والجبن والبخل والهرم وعذاب القبر، اللهم آت نفسي تقواها، وزكها أنت خير من زكاها، أنت وليها ومولاها، اللهم إني أعوذ بك من علم لا ينفع، ومن قلب لا يخشع، ومن نفس لا تشبع، ومن دعوة لا يستجاب لها"
+   },
+   "arabic": "عَنْ زَيْدِ بْنِ أَرْقَمَ رَضيَ اللهُ عنه قَالَ: لَا أَقُولُ لَكُمْ إِلَّا كَمَا كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: كَانَ يَقُولُ: «اللهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْعَجْزِ وَالْكَسَلِ وَالْجُبْنِ وَالْبُخْلِ وَالْهَرَمِ وَعَذَابِ الْقَبْرِ، اللهُمَّ آتِ نَفْسِي تَقْوَاهَا، وَزَكِّهَا أَنْتَ خَيْرُ مَنْ زَكَّاهَا، أَنْتَ وَلِيُّهَا وَمَوْلَاهَا، اللهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عِلْمٍ لَا يَنْفَعُ، وَمِنْ قَلْبٍ لَا يَخْشَعُ، وَمِنْ نَفْسٍ لَا تَشْبَعُ، وَمِنْ دَعْوَةٍ لَا يُسْتَجَابُ لَهَا».",
+   "text": {
+    "en": "Zayd ibn Arqam (may Allah be pleased with him) reported: I only say to you what the Messenger of Allah (may Allah's peace and blessings be upon him) used to say. He used to say: \"Allāhumma inni a‘ūdhu bika min al-‘ajzi wal-kasal, wal-jubni wal-bukhl, wal-harami wa ‘adhāb al-qabr. Allāhumma āti nafsi taqwāha, wa zakkiha anta khayru man zakkāha, anta waliyyuha wa mawlāha. Allāhumma inni a‘ūdhu bika min ‘ilmin la yanfa‘, wa min qalbin la yakhsha‘, wa min nafsin la tashba‘, wa min da‘watin la yustajābu laha\" (O Allah, I seek refuge with You from inability, indolence, cowardice, miserliness, decrepitude, and torment of the grave. O Allah, grant me the sense of piety and purify my soul as You are the Best to purify it. You are its Protector and its Guardian. O Allah, I seek refuge with You from knowledge that is not beneficial, from a heart that does not fear, from a soul that is not satisfied, and from a supplication that is not answered).",
+    "bn": "যায়দ ইবনু আরকাম রাদিয়াল্লাহু আনহু থেকে বর্ণিত, তিনি বলেন, আমি তোমাদের নিকট তেমনই বলব যেমনটি রসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলতেন। তিনি সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলতেনঃ \"হে আল্লাহ! আমি আপনার নিকট পানাহ চাই অপারগতা, অলসতা, ভীরুতা, বখিলতা, বার্ধক্যতা এবং কবরের শাস্তি থেকে। হে আল্লাহ! আপনি আমার অন্তরে পরহেযগারিতা দান করুন এবং একে সংশোধন করে দিন। আপনি একমাত্র সর্বোত্তম সংশোধনকারী এবং আপনিই একমাত্র তার মালিক ও আশ্রয়স্থল। হে আল্লাহ! আমি আপনার নিকট পানাহ চাই এমন ইলম হতে যা কোন উপকারে আসবে না ও এমন অন্তঃকরণ থেকে যা আল্লাহর ভয়ে ভীত হয় না; এমন আত্মা থেকে যা কক্ষনও তৃপ্ত হয় না। আর এমন দু’আ থেকে যা কবুল হয় না।\""
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Muslim",
+      "bn": "ইমাম মুসলিম এটি বর্ণনা করেছেন",
+      "ar": "رواه مسلم"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5878"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5883",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "O Allah, I seek refuge in You from hunger, for it is an evil bed-fellow, and I seek refuge in You from treachery, for it is an evil hidden trait",
+    "bn": "হে আল্লাহ! আমি তোমার নিকট ক্ষুধা থেকে পানাহ চাচ্ছি। কারণ, সেটা খুব খারাপ সঙ্গী এবং তোমার নিকট খিয়ানত থেকেও পানাহ চাচ্ছি। কারণ, সেটা খুব খারাপ বন্ধু।",
+    "ar": "اللهم إني أعوذ بك من الجوع، فإنه بِئْسَ الضَّجِيعُ، وأعوذُ بِكَ منَ الخِيَانَةِ، فَإنَّهَا بِئْسَتِ البِطَانَةُ"
+   },
+   "arabic": "عن أبي هريرة-رضي الله عنه مرفوعاً: «اللهم إني أعوذ بك من الجوع، فإنه بِئْسَ الضَّجِيعُ،وأعوذُ بِكَ منَ الخِيَانَةِ، فَإنَّهَا بِئْسَتِ البِطَانَةُ».",
+   "text": {
+    "en": "Abu Hurayrah (may Allah be pleased with him) reported that the Prophet (may Allah's peace and blessings be upon him) used to say: \"O Allah, I seek refuge in You from hunger, for it is an evil bed-fellow, and I seek refuge in You from treachery, for it is an evil hidden trait.\"",
+    "bn": "আবূ হুরায়রা রাদিয়াল্লাহু আনহু থেকে মারফু‘ হিসেবে বর্ণিত, “হে আল্লাহ, আমি তোমার নিকট ক্ষুধা থেকে পানাহ চাচ্ছি। কারণ, সেটা খুব খারাপ সঙ্গী এবং তোমার নিকট খিয়ানত থেকেও পানাহ চাচ্ছি। কারণ, সেটা খুব খারাপ বন্ধু।”"
+   },
+   "grade": {
+    "en": "Good hadith",
+    "bn": "হাসান",
+    "ar": "حسن"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Ibn Majah - An-Nasaa’i - Narrated by Abu Daoud",
+      "bn": "এটি ইবন মাজাহ বর্ণনা করেছেন। - এটি নাসাঈ বর্ণনা করেছেন। - এটি আবূ দাঊদ বর্ণনা করেছেন।",
+      "ar": "رواه أبو داود والنسائي وابن ماجه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5883"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5884",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Say: Allāhumma ikfini bihalālika ‘an harāmik waghnini bifadlika ‘amman siwāk (O Allah, suffice me with what You have made lawful against what You have made unlawful, and make me with Your bounty in no need of anyone besides You)",
+    "bn": "তুমি বল, “হে আল্লাহ! তোমার হালালের মাধ্যমে আমাকে তোমার হারাম হতে বিরত রাখ বা দূরে রাখ এবং তোমার দয়ায় তুমি ব্যতীত অন্যের মুখাপেক্ষী হওয়া হতে আমাকে আত্মনির্ভরশীল কর”।",
+    "ar": "قل: اللهم اكفني بحلالك عن حرامك، وأغنني بفضلك عمن سواك"
+   },
+   "arabic": "عَنْ عَلِيٍّ رَضيَ اللهُ عنهُ أَنَّ مُكَاتَبًا جَاءَهُ، فَقَالَ: إِنِّي قَدْ عَجَزْتُ عَنْ مُكَاتَبَتِي فَأَعِنِّي، قَالَ: أَلاَ أُعَلِّمُكَ كَلِمَاتٍ عَلَّمَنِيهِنَّ رَسُولُ اللهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، لَوْ كَانَ عَلَيْكَ مِثْلُ جَبَلِ صِيرٍ دَيْنًا أَدَّاهُ اللَّهُ عَنْكَ، قَالَ: «قُلْ: اللَّهُمَّ اكْفِنِي بِحَلاَلِكَ عَنْ حَرَامِكَ، وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ».",
+   "text": {
+    "en": "‘Ali (may Allah be pleased with him) reported that a Mukātab (a slave who buys himself from his owner) came to him and said: Indeed, I have been unable to fulfill my Mukātabah (manumission) contract, so help me. He said: Shall I not teach you words that the Messenger of Allah (may Allah's peace and blessings be upon him) taught me? If you were burdened with a debt like the mountain of Sīr, Allah would pay it off on your behalf. He said: \"Say: Allāhumma ikfini bihalālika ‘an harāmik waghnini bifadlika ‘amman siwāk (O Allah, suffice me with what You have made lawful against what You have made unlawful, and make me with Your bounty in no need of anyone besides You).\".",
+    "bn": "’আলী রাদিয়াল্লাহু আনহু হতে বর্ণিত আছে, একজন চুক্তিবদ্ধ গোলাম তার নিকটে এসে বলে, আমার চুক্তির অর্থ পরিশোধ করতে আমি অপরাগ হয়ে পড়েছি। আমাকে আপনি সহযোগিতা করুন। তিনি বললেন, আমি তোমাকে কি এমন একটি বাক্য শিখিয়ে দিব না যা আমাকে রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম শিখিয়েছিলেন? যদি তোমার ওপর সীর (সাবীর) পর্বত পরিমাণ ঋণও থাকে তবে আল্লাহ তা’আলা তোমাকে তা পরিশোধের ব্যবস্থা করে দিবেন। তিনি বলেন: তুমি বল, “হে আল্লাহ! তোমার হালালের মাধ্যমে আমাকে তোমার হারাম হতে বিরত রাখ বা দূরে রাখ এবং তোমার দয়ায় তুমি ব্যতীত অন্যের মুখাপেক্ষী হওয়া হতে আমাকে আত্মনির্ভরশীল কর”।"
+   },
+   "grade": {
+    "en": "Hasan",
+    "bn": "হাসান",
+    "ar": "حسن"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by At-Tirmidhi",
+      "bn": "এটি তিরমিযী বর্ণনা করেছেন।",
+      "ar": "رواه الترمذي"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5884"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5914",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "O Allah, I seek refuge with You from incapacity, laziness, cowardice, senility, and miserliness. And I seek refuge with You from the torment of the grave. And I seek refuge with You from the trials of life and death",
+    "bn": "হে আল্লাহ! নিশ্চয় আমি তোমার নিকট অক্ষমতা, অলসতা, ভীরুতা, স্থবিরতা ও কৃপণতা থেকে আশ্রয় প্রার্থনা করছি। আমি আশ্রয় প্রার্থনা করছি কবরের আযাব থেকে, আশ্রয় কামনা করছি জীবন ও মৃত্যুর ফিতনা থেকে (এবং ঋণের ভার ও মানুষের প্রতাপ থেকে)।",
+    "ar": "اللهم إني أعوذ بك من العجز، والكسل، وَالجُبْنِ، والهَرَمِ، والبخل، وأعوذ بك من عذاب القبر، وأعوذ بك من فتنة المحيا والممات"
+   },
+   "arabic": "عن أنس بن مالك رضي الله عنه قال: كان رسول الله صلى الله عليه وسلم يقول: «اللهم إني أعوذ بك من العَجْزِ، والكَسَلِ، وَالجُبْنِ، والهَرَمِ، والبخل، وأعوذ بك من عذاب القبر، وأعوذ بك من فتنة المحيا والممات». \nوفي رواية: «وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ».",
+   "text": {
+    "en": "Anas ibn Mālik (may Allah be pleased with him) reported: The Messenger of Allah (may Allah's peace and blessings be upon him) used to say: \"O Allah, I seek refuge with You from incapacity, laziness, cowardice, senility, and miserliness. And I seek refuge with You from the torment of the grave. And I seek refuge with You from the trials of life and death.\"\n\nAnother narration adds: \"... and from the burden of heavy debt and the tyranny of men.\"",
+    "bn": "আনাস ইবন মালিক রাদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, রাসূলুল্লাহ সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম বলতেন, “হে আল্লাহ! নিশ্চয় আমি তোমার নিকট অক্ষমতা, অলসতা, ভীরুতা, স্থবিরতা ও কৃপণতা থেকে আশ্রয় প্রার্থনা করছি। আমি আশ্রয় প্রার্থনা করছি কবরের আযাব থেকে, আশ্রয় কামনা করছি জীবন ও মৃত্যুর ফিতনা থেকে (এবং ঋণের ভার ও মানুষের প্রতাপ থেকে)।” অন্য বর্ণনায় এসেছে, “আপনার নিকট আশ্রয় প্রার্থনা করছি ঋণের বোঝা ও লোকের প্রধান্য থেকে।"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Bukhari - Narrated by Bukhari & Muslim",
+      "bn": "এটি বুখারী বর্ণনা করেছেন। - মুত্তাফাকুন ‘আলাইহি (বুখারী ও মুসলিম)।",
+      "ar": "متفق عليه.\nوالرواية الثانية رواها البخاري دون مسلم"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5914"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-6040",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Seek refuge with Allah from arduous afflictions, degrading misery, preordained evils, and from the gloating of enemies",
+    "bn": "তোমরা আল্লাহর নিকট মুসীবতের কাঠিন্য, অনিষ্টের স্পর্শ, খারাপ তাকদীর ও শত্রুর উপহাস থেকে পানাহ চাও।",
+    "ar": "تعوذوا بالله من جهد البلاء، وَدَرَكِ الشقاء، وسوء القضاء، وشماتة الأعداء"
+   },
+   "arabic": "عن أبي هريرة رضي الله عنه مرفوعاً: «تعوذوا بالله من جَهْدِ البلاء، وَدَرَكِ الشقاء، وسوء القضاء، وشماتة الأعداء». وفي رواية قال سفيان: أشك أني زدت واحدة منها.",
+   "text": {
+    "en": "Abu Hurayrah (may Allah be pleased with him) reported that the Prophet (may Allah's peace and blessings be upon him) said: \"Seek refuge with Allah from arduous afflictions, degrading misery, preordained evils, and from the gloating of enemies.\" In another narration, Sufyān said: \"I suspect that I added one of them.\"",
+    "bn": "আবূ হুরায়রা রাদিয়াল্লাহু আনহু থেকে মারফু‘ হিসেবে বর্ণিত, “তোমরা আল্লাহর নিকট মুসিবতের কাঠিন্য, অনিষ্টের স্পর্শ, খারাপ তাকদীর ও শত্রুর উপহাস থেকে পানাহ চাও।” অপর বর্ণনায় (বর্ণনাকারী) সুফিয়ান বলেছেন: আমার সন্দেহ হচ্ছে, হয়তো আমি একটি কথা বাড়িয়ে বলেছি।"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Bukhari & Muslim",
+      "bn": "মুত্তাফাকুন ‘আলাইহি (বুখারী ও মুসলিম)।",
+      "ar": "متفق عليه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/6040"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-6072",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "O Allah, verily I seek refuge in You from the trial of the Fire, the torment of the Fire, and from the evil of affluence and poverty",
+    "bn": "হে আল্লাহ, তোমার নিকট আমি জাহান্নামের ফিতনা, জাহান্নামের শাস্তি এবং সম্পদ ও দারিদ্রতার ফিতনা থেকে সুরক্ষা চাই।",
+    "ar": "اللهم إني أعوذ بك من فتنة النار، وعذاب النار، ومن شر الغنى والفقر"
+   },
+   "arabic": "عن عائشة رضي الله عنها أن النبي صلى الله عليه وسلم كان يدعو بهذه الكلمات: «اللهم إني أعوذ بك من فتنة النار، وعذاب النار، ومن شر الغنى والفقر».",
+   "text": {
+    "en": "‘Ā'ishah (may Allah be pleased with her) reported that the Prophet (may Allah's peace and blessings be upon him) used to say the following supplications: “O Allah, verily I seek refuge in You from the trial of the Fire, the torment of the Fire, and from the evil of affluence and poverty.”",
+    "bn": "উম্মুল মুমিনীন আয়েশা রাদিয়াল্লাহু আনহা থেকে বর্ণিত, নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম এই শব্দগুলো দ্বারা দো‘আ করতেন, “হে আল্লাহ, তোমার নিকট আমি জাহান্নামের ফিতনা, জাহান্নামের শাস্তি এবং সম্পদ ও দারিদ্রতার ফিতনা থেকে সুরক্ষা চাই।”"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Ibn Majah - Narrated by At-Termedhy - Narrated by Abu Daoud",
+      "bn": "এটি ইবন মাজাহ বর্ণনা করেছেন। - এটি তিরমিযী বর্ণনা করেছেন। - এটি আবূ দাঊদ বর্ণনা করেছেন।",
+      "ar": "رواه أبو داود والترمذي وابن ماجه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/6072"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-6102",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Fear Allah and say \"Allah is the Greatest\" upon every elevated place",
+    "bn": "তুমি আল্লাহর তাকওয়া অবলম্বন করো এবং প্রত্যেক উঁচু স্থানে ‘আল্লাহু আকবার’ তথা আল্লাহর তাকবীর বলো।",
+    "ar": "عليك بتقوى الله والتكبير على كل شرف"
+   },
+   "arabic": "عن أبي هريرة رضي الله عنه : أنّ رجلًا قال: يا رسول الله، إني أُريد أن أُسافرَ فأَوْصِني، قال: «عليك بتقوى الله، والتَّكبير على كلِّ شَرَفٍ» فلمّا ولَّى الرجلُ، قال: «اللهم اطْوِ له البُعدَ، وهَوِّنْ عليه السفر».",
+   "text": {
+    "en": "Abu Hurayrah (may Allah be pleased with him) reported that a man said: \"O Messenger of Allah, I want to set out on a journey, so advise me.\" He said: \"Fear Allah and say 'Allah is the Greatest' upon every elevated place.\" When the man turned away, he (the Prophet) said: \"O Allah, make the distance short for him and make the journey easy for him.”",
+    "bn": "আবূ হুরায়রা রাদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, এক ব্যক্তি বলল, ‘হে আল্লাহর রাসূল! আমি সফরে যাব ইচ্ছা করেছি, আমাকে উপদেশ দিন।’ তিনি বললেন, “তুমি আল্লাহর তাকওয়া অবলম্বন করো এবং প্রত্যেক উঁচু স্থানে ‘আল্লাহু আকবার’ পড়ো।” যখন লোকটা ফিরে যেতে লাগল, তখন তিনি বললেন, “হে আল্লাহ! তুমি তার পথের দূরত্ব গুটিয়ে দিয়ো এবং তার সফর সহজ করে দিয়ো।”"
+   },
+   "grade": {
+    "en": "Good hadith",
+    "bn": "হাসান",
+    "ar": "حسن"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Ibn Majah - Narrated by At-Termedhy - Narrated by Ahmad",
+      "bn": "এটি ইবন মাজাহ বর্ণনা করেছেন। - এটি তিরমিযী বর্ণনা করেছেন। - এটি আহমাদ বর্ণনা করেছেন।",
+      "ar": "رواه الترمذي وابن ماجه وأحمد"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/6102"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-11300",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "O Allah, place light in my heart, light in my sight, light in my hearing, light on my right, light on my left, light above me, light below me, light in front of me, light behind me, make light for me",
+    "bn": "হে আল্লাহ! আপনি আমার অন্তরে নূর (বা আলো) দান করুন, আমার চোখে নূর দান করুন, আমার শ্রবণশক্তিতে নূর দান করুন, আমার ডানে নূর দান করুন, আমার বামে নূর দান করুন, আমার উপরে নূর দান করুন, আমার নিচে নূর দান করুন, আমার সামনে নূর দান করুন, আমার পেছনে নূর দান করুন, আমার জন্য নূর দান করুন।",
+    "ar": "اللهم اجعل في قلبي نورا، وفي بصري نورا، وفي سمعي نورا، وعن يميني نورا، وعن يساري نورا، وفوقي نورا، وتحتي نورا، وأمامي نورا، وخلفي نورا، واجعل لي نورا"
+   },
+   "arabic": "عن ابن عباس رضي الله عنهما قال: بِتُّ عند ميمونة، فقام النبي صلى الله عليه وسلم فأتى حاجَتَه، فغسل وجهه ويديه، ثم نام، ثم قام، فأَتى القِرْبَة فأطلق شِنَاقَهَا، ثم توضأ وضوءا بين وضوءين لم يُكْثِرْ وقد أبلغ، فصلى، فقمت فَتَمَطَّيْتُ؛ كراهية أن يرى أني كنت أَتَّقِيهِ، فتوضأت، فقام يصلي، فقمت عن يساره، فأخذ بِأُذُنِي فَأَدَارَنِي عن يمينه، فَتَتَامَّت صلاته ثلاث عشرة ركعة، ثم اضطجع فنام حتى نَفَخ، وكان إذا نام نَفَخ، فَآذَنَهُ بلال بالصلاة، فصلَّى ولم يتوضأ، وكان يقول في دعائه: «اللهم اجعل في قلبي نورا، وفي بَصري نورا، وفي سمعي نورا، وعن يميني نورا، وعن يساري نورا، وفَوْقِي نورا، وتحتي نورا، وأمامي نورا، وخلفي نورا، واجعل لي نورا».",
+   "text": {
+    "en": "Ibn ‘Abbās (may Allah be pleased with him) reported: I stayed overnight in the house of my aunt Maymūnah. The Prophet (may Allah's peace and blessings be upon him) got up in the night and went to answer the call of nature, then he washed his face and hands, then he slept. Then he got up again and opened the water skin, then he performed ablution from a hanging water skin, not using much water, yet he washed all the parts properly and then offered the prayer. I got up and straightened my back in order that the Prophet might not feel that I was watching him, and then I performed the ablution, and when he got up to offer the prayer, I stood on his left. He caught hold of my ear and brought me over to his right side. He offered thirteen Rak‘ahs in all and then laid down and slept till he started snoring as he used to do when he slept. In the meantime Bilāl informed the Prophet of the approaching time for the (Fajr) prayer, and the Prophet offered the prayer without performing new ablution. He used to say in his invocation: \"O Allah, place light in my heart, light in my sight, light in my hearing, light on my right, light on my left, light above me, light below me, light in front of me, light behind me, make light for me!\"",
+    "bn": "ইবন আব্বাস রাদিয়াল্লাহু আনহু থেকে বর্ণিত, তিনি বলেন, আমি মাইমুনাহর নিকট রাত যাপন করি। রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাহ ওঠে প্রয়োজন পূরণ করলেন, তাপর দুইহাত ও চেহারা ধুইলেন। তারপর ঘুমালেন অতঃপর ঘুম থেকে উঠলেন। তার জন্য পানির পাত্রটি আনা হলো তিনি পাত্রের মুখ খুললেন। অতঃপর তিনি দুইটি ওযূর মাঝে মধ্যপন্থী ওযূ করলেন, যাতে বাড়ালেন না অথচ পরিপূর্ণ ওযূ করলেন। তিনি সালাত আদায় করলেন। আমি তাকে পর্যবেক্ষণ করছি দেখে ফেলবেন অপছন্দ করে গোপনীয়তা অবলম্বন করে উঠলাম। আমি ওযূ করলাম। তিনি সালাতে দাড়ালে আমিও তার বাম পাশে দাঁড়ালাম। তিনি আমার কান ধরে আমাকে তার ডান পাশে ঘুরিয়ে দিলেন। তারপর তের রাকা‘আত সালাত পূর্ণ করলেন। তারপর তিনি কাত হয়ে নাক ডেকে ঘুমালেন। তার অভ্যাস ছিল যখন ঘুমাতেন নাক ডাকতেন। তারপর বিলাল সালাতের ঘোষণা দিলে তিনি সালাত আদায় করেন তবে ওযূ করলেন না। তিনি দো‘আয় বলতেন, “হে আল্লাহ! আপনি আমার অন্তরে নূর (বা আলো) দান করুন, আমার চোখে নূর দান করুন, আমার শ্রবণশক্তিতে নূর দান করুন, আমার ডানে নূর দান করুন, আমার বামে নূর দান করুন, আমার উপরে নূর দান করুন, আমার নিচে নূর দান করুন, আমার সামনে নূর দান করুন, আমার পেছনে নূর দান করুন, আমার জন্য নূর দান করুন”।"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Bukhari & Muslim",
+      "bn": "মুত্তাফাকুন ‘আলাইহি (বুখারী ও মুসলিম)।",
+      "ar": "متفق عليه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/11300"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-5469",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "O Allah, cure Sa‘d, O Allah, cure Sa‘d",
+    "bn": "“হে আল্লাহ! আপনি সা‘দকে আরোগ্য দান করুন, হে আল্লাহ!আপনি সা‘দকে আরোগ্য দান করুন”",
+    "ar": "اللهم اشف سعدًا اللهم اشف سعدًا"
+   },
+   "arabic": "عن سعد بن أبي وقاص رضي الله عنه قَال: عَادَنِي رسول الله صلى الله عليه وسلم فقال: «اللَّهُمَّ اشْفِ سَعْداً، اللَّهُمَّ اشْفِ سَعْداً، اللَّهُمَّ اشْفِ سَعْداً».",
+   "text": {
+    "en": "Sa‘d ibn Abi Waqqās (may Allah be pleased with him) reported: The Messenger of Allah (may Allah's peace and blessings be upon him) visited me when I was ill and said: \"O Allah, cure Sa‘d; O Allah, cure Sa‘d; O Allah, cure Sa‘d!\"",
+    "bn": "সা‘দ ইবন আবি ওয়াক্কাস রাদিয়াল্লাহু আনহু থেকে বর্ণিত, তিনি বলেন, রাসূলুল্লাহ্ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম আমাকে অসুস্থ অবস্থায় দেখতে আসেন। তখন তিনি বলেন, “হে আল্লাহ! আপনি সা‘দকে আরোগ্য দান করুন, হে আল্লাহ! আপনি সা‘দকে আরোগ্য দান করুন, হে আল্লাহ! আপনি সা‘দকে আরোগ্য দান করুন”"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Al-Bukhari and Muslim. This is the wording of Muslim",
+      "bn": "মুত্তাফাকুন আলাইহি (বুখারী ও মুসলিম), তবে শব্দ সহীহ মুসলিমের।",
+      "ar": "متفق عليه واللفظ بنحوه لمسلم"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5469"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-10410",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "My Lord, support me and do not support others against me; grant me victory and do not grant others victory over me; plan for me and do not plan against me; guide me and make my guidance easy for me; grant me victory against whoever wronged me",
+    "bn": "হে রব! আমাকে সাহায্য করো এবং আমার বিরুদ্ধে কাউকে সাহায্য করো না, আমাকে সহযোগিতা করো এবং আমার বিরুদ্ধে কাউকে সহযোগিতা করো না, আমার জন্য কৌশল এঁটো, আমার বিরুদ্ধে কৌশল এঁটো না,আমাকে হেদায়াত দান করো, আমার জন্য হেদায়াতের পথ সহজতর করো এবং যে ব্যক্তি আমার উপর অত্যাচার ও সীমা লংঘন করে তার বিরুদ্ধে আমাকে সাহায্য করো।",
+    "ar": "رب أعني ولا تعن علي، وانصرني ولا تنصر علي، وامكر لي ولا تمكر علي، واهدني ويسر هداي إلي، وانصرني على من بغى علي"
+   },
+   "arabic": "عن ابن عباس رضي الله عنهما ، قال: كان النبيُّ صلى الله عليه وسلم يدعو: «ربِّ أَعِنِّي ولا تُعِن عليَّ، وانصرني ولا تنصر عليَّ، وامكر لي ولا تمكر عليَّ، واهدني ويسِّر هُدايَ إليَّ، وانصرني على مَن بغى عليَّ، اللهم اجعلني لك شاكرًا، لك ذاكرًا، لك راهبًا، لك مِطواعًا، إليك مُخْبِتًا، أو مُنِيبا، رب تقبَّل توبتي، واغسل حَوْبتي، وأجب دعوتي، وثبِّت حُجَّتي، واهدِ قلبي، وسدِّد لساني، واسْلُلْ سَخِيمةَ قلبي».",
+   "text": {
+    "en": "Ibn ‘Abbās (may Allah be pleased with him) reported that the Prophet (may Allah's peace and blessings be upon him) used to supplicate: \"My Lord, support me and do not support others against me; grant me victory and do not grant others victory over me; plan for me and do not plan against me; guide me and make my guidance easy for me; grant me victory against whoever wronged me. O Allah, make me grateful to You, remembering You, fearful of You, obedient to You, and humble to You or returning to You in repentance. O Lord, accept my repentance, wash away my sins, answer my supplication, establish my proof (words), guide my heart, make my tongue speak the truth, and take resentment (hatred) away from my heart.\"",
+    "bn": "ইবনে আব্বাস রাদিয়াল্লাহু ‘আনহুমা থেকে বর্ণিত। রাসূলুল্লাহ সাল্লাল্লাহ আলাইহি ওয়াসাল্লাম তাঁর দোয়ায় বলতেন, “হে রব! আমাকে সাহায্য করো এবং আমার বিরুদ্ধে কাউকে সাহায্য করো না, আমাকে সহযোগিতা করো এবং আমার বিরুদ্ধে কাউকে সহযোগিতা করো না, আমার জন্য কৌশল এঁটো, আমার বিরুদ্ধে কৌশল এঁটো না,আমাকে হেদায়াত দান করো, আমার জন্য হেদায়াতের পথ সহজতর করো এবং যে ব্যক্তি আমার উপর অত্যাচার ও সীমা লংঘন করে তার বিরুদ্ধে আমাকে সাহায্য করো। হে রব! আমাকে তোমার জন্য কৃতজ্ঞ বান্দা বানাও, তোমার জন্য অনেক যিকিরকারী, তোমাকে অধিক ভয়কারী, তোমার অধিক আনুগত্যকারী, তোমার নিকট অনুনয়-বিনয়কারী ও তোমার দিকে প্রত্যাবর্তনকারী বানাও। হে আমার রব! আমার তওবা কবুল করো, আমার সমস্ত গুনাহ ধুয়ে-মুছে ফেলো, আমার দো‘য়া কবুল করো, আমার অন্তরকে হেদায়াত দান করো, আমার যবানকে সোজা রাখো, আমার যুক্তি-প্রমাণ বহাল করো এবং আমার মনের সমস্ত হিংসা-বিদ্বেষ দূরীভূত করো”।"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Ibn Majah - Narrated by At-Termedhy - Narrated by Abu Daoud - Narrated by Ahmad",
+      "bn": "এটি ইবন মাজাহ বর্ণনা করেছেন। - এটি তিরমিযী বর্ণনা করেছেন। - এটি আবূ দাঊদ বর্ণনা করেছেন। - এটি আহমাদ বর্ণনা করেছেন।",
+      "ar": "رواه أبو داود والترمذي وابن ماجه  وأحمد"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/10410"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-3598",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "O Allah, to You I have submitted, and in You I have believed, in You I have put my trust, to You I have turned in repentance, and for You I have argued. O Allah, I seek refuge with Your power, there is no god but You, that You lead me astray. You are the Ever Living, the One who never dies, whereas the human beings and jinn will all die",
+    "bn": "হে আল্লাহ! আমি নিজকে তোমার নিকট সমর্পণ করলাম, তোমার প্রতি ঈমান আনলাম, তোমারই উপর ভরসা করলাম। হে আল্লাহ! তোমারই দিকে প্রত্যাবর্তন করলাম, তোমারই ক্ষমতায় (শত্রুর বিরুদ্ধে) বিবাদ করলাম। হে আল্লাহ! তোমার ইয্যতের অসীলায় আমি আশ্রয় চাচ্ছি---তুমি ছাড়া কেউ (সত্য) উপাস্য নেই---তুমি আমাকে পথভ্রষ্ট করো না। তুমি সেই চিরঞ্জীব, যে কখনো মরবে না এবং জিন ও মানবজাতি মৃত্যুবরণ করবে।",
+    "ar": "اللهم لك أَسلمت، وبك آمنت، وعليك توكلت، وإليك أنبت، وبك خَاصمت. اللهم أعوذ بِعزتك؛ لا إله إلا أنت أن تُضلَّني، أنت الحي الذي لا تموت، والجن والإنس يموتون"
+   },
+   "arabic": "عن ابن عباس رضي الله عنهما أن رسول الله صلى الله عليه وسلم كان يقول: «اللَّهُمَّ لك أَسْلَمْتُ، وبِكَ آمَنتُ، وعَلَيكَ تَوَكَّلْت، وإِلَيكَ أَنَبْتُ، وبك خَاصَمْتُ، اللهم أعُوذ بِعزَّتك؛ لا إله إلا أنت أن تُضلَّني، أنت الحَيُّ الذي لا تموت، والجِنُّ والإنْسُ يَمُوتُونَ».",
+   "text": {
+    "en": "Ibn ‘Abbās (may Allah be pleased with him) reported: The Messenger of Allah (may Allah's peace and blessings be upon him) used to say: \"O Allah, to You I have submitted, and in You I have believed, in You I have put my trust, to You I have turned in repentance, and for You I have argued. O Allah, I seek refuge with Your power, there is no god but You, that You lead me astray. You are the Ever Living, the One who never dies, whereas the human beings and jinn will all die.\"",
+    "bn": "ইবনে আব্বাস রাদিয়াল্লাহু ‘আনহু হতে বর্ণিত যে, রাসূলুল্লাহ সাল্লাল্লাহ আলাইহি ওয়াসাল্লাম এ কথাগুলো বলতেন। যার অর্থ: হে আল্লাহ! আমি নিজকে তোমার নিকট সমর্পণ করলাম, তোমার প্রতি ঈমান আনলাম, তোমারই উপর ভরসা করলাম। হে আল্লাহ! তোমারই দিকে প্রত্যাবর্তন করলাম, তোমারই ক্ষমতায় (দুশমনের বিরুদ্ধে) বিবাদ করলাম। হে আল্লাহ! তোমারই দিকে প্রত্যাবর্তন করলাম, তোমারই ক্ষমতায় (শত্রুর বিরুদ্ধে) বিবাদ করলাম। হে আল্লাহ! তোমার ইয্যতের অসীলায় আমি আশ্রয় চাচ্ছি---তুমি ছাড়া কেউ (সত্য) উপাস্য নেই---তুমি আমাকে পথভ্রষ্ট করো না। তুমি সেই চিরঞ্জীব, যে কখনো মরবে না এবং জিন ও মানবজাতি মৃত্যুবরণ করবে।"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Bukhari & Muslim",
+      "bn": "মুত্তাফাকুন ‘আলাইহি (বুখারী ও মুসলিম)।",
+      "ar": "متفق عليه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3598"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-3056",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Allāhumma laka aslamt, wa bika āmant, wa ‘alayka tawakkalt, wa ’ilayka anabt, wa bika khāsamt. Allāhumma inni a‘ūdhu bi‘izzatika, la ilāha illa ant, an tudillani. Anta al-hayyu alladhi la yamūt, wal-jinnu wal-insu yamūtūn. (O Allah, I surrender to You, I believe in You, I rely upon You, to You I repent, and with Your help I dispute. I seek refuge in Your Might. There is no god but You, that You do not lead me astray. You are the Ever-Living Who never dies, but the Jinn and humans die)",
+    "bn": "“হে আল্লাহ! আমি আপনার নিকট নিজেকে সমর্পন করলাম, আপনার প্রতি ঈমান আনলাম, আপনার উপর তাওয়াক্কুল করলাম, আপনার কাছে প্রত্যাবর্তন করলাম ও আপনার ক্ষমতায় (শত্রুর বিরুদ্ধে) বিবাদ করলাম। হে আল্লাহ! আপনার ইজ্জতের অসীলায় আমি আশ্রয় চাই, আপনি ব্যতীত কোনো (সত্য) ইলাহ নেই, আপনি আমাকে পথভ্রষ্ট করবেন না। আপনি সেই চিরঞ্জীব যে মরবে না। জিন ও মানব সকলেই মারা যাবে।”",
+    "ar": "اللهم لك أسلمت، وبك آمنت، وعليك توكلت، وإليك أنبت، وبك خاصمت، اللهم إني أعوذ بعزتك، لا إله إلا أنت أن تضلني، أنت الحي الذي لا يموت، والجن والإنس يموتون"
+   },
+   "arabic": "عَنِ ابْنِ عَبَّاسٍ رَضيَ اللهُ عنهما أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ كَانَ يَقُولُ: «اللهُمَّ لَكَ أَسْلَمْتُ، وَبِكَ آمَنْتُ، وَعَلَيْكَ تَوَكَّلْتُ، وَإِلَيْكَ أَنَبْتُ، وَبِكَ خَاصَمْتُ، اللهُمَّ إِنِّي أَعُوذُ بِعِزَّتِكَ، لَا إِلَهَ إِلَّا أَنْتَ أَنْ تُضِلَّنِي، أَنْتَ الْحَيُّ الَّذِي لَا يَمُوتُ، وَالْجِنُّ وَالْإِنْسُ يَمُوتُونَ».",
+   "text": {
+    "en": "Ibn ‘Abbās (may Allah be pleased with him and his father) reported that the Messenger of Allah (may Allah's peace and blessings be upon him) used to say: \"Allāhumma laka aslamt, wa bika āmant, wa ‘alayka tawakkalt, wa ’ilayka anabt, wa bika khāsamt. Allāhumma inni a‘ūdhu bi‘izzatika, la ilāha illa ant, an tudillani. Anta al-hayyu alladhi la yamūt, wal-jinnu wal-insu yamūtūn. (O Allah, I surrender to You, I believe in You, I rely upon You, to You I repent, and with Your help I dispute. I seek refuge in Your Might. There is no god but You, that You do not lead me astray. You are the Ever-Living Who never dies, but the Jinn and humans die).\"",
+    "bn": "ইবনু আব্বাস রাদিয়াল্লাহু আনহুমা থেকে বর্ণিত, রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়া সাল্লাম এ ‍দু‘আ পড়তেন: “হে আল্লাহ! আমি আপনার নিকট নিজেকে সমর্পন করলাম, আপনার প্রতি ঈমান আনলাম, আপনার উপর তাওয়াক্কুল করলাম, আপনার কাছে প্রত্যাবর্তন করলাম ও আপনার ক্ষমতায় (শত্রুর বিরুদ্ধে) বিবাদ করলাম। হে আল্লাহ! আপনার ইজ্জতের অসীলায় আমি আশ্রয় চাই, আপনি ব্যতীত কোনো (সত্য) ইলাহ নেই, আপনি আমাকে পথভ্রষ্ট করবেন না। আপনি সেই চিরঞ্জীব যে মরবে না। জিন ও মানব সকলেই মারা যাবে।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Al-Bukhāri and Muslim; this is the wording of Muslim, and Al-Bukhāri narrated a summarised version",
+      "bn": "সহীহ বুখারী ও মুসলিম, এটি সহীহ মুসলিমের শব্দ এবং বুখারী তা সংক্ষেপে বর্ণনা করেছেন।",
+      "ar": "متفق عليه، وهذا لفظ مسلم ورواه البخاري مختصرًا"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3056"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-3596",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Allāhumma inni as’aluka al-huda wa at-tuqa wa al-‘afāf wa al-ghina (O Allah, I ask You for guidance, piety, chastity, and self-sufficiency)",
+    "bn": "“হে আল্লাহ! আমি আপনার নিকট হেদায়াত, তাকওয়া, অশ্লীলতা হতে পবিত্রতা এবং সচ্ছলতা প্রার্থনা করি।”",
+    "ar": "اللهم إني أسألك الهدى والتقى، والعفاف والغنى"
+   },
+   "arabic": "عَنْ عَبْدِ اللهِ بْنِ مَسْعُودٍ رَضيَ اللهُ عنهُ عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَنَّهُ كَانَ يَقُولُ: «اللهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى، وَالْعَفَافَ وَالْغِنَى».",
+   "text": {
+    "en": "‘Abdullah ibn Mas‘ūd (may Allah be pleased with him) reported that the Prophet (may Allah's peace and blessings be upon him) used to say: \"Allāhumma inni as’aluka al-huda wa at-tuqa wa al-‘afāf wa al-ghina (O Allah, I ask You for guidance, piety, chastity, and self-sufficiency).\"",
+    "bn": "আব্দুল্লাহ ইবনু মাসঊদ রাদিয়াল্লাহু আনহু সূত্রে নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম থেকে বর্ণিত, তিনি বলতেন: “হে আল্লাহ! আমি আপনার নিকট হেদায়াত, তাকওয়া, অশ্লীলতা হতে পবিত্রতা এবং সচ্ছলতা প্রার্থনা করি।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Muslim",
+      "bn": "ইমাম মুসলিম এটি বর্ণনা করেছেন",
+      "ar": "رواه مسلم"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3596"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-6331",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Indeed, the hearts of all the children of Adam are between two Fingers of the Most Compassionate, like one heart; He directs it as He wills",
+    "bn": "“আদম সন্তানের কলবসমূহ পরম দয়াময় আল্লাহ তা’আলার দু’আঙ্গুলের মধ্যে এমনভাবে আছে যেন তা একটি কলব। তিনি যেভাবে চান সেভাবেই তা উলট পালট করেন।",
+    "ar": "إن قلوب بني آدم كلها بين إصبعين من أصابع الرحمن، كقلب واحد، يصرفه حيث يشاء"
+   },
+   "arabic": "عَن عَبْدِ اللهِ بْنِ عَمْرِو بْنِ الْعَاصِ رضي الله عنهما أَنَّهُ سَمِعَ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، يَقُولُ: «إِنَّ قُلُوبَ بَنِي آدَمَ كُلَّهَا بَيْنَ إِصْبَعَيْنِ مِنْ أَصَابِعِ الرَّحْمَنِ، كَقَلْبٍ وَاحِدٍ، يُصَرِّفُهُ حَيْثُ يَشَاءُ» ثُمَّ قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «اللهُمَّ مُصَرِّفَ الْقُلُوبِ صَرِّفْ قُلُوبَنَا عَلَى طَاعَتِكَ».",
+   "text": {
+    "en": "‘Abdullah ibn ‘Amr ibn al-‘Ās (may Allah be pleased with him and his father) reported that he heard the Messenger of Allah (may Allah's peace and blessings be upon him) say: \"Indeed, the hearts of all the children of Adam are between two Fingers of the Most Compassionate, like one heart; He directs it as He wills.\" Then the Messenger of Allah (may Allah's peace and blessings be upon him) said: \"Allāhumma musarrif al-qulūb sarrif qulūbana ‘ala tā‘atik (O Allah, the Turner of the hearts, direct our hearts towards Your obedience).\"",
+    "bn": "আব্দুল্লাহ ইবনু ‘আমর ইবনুল ‘আস রাদিয়াল্লাহু ‘আনহুমা হতে বর্ণিত, তিনি রাসূলুল্লাহ সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লামকে বলতে শুনেছেন: “আদম সন্তানের কলবসমূহ পরম দয়াময় আল্লাহ তা’আলার দু’আঙ্গুলের মধ্যে এমনভাবে আছে যেন তা একটি কলব। তিনি যেভাবে চান সেভাবেই তা উলট পালট করেন। এরপর রসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলেছেন, “কলব সমূহের পরিচালক হে আল্লাহ! আপনি আমাদের কলব সমূহকে তোমার বশ্যতার উপর স্থির রাখুন।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Muslim",
+      "bn": "ইমাম মুসলিম এটি বর্ণনা করেছেন",
+      "ar": "رواه مسلم"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/6331"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "hadeeth-65188",
+   "category": "general",
+   "source": "hadeethenc",
+   "title": {
+    "en": "So when you ask Allah, ask Him for Al-Firdaws",
+    "bn": "তোমরা যখন আল্লাহর কাছে (জান্নাত) চাইবে, তখন তাঁর কাছে জান্নাতুল ফিরদাউস চাও।”",
+    "ar": "فإذا سألتم الله فسلوه الفردوس"
+   },
+   "arabic": "عَنْ عُبَادَةَ بْنِ الصَّامِتِ رَضيَ اللهُ عنهُ أَنَّ رَسُولَ اللهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: «فِي الجَنَّةِ مِائَةُ دَرَجَةٍ مَا بَيْنَ كُلِّ دَرَجَتَيْنِ كَمَا بَيْنَ السَّمَاءِ وَالأَرْضِ، وَالْفِرْدَوْسُ أَعْلاَهَا دَرَجَةً وَمِنْهَا تُفَجَّرُ أَنْهَارُ الجَنَّةِ الأَرْبَعَةُ، وَمِنْ فَوْقِهَا يَكُونُ العَرْشُ، فَإِذَا سَأَلْتُمُ اللَّهَ فَسَلُوهُ الفِرْدَوْسَ».",
+   "text": {
+    "en": "‘Ubādah ibn as-Sāmit (may Allah be pleased with him) reported that the Messenger of Allah (may Allah's peace and blessings be upon him) said: \"In Paradise, there are a hundred degrees; the distance between each two degrees is like the distance between the heavens and the earth. The highest of them in degree is Al-Firdaws, and from it flow the four rivers of Paradise, and above it is the Throne. So when you ask Allah, ask Him for Al-Firdaws.\"",
+    "bn": "উবাদাহ ইবন সামেত রাদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, তিনি বলেন, রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়া সাল্লামকে বলেছেন: “জান্নাতে একশ’টি স্তর রয়েছে। প্রতি দুই স্তরের মাঝের দূরত্ব হল আসমান ও জমিনের দূরত্বের মত। জান্নাতুল ফিরদাউস হল এর সর্বোচ্চ স্তর। এ থেকেই জান্নাতের চারটি নহর প্রবাহিত হয়। এর উপরে হল আরশ। তোমরা যখন আল্লাহর কাছে (জান্নাত) চাইবে, তখন তাঁর কাছে জান্নাতুল ফিরদাউস চাও।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by At-Tirmidhi",
+      "bn": "এটি তিরমিযী বর্ণনা করেছেন।",
+      "ar": "رواه الترمذي"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/65188"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  }
+ ]
 }

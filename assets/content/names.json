@@ -19,5 +19,3561 @@
    "retrieved": "2026-12-11"
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "name-1",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "ar-Raḥmān",
+    "bn": "আর রাহমান",
+    "ar": "الرحمن"
+   },
+   "arabic": "الرحمن",
+   "text": {
+    "bn": "পরম দয়ালু",
+    "en": "Merciful/ The Beneficent/ All-Compassionate/ Gracious"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-2",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "ar-Raḥīm",
+    "bn": "আর-রাহ়ীম",
+    "ar": "الرحيم"
+   },
+   "arabic": "الرحيم",
+   "text": {
+    "bn": "অতিশয়-মেহেরবান",
+    "en": "The Merciful / Merciful / Clement"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-3",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Malik",
+    "bn": "আল-মালিক",
+    "ar": "الملك"
+   },
+   "arabic": "الملك",
+   "text": {
+    "bn": "সর্বকর্তৃত্বময়",
+    "en": "The King/ Sovereign/ Dominion/ Possessor (of the Throne of God)"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-4",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Quddūs",
+    "bn": "আল-কুদ্দুস",
+    "ar": "القدوس"
+   },
+   "arabic": "القدوس",
+   "text": {
+    "bn": "নিষ্কলুষ, অতি পবিত্র",
+    "en": "The Holy/ All-Holy/ All-Pure/ Sacred/ All-Sacred"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-5",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "as-Salām",
+    "bn": "আস-সালাম",
+    "ar": "السلام"
+   },
+   "arabic": "السلام",
+   "text": {
+    "bn": "নিরাপত্তা-দানকারী, শান্তি-দানকারী",
+    "en": "Peace/ Calm/ Ever-Tranquil"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-6",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Muʾmin",
+    "bn": "আল-মু'মিন",
+    "ar": "المؤمن"
+   },
+   "arabic": "المؤمن",
+   "text": {
+    "bn": "নিরাপত্তা ও ঈমান দানকারী",
+    "en": "The Granter of Security/ the Giver/ Faith/ Supreme Believer (of Belief)/ Giver of Belief"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-7",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Muhaymin",
+    "bn": "আল-মুহাইমিন",
+    "ar": "المهيمن"
+   },
+   "arabic": "المهيمن",
+   "text": {
+    "bn": "পরিপূর্ণ রক্ষণাবেক্ষণকারী",
+    "en": "The Controller/ Absolute Authority Over All/ Guardian Over All/ Absolute Master/ Over Dominion Eternal"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-8",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-ʿAzīz",
+    "bn": "আল-আ'জীজ",
+    "ar": "العزيز"
+   },
+   "arabic": "العزيز",
+   "text": {
+    "bn": "পরাক্রমশালী, অপরাজেয়",
+    "en": "The Exalted in Might and Power/ Exalted/ Powerful/ Almighty/ Mighty"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-9",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Jabbār",
+    "bn": "আল-জাব্বার",
+    "ar": "الجبار"
+   },
+   "arabic": "الجبار",
+   "text": {
+    "bn": "দুর্নিবার",
+    "en": "The Omnipotent/ Supreme Power/ Possessor of Having All Power/ Strong"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-10",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Mutakabbir",
+    "bn": "আল-মুতাকাব্বির",
+    "ar": "المتكبر"
+   },
+   "arabic": "المتكبر",
+   "text": {
+    "bn": "নিরঙ্কুশ শ্রেষ্ঠত্বের অধিকারী",
+    "en": "Supreme / Justly Proud by himself"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-11",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Khāliq",
+    "bn": "আল-খালিক্ব",
+    "ar": "الخالق"
+   },
+   "arabic": "الخالق",
+   "text": {
+    "bn": "সৃষ্টিকর্তা",
+    "en": "The Creator/ Creator of the Universe/ Maker/ True Originator/ Absolute Author"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-12",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Bāriʾ",
+    "bn": "আল-বারী",
+    "ar": "البارئ"
+   },
+   "arabic": "البارئ",
+   "text": {
+    "bn": "সঠিকভাবে সৃষ্টিকারী",
+    "en": "The Initiator/ Evolver/ Eternal Spirit Worshipped By All, Have Absolute Power Over All Matters, Nature and Events"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-13",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Muṣawwir",
+    "bn": "আল-মুছ‌উউইর",
+    "ar": "المصور"
+   },
+   "arabic": "المصور",
+   "text": {
+    "bn": "আকৃতি-দানকারী",
+    "en": "The Fashioner/ Shaper/ Designer/ Artist"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-14",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Ghaffār",
+    "bn": "আল-গফ্ফার",
+    "ar": "الغفار"
+   },
+   "arabic": "الغفار",
+   "text": {
+    "bn": "পরম ক্ষমাশীল",
+    "en": "The Repeatedly Forgiving/ Absolute Forgiver/ Pardoner/ Condoner [He Who is Ready to Pardon and Forgive]"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-15",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Qahhār",
+    "bn": "আল-ক্বাহার",
+    "ar": "القهار"
+   },
+   "arabic": "القهار",
+   "text": {
+    "bn": "কঠোর",
+    "en": "The Subduer/ Overcomer/ Conqueror/ Absolute Vanquisher [Possessor of Who Subdues Evil and Oppression]"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-16",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Wahhāb",
+    "bn": "আল-ওয়াহ্হাব",
+    "ar": "الوهاب"
+   },
+   "arabic": "الوهاب",
+   "text": {
+    "bn": "সবকিছু দানকারী",
+    "en": "The Absolute Bestower/ Giver/ Grantor/ Great Donor"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-17",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "ar-Razzāq",
+    "bn": "আর-রজ্জাক্ব",
+    "ar": "الرزاق"
+   },
+   "arabic": "الرزاق",
+   "text": {
+    "bn": "রিযিকদাতা",
+    "en": "The Provider/ Sustainer/ Bestower of Sustenance/ All-Provider"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-18",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Fattāḥ",
+    "bn": "আল ফাত্তাহ",
+    "ar": "الفتاح"
+   },
+   "arabic": "الفتاح",
+   "text": {
+    "bn": "বিজয়দানকারী",
+    "en": "The Opener/ Opener of the Gates of Profits/ Reliever/ The Victory Giver"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-19",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-ʿAlīm",
+    "bn": "আল-আ'লীম",
+    "ar": "العليم"
+   },
+   "arabic": "العليم",
+   "text": {
+    "bn": "সর্বজ্ঞ",
+    "en": "The Knowing/ All-Knower/ Omniscient/ All-Knowledgeable/ Possessor of Knowing Much of Ever Thing/ All-Knowing"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-20",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Qābiḍ",
+    "bn": "আল-ক্ববিদ্ব'",
+    "ar": "القابض"
+   },
+   "arabic": "القابض",
+   "text": {
+    "bn": "নিয়ন্ত্রণকারী, সরল পথ প্রদর্শনকারী",
+    "en": "The Restrainer/ Withholder/ Straightener/ Absolute Seizer"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-21",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Bāsiṭ",
+    "bn": "আল-বাসিত",
+    "ar": "الباسط"
+   },
+   "arabic": "الباسط",
+   "text": {
+    "bn": "প্রশস্তকারী",
+    "en": "The Extender/ Expander/ Generous Provider"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-22",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Khāfiḍ",
+    "bn": "আল-খফিদ্বু",
+    "ar": "الخافض"
+   },
+   "arabic": "الخافض",
+   "text": {
+    "bn": "অবনতকারী (কাফির ও মুশরিকদের)",
+    "en": "The Abaser/ Humiliator/ Downgrader [Possessor of Giving Comfort, Free from Pain Anxiety or Troubles]"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-23",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "ar-Rāfiʿ",
+    "bn": "আর-রফীই'",
+    "ar": "الرافع"
+   },
+   "arabic": "الرافع",
+   "text": {
+    "bn": "উন্নতকারী",
+    "en": "The Exalter/ Upgrader [of Ranks]"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-24",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Muʿizz",
+    "bn": "আল-মুই'জ্ব",
+    "ar": "المعز"
+   },
+   "arabic": "المعز",
+   "text": {
+    "bn": "সম্মান-দানকারী",
+    "en": "The Giver of Honor/ Bestower of Honor/ Empowerer"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-25",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Muḏill",
+    "bn": "আল-মুদ্বি'ল্লু",
+    "ar": "المذل"
+   },
+   "arabic": "المذل",
+   "text": {
+    "bn": "(অবিশ্বাসীদের) বেইজ্জতকারী",
+    "en": "The Giver of Dishonor/ the Giver of Disgrace"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-26",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "as-Samīʿ",
+    "bn": "আস্-সামি'",
+    "ar": "السميع"
+   },
+   "arabic": "السميع",
+   "text": {
+    "bn": "সর্বশ্রোতা",
+    "en": "The Hearing/ All-Hearing/ Hearer of Invocation"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-27",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Baṣīr",
+    "bn": "আল-বাছীর",
+    "ar": "البصير"
+   },
+   "arabic": "البصير",
+   "text": {
+    "bn": "সর্ববিষয়-দর্শনকারী",
+    "en": "The All-Seeing/ All-Seer/ Ever-Clairvoyant/ Clear-Sighted/ Clear-Seeing"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-28",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Ḥakam",
+    "bn": "আল-হা'কাম",
+    "ar": "الحكم"
+   },
+   "arabic": "الحكم",
+   "text": {
+    "bn": "অটল বিচারক",
+    "en": "The Judge/ Arbitrator/ Arbiter/ All-Decree/ Possessor of Authority of Decisions and Judgment"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-29",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-ʿAdl",
+    "bn": "আল-আ'দল",
+    "ar": "العدل"
+   },
+   "arabic": "العدل",
+   "text": {
+    "bn": "পরিপূর্ণ-ন্যায়বিচারক",
+    "en": "The Just/ Authorized and Straightforward Judge of Dealing Justly"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-30",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Laṭīf",
+    "bn": "আল-লাতীফ",
+    "ar": "اللطيف"
+   },
+   "arabic": "اللطيف",
+   "text": {
+    "bn": "সকল-গোপন-বিষয়ে-অবগত",
+    "en": "The Gentle/ Benignant/ Subtly Kind/ All-Subtle"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-31",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Khabīr",
+    "bn": "আল-খ'বীর",
+    "ar": "الخبير"
+   },
+   "arabic": "الخبير",
+   "text": {
+    "bn": "সকল ব্যাপারে জ্ঞাত",
+    "en": "The All-Aware/ Well-Acquainted/ Ever-Adept"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-32",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Ḥalīm",
+    "bn": "আল-হা'লীম",
+    "ar": "الحليم"
+   },
+   "arabic": "الحليم",
+   "text": {
+    "bn": "অত্যন্ত ধৈর্যশীল",
+    "en": "The Forbearing/ Indulgent/ Oft Forbearing/ All-Enduring"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-33",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-ʿAẓīm",
+    "bn": "আল-আ'জীম",
+    "ar": "العظيم"
+   },
+   "arabic": "العظيم",
+   "text": {
+    "bn": "সর্বোচ্চ-মর্যাদাশীল",
+    "en": "The Most Great/ Ever-Magnificent/ Most Supreme/ Exalted/ Absolute Dignified"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-34",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Ghafūr",
+    "bn": "আল-গফুর",
+    "ar": "الغفور"
+   },
+   "arabic": "الغفور",
+   "text": {
+    "bn": "পরম ক্ষমাশীল",
+    "en": "The Ever-Forgiving/ Oft-Forgiving"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-35",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "ash-Shakūr",
+    "bn": "আশ্-শাকুর",
+    "ar": "الشكور"
+   },
+   "arabic": "الشكور",
+   "text": {
+    "bn": "গুণগ্রাহী",
+    "en": "The Grateful/ Appreciative/ Multiplier of Rewards"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-36",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-ʿAliyy",
+    "bn": "আল-আ'লিইউ",
+    "ar": "العلي"
+   },
+   "arabic": "العلي",
+   "text": {
+    "bn": "উচ্চ-মর্যাদাশীল",
+    "en": "The Sublime/ Ever-Exalted/ Supreme/ Most High/ Most Lofty"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-37",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Kabīr",
+    "bn": "আল-কাবিইর",
+    "ar": "الكبير"
+   },
+   "arabic": "الكبير",
+   "text": {
+    "bn": "সুমহান",
+    "en": "The Great/ Ever-Great/ Grand/ Most Great/ Greatly Abundant of Extent, Capacity and Importance"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-38",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Ḥafīẓ",
+    "bn": "আল-হা'ফীজ",
+    "ar": "الحفيظ"
+   },
+   "arabic": "الحفيظ",
+   "text": {
+    "bn": "সংরক্ষণকারী",
+    "en": "The Preserver/ Ever-Preserving/ All-Watching/ Protector/ Guardian/ Oft-Conservator"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-39",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Muqīt",
+    "bn": "আল-মুক্বীত",
+    "ar": "المقيت"
+   },
+   "arabic": "المقيت",
+   "text": {
+    "bn": "সকলের জীবনোপকরণ-দানকারী",
+    "en": "The Nourisher/ Feeder"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-40",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Ḥasīb",
+    "bn": "আল-হাসীব",
+    "ar": "الحسيب"
+   },
+   "arabic": "الحسيب",
+   "text": {
+    "bn": "হিসাব-গ্রহণকারী",
+    "en": "The Bringer of Judgment/ Ever-Reckoner [the One Who Takes Account of All Matters]"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-41",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Jalīl",
+    "bn": "আল-জালীল",
+    "ar": "الجليل"
+   },
+   "arabic": "الجليل",
+   "text": {
+    "bn": "পরম মর্যাদার অধিকারী",
+    "en": "The Majestic/ Exalted/ Oft-Important/ Splendid"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-42",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Karīm",
+    "bn": "আল-কারীম",
+    "ar": "الكريم"
+   },
+   "arabic": "الكريم",
+   "text": {
+    "bn": "সুমহান দাতা",
+    "en": "The Noble/ Bountiful/ Generous/ Precious/ Honored/ Benefactor"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-43",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "ar-Raqīb",
+    "bn": "আর-রক্বীব",
+    "ar": "الرقيب"
+   },
+   "arabic": "الرقيب",
+   "text": {
+    "bn": "তত্ত্বাবধায়ক",
+    "en": "The Watchful/ Observer/ Ever-Watchful/ Watcher"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-44",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Mujīb",
+    "bn": "আল-মুজীব",
+    "ar": "المجيب"
+   },
+   "arabic": "المجيب",
+   "text": {
+    "bn": "জবাব-দানকারী, কবুলকারী",
+    "en": "The Responsive/ Answerer/ Supreme Answerer/ Accepter of Invocation"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-45",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Wāsiʿ",
+    "bn": "আল-ওয়াসি'",
+    "ar": "الواسع"
+   },
+   "arabic": "الواسع",
+   "text": {
+    "bn": "সর্ব-ব্যাপী, সর্বত্র-বিরাজমান",
+    "en": "The Vast/ All-Embracing/ Omnipresent/ Boundless/ All-Encompassing"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-46",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Ḥakīm",
+    "bn": "আল-হাকীম",
+    "ar": "الحكيم"
+   },
+   "arabic": "الحكيم",
+   "text": {
+    "bn": "পরম-প্রজ্ঞাময়",
+    "en": "The Wise/ Ever-Wise/ Endowed with Sound Judgment"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-47",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Wadūd",
+    "bn": "আল-ওয়াদুদ",
+    "ar": "الودود"
+   },
+   "arabic": "الودود",
+   "text": {
+    "bn": "(বান্দাদের প্রতি) সদয়",
+    "en": "The Affectionate/ Ever-Affectionate/ Loving One/ Loving/ the Lover/ the One Who Tenders and Warm Hearts"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-48",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Majīd",
+    "bn": "আল-মাজীদ",
+    "ar": "المجيد"
+   },
+   "arabic": "المجيد",
+   "text": {
+    "bn": "সকল-মর্যাদার-অধিকারী",
+    "en": "The All-Glorious/ Majestic/ Ever-Illustrious [Oft-Brilliant in Dignity, Achievements or Actions]"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-49",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Bāʿiṯ",
+    "bn": "আল-বাই'ছ'",
+    "ar": "الباعث"
+   },
+   "arabic": "الباعث",
+   "text": {
+    "bn": "পুনুরুজ্জীবিতকারী",
+    "en": "The Resurrector/ Awakener/ Arouser/ Dispatcher"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-50",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "ash-Shahīd",
+    "bn": "আশ্-শাহীদ",
+    "ar": "الشهيد"
+   },
+   "arabic": "الشهيد",
+   "text": {
+    "bn": "সর্বজ্ঞ-স্বাক্ষী",
+    "en": "The Witness/ Testifier/ Ever-Witnessing"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-51",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Ḥaqq",
+    "bn": "আল-হা'ক্ব",
+    "ar": "الحق"
+   },
+   "arabic": "الحق",
+   "text": {
+    "bn": "পরম সত্য",
+    "en": "The Truth/ Reality/ the Only One Certainly Sound and Genuine in Truth"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-52",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Wakīl",
+    "bn": "আল-ওয়াকিল",
+    "ar": "الوكيل"
+   },
+   "arabic": "الوكيل",
+   "text": {
+    "bn": "পরম নির্ভরযোগ্য কর্ম-সম্পাদনকারী",
+    "en": "The Trustee, The Dependable, The Advocate"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-53",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Qawiyy",
+    "bn": "আল-ক্বউইউ",
+    "ar": "القوي"
+   },
+   "arabic": "القوي",
+   "text": {
+    "bn": "পরম-শক্তির-অধিকারী",
+    "en": "The Strong"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-54",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Matīn",
+    "bn": "আল-মাতীন",
+    "ar": "المتين"
+   },
+   "arabic": "المتين",
+   "text": {
+    "bn": "সুদৃঢ়",
+    "en": "The Firm, The Steadfast"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-55",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Waliyy",
+    "bn": "আল-ওয়ালিইউ",
+    "ar": "الولي"
+   },
+   "arabic": "الولي",
+   "text": {
+    "bn": "অভিভাবক ও সাহায্যকারী",
+    "en": "The Friend, Helper"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-56",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Ḥamīd",
+    "bn": "আল-হা'মীদ",
+    "ar": "الحميد"
+   },
+   "arabic": "الحميد",
+   "text": {
+    "bn": "সকল প্রশংসার অধিকারী",
+    "en": "The All Praiseworthy"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-57",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Muḥsī",
+    "bn": "আল-মুহছী",
+    "ar": "المحصي"
+   },
+   "arabic": "المحصي",
+   "text": {
+    "bn": "সকল সৃষ্টির ব্যপারে অবগত",
+    "en": "The Accounter, The Numberer of All"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-58",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Mubdiʾ",
+    "bn": "আল-মুব্দি'",
+    "ar": "المبدئ"
+   },
+   "arabic": "المبدئ",
+   "text": {
+    "bn": "প্রথমবার-সৃষ্টিকর্তা",
+    "en": "The Originator, The Producer, The Initiator"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-59",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Muʿīd",
+    "bn": "আল-মুঈ'দ",
+    "ar": "المعيد"
+   },
+   "arabic": "المعيد",
+   "text": {
+    "bn": "পুনরায়-সৃষ্টিকর্তা",
+    "en": "The Restorer, The Reinstater Who Brings Back All"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-60",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Muḥyī",
+    "bn": "আল-মুহ'য়ী",
+    "ar": "المحيي"
+   },
+   "arabic": "المحيي",
+   "text": {
+    "bn": "জীবন-দানকারী",
+    "en": "The Giver of Life"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-61",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Mumīt",
+    "bn": "আল-মুমীত",
+    "ar": "المميت"
+   },
+   "arabic": "المميت",
+   "text": {
+    "bn": "মৃত্যু-দানকারী",
+    "en": "The Bringer of Death"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-62",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Ḥayy",
+    "bn": "আল-হাইয়্যু",
+    "ar": "الحي"
+   },
+   "arabic": "الحي",
+   "text": {
+    "bn": "চিরঞ্জীব",
+    "en": "The Living"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-63",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Qayyūm",
+    "bn": "আল-ক্বাইয়্যুম",
+    "ar": "القيوم"
+   },
+   "arabic": "القيوم",
+   "text": {
+    "bn": "সমস্তকিছুর ধারক ও সংরক্ষণকারী",
+    "en": "The Subsisting, The Independent"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-64",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Wājid",
+    "bn": "আল-ওয়াজিদ",
+    "ar": "الواجد"
+   },
+   "arabic": "الواجد",
+   "text": {
+    "bn": "অফুরন্ত ভান্ডারের অধিকারী",
+    "en": "The Perceiver, The Finder, The Unfailing"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-65",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Mājid",
+    "bn": "আল-মাজিদ",
+    "ar": "الماجد"
+   },
+   "arabic": "الماجد",
+   "text": {
+    "bn": "শ্রেষ্ঠত্বের অধিকারী",
+    "en": "The Illustrious, The Magnificent, The Glorious"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-66",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Wāḥid",
+    "bn": "আল-ওয়াহি'দ",
+    "ar": "الواحد"
+   },
+   "arabic": "الواحد",
+   "text": {
+    "bn": "এক ও অদ্বিতীয়",
+    "en": "The Unique, The Single"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-67",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-ʾAḥad",
+    "bn": "আল আহাদ",
+    "ar": "الاحد"
+   },
+   "arabic": "الاحد",
+   "text": {
+    "bn": "এক",
+    "en": "The One, The Indivisible"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-68",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "aṣ-Ṣamad",
+    "bn": "আছ্-ছমাদ",
+    "ar": "الصمد"
+   },
+   "arabic": "الصمد",
+   "text": {
+    "bn": "অমুখাপেক্ষী",
+    "en": "The Eternal Refuge, The Everlasting Sovereign upon Whom al depend, The Absolute, The Self-Sufficient"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-69",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Qādir",
+    "bn": "আল-ক্বদির",
+    "ar": "القادر"
+   },
+   "arabic": "القادر",
+   "text": {
+    "bn": "সর্বশক্তিমান",
+    "en": "The All-Powerful, He Who is able to do Everything"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-70",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Muqtadir",
+    "bn": "আল-মুক্ব্তাদির",
+    "ar": "المقتدر"
+   },
+   "arabic": "المقتدر",
+   "text": {
+    "bn": "নিরঙ্কুশ-সিদ্বান্তের-অধিকারী",
+    "en": "The Determiner, The Dominant"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-71",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Muqaddim",
+    "bn": "আল-মুক্বদ্দিম",
+    "ar": "المقدم"
+   },
+   "arabic": "المقدم",
+   "text": {
+    "bn": "অগ্রসারক",
+    "en": "The Expediter, He Who Brings Forward"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-72",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Muʾakhkhir",
+    "bn": "আল-মুয়াক্খির",
+    "ar": "المؤخر"
+   },
+   "arabic": "المؤخر",
+   "text": {
+    "bn": "অবকাশ দানকারী",
+    "en": "The Delayer, He Who Puts Far Away"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-73",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-ʾAwwal",
+    "bn": "আল-আউয়াল",
+    "ar": "الأول"
+   },
+   "arabic": "الأول",
+   "text": {
+    "bn": "অনাদি",
+    "en": "The First, The Beginning-less"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-74",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-ʾĀkhir",
+    "bn": "আল-আখির",
+    "ar": "الأخر"
+   },
+   "arabic": "الأخر",
+   "text": {
+    "bn": "অনন্ত, সর্বশেষ",
+    "en": "The Last, The Endless"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-75",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "aẓ-Ẓāhir",
+    "bn": "আজ-জ'হির",
+    "ar": "الظاهر"
+   },
+   "arabic": "الظاهر",
+   "text": {
+    "bn": "সম্পূর্নরূপে-প্রকাশিত",
+    "en": "The Manifest, The Evident, The Outer"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-76",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Bāṭin",
+    "bn": "আল-বাত্বিন",
+    "ar": "الباطن"
+   },
+   "arabic": "الباطن",
+   "text": {
+    "bn": "দৃষ্টি হতে অদৃশ্য",
+    "en": "The Hidden, The Unmanifest, The Inner"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-77",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Wāliy",
+    "bn": "আল-ওয়ালি",
+    "ar": "الوالي"
+   },
+   "arabic": "الوالي",
+   "text": {
+    "bn": "সমস্ত-কিছুর-অভিভাবক",
+    "en": "The Patron, The Protecting Friend, The Friendly Lord"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-78",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Mutaʿālī",
+    "bn": "আল-মুতাআ'লি",
+    "ar": "المتعالي"
+   },
+   "arabic": "المتعالي",
+   "text": {
+    "bn": "সৃষ্টির গুনাবলীর ঊর্ধ্বে",
+    "en": "The Supremely Exalted, The Most High"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-79",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Barr",
+    "bn": "আল-বার্",
+    "ar": "البر"
+   },
+   "arabic": "البر",
+   "text": {
+    "bn": "পরম-উপকারী, অণুগ্রহশীল",
+    "en": "The Good, The Beneficent"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-80",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "at-Tawwāb",
+    "bn": "আত্-তাওয়াব",
+    "ar": "التواب"
+   },
+   "arabic": "التواب",
+   "text": {
+    "bn": "তাওবার তাওফিক দানকারী এবং কবুলকারী",
+    "en": "The Ever-Returning, Ever-Relenting"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-81",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Muntaqim",
+    "bn": "আল-মুনতাক্বিম",
+    "ar": "المنتقم"
+   },
+   "arabic": "المنتقم",
+   "text": {
+    "bn": "প্রতিশোধ-গ্রহণকারী",
+    "en": "The Avenger"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-82",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-ʿAfuww",
+    "bn": "আল-আ'ফঊ",
+    "ar": "العفو"
+   },
+   "arabic": "العفو",
+   "text": {
+    "bn": "পরম-উদার",
+    "en": "The Pardoner, The Effacer, The Forgiver"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-83",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "ar-Raʾūf",
+    "bn": "আর-রউফ",
+    "ar": "الرؤوف"
+   },
+   "arabic": "الرؤوف",
+   "text": {
+    "bn": "পরম-স্নেহশীল",
+    "en": "The Kind, The Pitying"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-84",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "مالك الملك",
+    "bn": "মালিকুল-মুলক",
+    "ar": "مالك الملك"
+   },
+   "arabic": "مالك الملك",
+   "text": {
+    "bn": "সমগ্র জগতের বাদশাহ্"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-85",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "Ḏhū l-Jalāli wa-l-ʾIkrām",
+    "bn": "যুল-জালালি-ওয়াল-ইকরাম",
+    "ar": "ذو الجلال والإكرام"
+   },
+   "arabic": "ذو الجلال والإكرام",
+   "text": {
+    "bn": "মহিমান্বিত ও দয়াবান সত্তা",
+    "en": "The Owner, Lord of Majesty and Honour"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-86",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Muqsiṭ",
+    "bn": "আল-মুক্ব্সিত",
+    "ar": "المقسط"
+   },
+   "arabic": "المقسط",
+   "text": {
+    "bn": "হকদারের হক-আদায়কারী",
+    "en": "The Equitable, The Requiter"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-87",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Jāmiʿ",
+    "bn": "আল-জামিই'",
+    "ar": "الجامع"
+   },
+   "arabic": "الجامع",
+   "text": {
+    "bn": "একত্রকারী, সমবেতকারী",
+    "en": "The Gatherer, The Unifier"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-88",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Ghāniyy",
+    "bn": "আল-গণিই'",
+    "ar": "الغني"
+   },
+   "arabic": "الغني",
+   "text": {
+    "bn": "অমুখাপেক্ষী ধনী",
+    "en": "The Rich, The Independent"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-89",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Mughniyy",
+    "bn": "আল-মুগণিই'",
+    "ar": "المغني"
+   },
+   "arabic": "المغني",
+   "text": {
+    "bn": "পরম-অভাবমোচনকারী",
+    "en": "The Enricher, The Emancipator"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-90",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Māniʿ",
+    "bn": "আল-মানিই'",
+    "ar": "المانع"
+   },
+   "arabic": "المانع",
+   "text": {
+    "bn": "অকল্যাণরোধক",
+    "en": "The Preventer, The Withholder, The Shielder, The Defender"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-91",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "aḍ-Ḍār",
+    "bn": "আয্-যর",
+    "ar": "الضار"
+   },
+   "arabic": "الضار",
+   "text": {
+    "bn": "ক্ষতিসাধনকারী",
+    "en": "The Distressor, The Harmer, The Afflictor"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-92",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "an-Nāfiʿ",
+    "bn": "আন্-নাফিই'",
+    "ar": "النافع"
+   },
+   "arabic": "النافع",
+   "text": {
+    "bn": "কল্যাণকারী",
+    "en": "The Propitious, The Benefactor, The Source of Good"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-93",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "an-Nūr",
+    "bn": "আন্-নূর",
+    "ar": "النور"
+   },
+   "arabic": "النور",
+   "text": {
+    "bn": "পরম-আলো",
+    "en": "The Light"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-94",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Hādī",
+    "bn": "আল-হাদী",
+    "ar": "الهادي"
+   },
+   "arabic": "الهادي",
+   "text": {
+    "bn": "পথ-প্রদর্শক",
+    "en": "The Guide, The Way"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-95",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Badīʿ",
+    "bn": "আল-বাদীই'",
+    "ar": "البديع"
+   },
+   "arabic": "البديع",
+   "text": {
+    "bn": "অতুলনীয়",
+    "en": "The Originator, The Incomparable, The Unattainable, The Beautiful"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-96",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Bāqī",
+    "bn": "আল-বাক্বী",
+    "ar": "الباقي"
+   },
+   "arabic": "الباقي",
+   "text": {
+    "bn": "চিরস্থায়ী, অবিনশ্বর",
+    "en": "The Immutable, The Infinite, The Everlasting"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-97",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "al-Wāriṯ",
+    "bn": "আল-ওয়ারিস'",
+    "ar": "الوارث"
+   },
+   "arabic": "الوارث",
+   "text": {
+    "bn": "উত্তরাধিকারী",
+    "en": "The Heir, The Inheritor of All"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-98",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "ar-Rashīd",
+    "bn": "আর-রাশীদ",
+    "ar": "الرشيد"
+   },
+   "arabic": "الرشيد",
+   "text": {
+    "bn": "সঠিক পথ-প্রদর্শক",
+    "en": "The Guide to the Right Path"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "name-99",
+   "category": "names",
+   "source": "wikipedia",
+   "title": {
+    "en": "aṣ-Ṣabūr",
+    "bn": "আস-সবুর",
+    "ar": "الصبور"
+   },
+   "arabic": "الصبور",
+   "text": {
+    "bn": "অত্যধিক ধৈর্যধারণকারী",
+    "en": "The Timeless, The Patient"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9294248"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389089001"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  }
+ ]
 }

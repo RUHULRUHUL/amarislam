@@ -27,5 +27,303 @@
    "retrieved": "2026-12-12"
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "quote-3017",
+   "category": "virtues",
+   "source": "hadeethenc",
+   "title": {
+    "en": "When a man loves his brother, he should tell him that he loves him",
+    "bn": "“যখন কোন ব্যক্তি তার কোন ভাইকে ভালোবাসে, তখন সে যেন তাকে জানিয়ে দেয় যে, সে তাকে ভালোবাসে।”",
+    "ar": "إذا أحب الرجل أخاه فليخبره أنه يحبه"
+   },
+   "arabic": "عن المِقدام بن معدي كرب رضي الله عنه عن النبي صلى الله عليه وسلم قال: «إِذَا أَحَبَّ الرَّجُلُ أَخَاهُ فَلْيُخْبِرْهُ أَنَّهُ يُحِبُّهُ».",
+   "text": {
+    "en": "Al-Miqdām ibn Ma‘di Karib (may Allah be pleased with him) reported that the Prophet (may Allah's peace and blessings be upon him) said: \"When a man loves his brother, he should tell him that he loves him.\"",
+    "bn": "মিকদাম ইবনু মা’দীকারাব রদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, নবী সাল্লাল্লাহু ‘আলাইহি ওয়া সাল্লাম বলেছেন: “যখন কোন ব্যক্তি তার কোন ভাইকে ভালোবাসে, তখন সে যেন তাকে জানিয়ে দেয় যে, সে তাকে ভালোবাসে।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Abu Dāwūd, At-Tirmidhi, and An-Nasā’i in Al-Kubra and by Ahmad",
+      "bn": "সুনানে আবূ দাউদ, তিরমিযী, নাসায়ীর সুনানুল কুবরা ও মুসনাদে আহমদ",
+      "ar": "رواه أبو داود والترمذي والنسائي في الكبرى وأحمد"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3017"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "quote-3716",
+   "category": "virtues",
+   "source": "hadeethenc",
+   "title": {
+    "en": "May Allah have mercy on a man who is lenient when he sells, when he buys, and when he asks for repayment of the debt",
+    "bn": "“আল্লাহ এমন ব্যক্তির প্রতি রহমত বর্ষণ করেন যে নম্রতার সাথে ক্রয়-বিক্রয় করে ও পাওনা ফেরত চায়।”",
+    "ar": "رحم الله رجلا سمحا إذا باع، وإذا اشترى، وإذا اقتضى"
+   },
+   "arabic": "عن جابر رضي الله عنه أن رسول الله صلى الله عليه وسلم قال: «رَحِمَ اللهُ رَجُلًا سَمْحًا إِذَا بَاعَ، وَإِذَا اشْتَرَى، وَإِذَا اقْتَضَى».",
+   "text": {
+    "en": "Jābir (may Allah be pleased with him) reported: The Messenger of Allah (may Allah's peace and blessings be upon him) said: \"May Allah have mercy on a man who is lenient when he sells, when he buys, and when he asks for repayment of the debt.\"",
+    "bn": "জাবির ইবনু আব্দুল্লাহ রাদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, রাসূলুল্লাহ সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম বলেছেন: “আল্লাহ এমন ব্যক্তির প্রতি রহমত বর্ষণ করেন যে নম্রতার সাথে ক্রয়-বিক্রয় করে ও পাওনা ফেরত চায়।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Al-Bukhāri",
+      "bn": "এটি বুখারী বর্ণনা করেছেন।",
+      "ar": "رواه البخاري"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3716"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "quote-4709",
+   "category": "virtues",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Do not get angry",
+    "bn": "তুমি রাগ করো না",
+    "ar": "لا تغضب"
+   },
+   "arabic": "عن أبي هريرة رضي الله عنه: أَنَّ رَجُلًا قَالَ لِلنَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: أَوْصِنِي، قَالَ: «لَا تَغْضَبْ» فَرَدَّدَ مِرَارًا قَالَ: «لَا تَغْضَبْ».",
+   "text": {
+    "en": "Abu Hurayrah (may Allah be pleased with him) reported: A man came to the Prophet (may Allah's peace and blessings be upon him) and said: \"Advise me.\" He said: \"Do not get angry.\" He repeated that several times, and every time, he would say: \"Do not get angry.\"",
+    "bn": "আবূ হুরাইরা রদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, তিনি বলেন: এক ব্যক্তি নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লামকে বললেন: আপনি আমাকে উপদেশ দিন। তিনি বললেন: “তুমি রাগ করো না।\" লোকটি কয়েকবার তা বলতে থাকলেন, নবী সাল্লাল্লাহু আলাইহি ওয়া সাল্লাম প্রত্যেক বারেই বললেন: “রাগ করো না।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Al-Bukhāri",
+      "bn": "এটি বুখারী বর্ণনা করেছেন।",
+      "ar": "رواه البخاري"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/4709"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "quote-4939",
+   "category": "virtues",
+   "source": "hadeethenc",
+   "title": {
+    "en": "He who is deprived of gentleness is deprived of goodness",
+    "bn": "“যাকে কোমলতা থেকে বঞ্চিত করা হয়েছে , তাকে সব ধরনের মঙ্গল থেকে বঞ্চিত করা হয়েছে।”",
+    "ar": "من يحرم الرفق يحرم الخير"
+   },
+   "arabic": "عَنْ جَرِيرٍ رضي الله عنه عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: «مَنْ يُحْرَمِ الرِّفْقَ يُحْرَمِ الْخَيْرَ».",
+   "text": {
+    "en": "Jarīr (may Allah be pleased with him) reported: The Prophet (may Allah's peace and blessings be upon him) said: \"He who is deprived of gentleness is deprived of goodness.\"",
+    "bn": "জারির রাদিয়াল্লাহু আনহু থেকে বর্ণিত, নবী সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম বলেছেন: “যাকে কোমলতা থেকে বঞ্চিত করা হয়েছে , তাকে সব ধরনের মঙ্গল থেকে বঞ্চিত করা হয়েছে।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Muslim",
+      "bn": "ইমাম মুসলিম এটি বর্ণনা করেছেন",
+      "ar": "رواه مسلم"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/4939"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "quote-5348",
+   "category": "virtues",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Do not belittle any good deed, even if it be meeting your brother with a cheerful face",
+    "bn": "“সাধারণ কোনো ভালো কাজকে তুচ্ছ  করে দেখো না। তোমার ভাইয়ের সাথে হাসিমুখে সাক্ষাতের মতো (দেখতে সাধারণ কোনো) বিষয়ই হোক না কেনো।”",
+    "ar": "لا تحقرن من المعروف شيئا، ولو أن تلقى أخاك بوجه طلق"
+   },
+   "arabic": "عن أبي ذر رضي الله عنه قال: قال لي النبي صلى الله عليه وسلم: «لَا تَحْقِرَنَّ مِنَ الْمَعْرُوفِ شَيْئًا، وَلَوْ أَنْ تَلْقَى أَخَاكَ بِوَجْهٍ طَلْقٍ».",
+   "text": {
+    "en": "Abu Dharr (may Allah be pleased with him) reported: The Prophet (may Allah's peace and blessings be upon him) said to me: \"Do not belittle any good deed, even if it be meeting your brother with a cheerful face.\"",
+    "bn": "আবূ যার রাদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, তিনি বলেন, নবী সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম আমাকে বলেছেন: “সাধারণ কোনো ভালো কাজকে তুচ্ছ  করে দেখো না। তোমার ভাইয়ের সাথে হাসিমুখে সাক্ষাতের মতো (দেখতে সাধারণ কোনো) বিষয়ই হোক না কেনো।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Muslim",
+      "bn": "ইমাম মুসলিম এটি বর্ণনা করেছেন",
+      "ar": "رواه مسلم"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5348"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "quote-5351",
+   "category": "virtues",
+   "source": "hadeethenc",
+   "title": {
+    "en": "The strong man is not the one who can overpower others; rather, the strong man is the one who controls himself when he is angry",
+    "bn": "“প্রকৃত বীর সে নয়, যে কাউকে কুস্তিতে হারিয়ে দেয়; বরং সেই প্রকৃত বাহাদুর, যে ক্রোধের সময় নিজেকে নিয়ন্ত্রণ করতে সক্ষম “",
+    "ar": "ليس الشديد بالصرعة، إنما الشديد الذي يملك نفسه عند الغضب"
+   },
+   "arabic": "عن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال: «لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ، إِنَّمَا الشَّدِيدُ الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَبِ».",
+   "text": {
+    "en": "Abu Hurayrah (may Allah be pleased with him) reported: The Messenger of Allah (may Allah's peace and blessings be upon him) said: \"The strong man is not the one who can overpower others; rather, the strong man is the one who controls himself when he is angry.\"",
+    "bn": "আবূ হুরায়রা রাদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, রাসূলুল্লাহ সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম বলেছেন: “প্রকৃত বীর সে নয়, যে কাউকে কুস্তিতে হারিয়ে দেয়; বরং সেই প্রকৃত বাহাদুর, যে ক্রোধের সময় নিজেকে নিয়ন্ত্রণ করতে সক্ষম “"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Agreed upon",
+      "bn": "সহীহ বুখারী ও মুসলিম",
+      "ar": "متفق عليه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5351"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "quote-5368",
+   "category": "warnings",
+   "source": "hadeethenc",
+   "title": {
+    "en": "A scandalmonger will not enter Paradise",
+    "bn": "“চোগলখোর জান্নাতে প্রবেশ করবে না।”",
+    "ar": "لا يدخل الجنة قتات"
+   },
+   "arabic": "عن حذيفة رضي الله عنه قال: سمعت النبي صلى الله عليه وسلم يقول: «لَا يَدْخُلُ الْجَنَّةَ قَتَّاتٌ».",
+   "text": {
+    "en": "Hudhayfah (may Allah be pleased with him) reported: I heard the Prophet (may Allah's peace and blessings be upon him) say: \"A scandalmonger will not enter Paradise.\"",
+    "bn": "হুযাইফা রাদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, তিনি বলেন, আমি নবী সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লামকে বলতে শুনেছি: “চোগলখোর জান্নাতে প্রবেশ করবে না।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Agreed upon",
+      "bn": "সহীহ বুখারী ও মুসলিম",
+      "ar": "متفق عليه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5368"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "quote-5474",
+   "category": "warnings",
+   "source": "hadeethenc",
+   "title": {
+    "en": "The most hated person in the sight of Allah is the most quarrelsome person",
+    "bn": "“আল্লাহর নিকট অতিশয় ঘৃণিত মানুষ হচ্ছে অতিরিক্ত ঝগড়াটে ব্যক্তি।”",
+    "ar": "إن أبغض الرجال إلى الله الألد الخصم"
+   },
+   "arabic": "عن عائشة رضي الله عنها عن النبي صلى الله عليه وسلم قال: «إِنَّ أَبْغَضَ الرِّجَالِ إِلَى اللهِ الْأَلَدُّ الْخَصِمُ».",
+   "text": {
+    "en": "‘Ā’ishah (may Allah be pleased with her) reported: The Prophet (may Allah’s peace and blessings be upon him) said: \"The most hated person in the sight of Allah is the most quarrelsome person.\"",
+    "bn": "‘আয়েশা রাদিয়াল্লাহু ‘আনহা থেকে বর্ণিত, নবী সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম বলেছেন: “আল্লাহর নিকট অতিশয় ঘৃণিত মানুষ হচ্ছে অতিরিক্ত ঝগড়াটে ব্যক্তি।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Agreed upon",
+      "bn": "সহীহ বুখারী ও মুসলিম",
+      "ar": "متفق عليه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5474"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "quote-5333",
+   "category": "warnings",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Reviling a Muslim is Fusūq (deobedience) and fighting him is Kufr (disbelief)",
+    "bn": "“মুসলিমকে গালি দেওয়া ফাসেকী এবং তার সাথে লড়াই করা কুফুরী।”",
+    "ar": "سباب المسلم فسوق، وقتاله كفر"
+   },
+   "arabic": "عَنْ عَبْدِ اللَّهِ بنِ مَسْعُودٍ رضي الله عنه أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: «سِبَابُ المُسْلِمِ فُسُوقٌ، وَقِتَالُهُ كُفْرٌ».",
+   "text": {
+    "en": "‘Abdullah ibn Mas‘ūd (may Allah be pleased with him) reported that the Prophet (may Allah's peace and blessings be upon him) said: \"Reviling a Muslim is Fusūq (deobedience) and fighting him is Kufr (disbelief).\"",
+    "bn": "আবদুল্লাহ ইবনু মাসউদ রাদিয়াল্লাহু আনহু থেকে বর্ণিত। নবী সাল্লাল্লাহু আলাইহি ওয়া সাল্লাম বলেছেন, “মুসলিমকে গালি দেওয়া ফাসেকী এবং তার সাথে লড়াই করা কুফুরী।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Agreed upon",
+      "bn": "সহীহ বুখারী ও মুসলিম",
+      "ar": "متفق عليه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5333"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  }
+ ]
 }

@@ -48,5 +48,363 @@
    "retrieved": "2026-12-11"
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "wudu-fard",
+   "category": "obligations",
+   "source": "guide",
+   "title": {
+    "en": "The four obligatory acts",
+    "bn": "ওযুর চার ফরজ",
+    "ar": "فرائض الوضوء الأربعة"
+   },
+   "text": {
+    "en": "Before prayer, the Quran commands four things:\n1. Wash the whole face.\n2. Wash both arms up to and including the elbows.\n3. Wipe over the head.\n4. Wash both feet up to the ankles.\nIf any one of these is missed, the wudu is not complete.",
+    "bn": "নামাজের আগে কুরআন চারটি কাজের আদেশ দিয়েছে:\n১. পুরো মুখমণ্ডল ধোয়া।\n২. কনুইসহ দুই হাত ধোয়া।\n৩. মাথা মাসেহ করা।\n৪. টাখনুসহ দুই পা ধোয়া।\nএর যেকোনো একটি বাদ পড়লে ওযু পূর্ণ হয় না।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Quran 5:6 (Al-Ma'idah)",
+      "bn": "কুরআন 5:6",
+      "ar": "القرآن 5:6"
+     },
+     "url": "https://quran.com/5/6"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia: Wudu",
+      "bn": "ইংরেজি উইকিপিডিয়া: Wudu",
+      "ar": "ويكيبيديا الإنجليزية: Wudu"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388760877"
+    }
+   ],
+   "note": {
+    "en": "The Hanafi school counts these four as obligatory. Some other schools also require intention, doing the acts in order, or rinsing the mouth and nose.",
+    "bn": "হানাফি মাযহাবে এই চারটি ফরজ। অন্য কিছু মাযহাবে নিয়ত, ধারাবাহিকতা অথবা কুলি ও নাকে পানি দেওয়াও আবশ্যক।"
+   },
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "wudu-hands",
+   "category": "steps",
+   "source": "guide",
+   "title": {
+    "en": "Wash the hands",
+    "bn": "দুই হাত ধোয়া",
+    "ar": "غسل الكفين"
+   },
+   "text": {
+    "en": "Intend to make wudu for the sake of Allah. Pour water over your hands and wash them three times.",
+    "bn": "আল্লাহর জন্য ওযুর নিয়ত করুন। দুই হাতে পানি ঢেলে তিনবার ধুয়ে নিন।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 3313: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 3313: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 3313: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3313"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "wudu-mouth-nose",
+   "category": "steps",
+   "source": "guide",
+   "title": {
+    "en": "Rinse the mouth and nose",
+    "bn": "কুলি করা ও নাকে পানি দেওয়া",
+    "ar": "المضمضة والاستنشاق"
+   },
+   "text": {
+    "en": "Take water with your right hand and rinse your mouth. Draw water into your nose, then blow it out.",
+    "bn": "ডান হাতে পানি নিয়ে কুলি করুন। নাকে পানি টেনে নিয়ে ঝেড়ে ফেলুন।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 3313: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 3313: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 3313: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3313"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "wudu-face",
+   "category": "steps",
+   "source": "guide",
+   "title": {
+    "en": "Wash the face",
+    "bn": "মুখমণ্ডল ধোয়া",
+    "ar": "غسل الوجه"
+   },
+   "text": {
+    "en": "Wash your whole face three times.",
+    "bn": "পুরো মুখমণ্ডল তিনবার ধুয়ে নিন।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 3313: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 3313: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 3313: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3313"
+    },
+    {
+     "label": {
+      "en": "Quran 5:6 (Al-Ma'idah)",
+      "bn": "কুরআন 5:6",
+      "ar": "القرآن 5:6"
+     },
+     "url": "https://quran.com/5/6"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "wudu-arms",
+   "category": "steps",
+   "source": "guide",
+   "title": {
+    "en": "Wash the arms to the elbows",
+    "bn": "কনুইসহ হাত ধোয়া",
+    "ar": "غسل اليدين إلى المرفقين"
+   },
+   "text": {
+    "en": "Wash your arms up to and including the elbows, three times.",
+    "bn": "কনুইসহ দুই হাত তিনবার ধুয়ে নিন।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 3313: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 3313: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 3313: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3313"
+    },
+    {
+     "label": {
+      "en": "Quran 5:6 (Al-Ma'idah)",
+      "bn": "কুরআন 5:6",
+      "ar": "القرآن 5:6"
+     },
+     "url": "https://quran.com/5/6"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "wudu-head",
+   "category": "steps",
+   "source": "guide",
+   "title": {
+    "en": "Wipe the head",
+    "bn": "মাথা মাসেহ করা",
+    "ar": "مسح الرأس"
+   },
+   "text": {
+    "en": "Pass your wet hands over your head.",
+    "bn": "ভেজা হাত মাথার ওপর বুলিয়ে মাসেহ করুন।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 3313: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 3313: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 3313: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3313"
+    },
+    {
+     "label": {
+      "en": "Quran 5:6 (Al-Ma'idah)",
+      "bn": "কুরআন 5:6",
+      "ar": "القرآن 5:6"
+     },
+     "url": "https://quran.com/5/6"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "wudu-feet",
+   "category": "steps",
+   "source": "guide",
+   "title": {
+    "en": "Wash the feet",
+    "bn": "দুই পা ধোয়া",
+    "ar": "غسل الرجلين"
+   },
+   "text": {
+    "en": "Wash each foot up to the ankle three times. Make sure the heels are washed.",
+    "bn": "টাখনুসহ প্রতিটি পা তিনবার ধুয়ে নিন। গোড়ালি যেন শুকনো না থাকে।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 3313: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 3313: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 3313: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3313"
+    },
+    {
+     "label": {
+      "en": "Quran 5:6 (Al-Ma'idah)",
+      "bn": "কুরআন 5:6",
+      "ar": "القرآن 5:6"
+     },
+     "url": "https://quran.com/5/6"
+    },
+    {
+     "label": {
+      "en": "HadeethEnc 3535: Narrated by Muslim - Al-Bukhari and Muslim with its two versions (Authentic hadith)",
+      "bn": "HadeethEnc 3535: এটি মুসলিম বর্ণনা করেছেন। - উভয় বর্ণনা মুত্তাফাকুন আলাইহি (বুখারী ও মুসলিম)। (সহীহ)",
+      "ar": "HadeethEnc 3535: حديث عبد الله بن عمرو بن العاص: متفق عليه.\nحديث أبي هريرة: متفق عليه.\nحديث عائشة: رواه مسلم (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3535"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "wudu-sleep",
+   "category": "nullifiers",
+   "source": "guide",
+   "title": {
+    "en": "Deep sleep",
+    "bn": "গভীর ঘুম",
+    "ar": "النوم"
+   },
+   "text": {
+    "en": "Sleep breaks wudu, because a sleeping person cannot tell whether wind has passed. The Companions who only dozed while waiting for the night prayer prayed without making wudu again.",
+    "bn": "ঘুমালে ওযু ভেঙে যায়, কারণ ঘুমন্ত মানুষ বুঝতে পারে না বায়ু বের হয়েছে কি না। তবে সাহাবীগণ ইশার নামাজের অপেক্ষায় বসে ঝিমালে নতুন ওযু ছাড়াই নামাজ পড়তেন।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 8404: Narrated by Ahmad - Ad-Daarimi (Good hadith)",
+      "bn": "HadeethEnc 8404: এটি আহমাদ বর্ণনা করেছেন। - এটি দারিমী বর্ণনা করেছেন (হাসান)",
+      "ar": "HadeethEnc 8404: رواه أحمد والدارمي (حسن)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/8404"
+    },
+    {
+     "label": {
+      "en": "HadeethEnc 8394: Narrated by Abu Daoud - Narrated by Muslim (Authentic hadith)",
+      "bn": "HadeethEnc 8394: এটি আবূ দাঊদ বর্ণনা করেছেন। - এটি মুসলিম বর্ণনা করেছেন। (সহীহ)",
+      "ar": "HadeethEnc 8394: رواه مسلم وأبو داود واللفظ له (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/8394"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "wudu-wind",
+   "category": "nullifiers",
+   "source": "guide",
+   "title": {
+    "en": "Passing wind, and doubt about it",
+    "bn": "বায়ু বের হওয়া ও সন্দেহ",
+    "ar": "خروج الريح والشك فيه"
+   },
+   "text": {
+    "en": "Passing wind breaks wudu. A doubt alone does not: stay as you are unless you hear a sound or notice a smell.",
+    "bn": "বায়ু বের হলে ওযু ভেঙে যায়। শুধু সন্দেহে ভাঙে না: শব্দ না শুনলে বা গন্ধ না পেলে ওযু আছে বলে ধরুন।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 65083: Narrated by Muslim (Authentic)",
+      "bn": "HadeethEnc 65083: ইমাম মুসলিম এটি বর্ণনা করেছেন (সহীহ)",
+      "ar": "HadeethEnc 65083: رواه مسلم (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/65083"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "wudu-dry-spot",
+   "category": "mistakes",
+   "source": "guide",
+   "title": {
+    "en": "Leaving a dry spot",
+    "bn": "কোনো জায়গা শুকনো থাকা",
+    "ar": "ترك موضع جاف"
+   },
+   "text": {
+    "en": "The Prophet saw a man who had left a spot the size of a fingernail dry on his foot, and told him to go back and make his wudu properly.",
+    "bn": "নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম দেখলেন, এক ব্যক্তির পায়ে নখ পরিমাণ জায়গা শুকনো রয়ে গেছে। তিনি তাকে ফিরে গিয়ে ভালোভাবে ওযু করতে বললেন।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 8386: Narrated by Muslim (Sahih/Authentic by virtue of other supportive narrations)",
+      "bn": "HadeethEnc 8386: ইমাম মুসলিম এটি বর্ণনা করেছেন (হাদিসটি এর শাওয়াহেদ (বিভিন্ন সমার্থক হাদিস) থাকার কারণে সহীহ)",
+      "ar": "HadeethEnc 8386: رواه مسلم (صحيح بشواهده)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/8386"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "wudu-heels",
+   "category": "mistakes",
+   "source": "guide",
+   "title": {
+    "en": "Missing the heels",
+    "bn": "গোড়ালি না ধোয়া",
+    "ar": "إهمال غسل العقبين"
+   },
+   "text": {
+    "en": "The Prophet warned sternly against leaving the heels unwashed. Check them every time.",
+    "bn": "গোড়ালি শুকনো রাখার ব্যাপারে নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম কঠোরভাবে সতর্ক করেছেন। প্রতিবার খেয়াল করুন।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 3535: Narrated by Muslim - Al-Bukhari and Muslim with its two versions (Authentic hadith)",
+      "bn": "HadeethEnc 3535: এটি মুসলিম বর্ণনা করেছেন। - উভয় বর্ণনা মুত্তাফাকুন আলাইহি (বুখারী ও মুসলিম)। (সহীহ)",
+      "ar": "HadeethEnc 3535: حديث عبد الله بن عمرو بن العاص: متفق عليه.\nحديث أبي هريرة: متفق عليه.\nحديث عائشة: رواه مسلم (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3535"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  }
+ ]
 }

@@ -28,5 +28,298 @@
    "retrieved": "2026-12-12"
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "zikir-subhanallah",
+   "category": "core",
+   "source": "guide",
+   "title": {
+    "en": "SubhanAllah",
+    "bn": "সুবহানাল্লাহ",
+    "ar": "سبحان الله"
+   },
+   "text": {
+    "en": "Pronunciation: Subhan Allah.\nMeaning: Glory be to Allah.\nIt is one of the four words most beloved to Allah. It does not matter which of the four you begin with.",
+    "bn": "উচ্চারণ: সুবহানাল্লাহ।\nঅর্থ: আল্লাহ পবিত্র।\nএটি আল্লাহর কাছে সবচেয়ে প্রিয় চারটি বাক্যের একটি। চারটির যেটি দিয়ে ইচ্ছা শুরু করা যায়।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 5475: Narrated by Muslim (Authentic)",
+      "bn": "HadeethEnc 5475: ইমাম মুসলিম এটি বর্ণনা করেছেন (সহীহ)",
+      "ar": "HadeethEnc 5475: رواه مسلم (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5475"
+    }
+   ],
+   "arabic": "سُبْحَانَ اللهِ",
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "zikir-alhamdulillah",
+   "category": "core",
+   "source": "guide",
+   "title": {
+    "en": "Alhamdulillah",
+    "bn": "আলহামদুলিল্লাহ",
+    "ar": "الحمد لله"
+   },
+   "text": {
+    "en": "Pronunciation: Alhamdu lillah.\nMeaning: All praise is for Allah.\nThe Prophet called it the best supplication.",
+    "bn": "উচ্চারণ: আলহামদুলিল্লাহ।\nঅর্থ: সমস্ত প্রশংসা আল্লাহর।\nনবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম একে সর্বোত্তম দোয়া বলেছেন।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 3567: Narrated by At-Tirmidhi and An-Nasā’i in Al-Kubra and by Ibn Mājah (Hasan)",
+      "bn": "HadeethEnc 3567: সুনানে তিরমিযী, নাসায়ীর সুনানুল কুবরা ও সুনানে ইবনে মাজাহ (হাসান)",
+      "ar": "HadeethEnc 3567: رواه الترمذي والنسائي في الكبرى وابن ماجه (حسن)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3567"
+    },
+    {
+     "label": {
+      "en": "HadeethEnc 5475: Narrated by Muslim (Authentic)",
+      "bn": "HadeethEnc 5475: ইমাম মুসলিম এটি বর্ণনা করেছেন (সহীহ)",
+      "ar": "HadeethEnc 5475: رواه مسلم (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5475"
+    }
+   ],
+   "arabic": "الْحَمْدُ لِلهِ",
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "zikir-la-ilaha-illallah",
+   "category": "core",
+   "source": "guide",
+   "title": {
+    "en": "La ilaha illallah",
+    "bn": "লা ইলাহা ইল্লাল্লাহ",
+    "ar": "لا إله إلا الله"
+   },
+   "text": {
+    "en": "Pronunciation: La ilaha illallah.\nMeaning: There is no god but Allah.\nThe Prophet called it the best dhikr.",
+    "bn": "উচ্চারণ: লা ইলাহা ইল্লাল্লাহ।\nঅর্থ: আল্লাহ ছাড়া কোনো ইলাহ নেই।\nনবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম একে সর্বোত্তম যিকির বলেছেন।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 3567: Narrated by At-Tirmidhi and An-Nasā’i in Al-Kubra and by Ibn Mājah (Hasan)",
+      "bn": "HadeethEnc 3567: সুনানে তিরমিযী, নাসায়ীর সুনানুল কুবরা ও সুনানে ইবনে মাজাহ (হাসান)",
+      "ar": "HadeethEnc 3567: رواه الترمذي والنسائي في الكبرى وابن ماجه (حسن)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3567"
+    },
+    {
+     "label": {
+      "en": "HadeethEnc 5475: Narrated by Muslim (Authentic)",
+      "bn": "HadeethEnc 5475: ইমাম মুসলিম এটি বর্ণনা করেছেন (সহীহ)",
+      "ar": "HadeethEnc 5475: رواه مسلم (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5475"
+    }
+   ],
+   "arabic": "لَا إِلَهَ إِلَّا اللهُ",
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "zikir-allahu-akbar",
+   "category": "core",
+   "source": "guide",
+   "title": {
+    "en": "Allahu Akbar",
+    "bn": "আল্লাহু আকবার",
+    "ar": "الله أكبر"
+   },
+   "text": {
+    "en": "Pronunciation: Allahu akbar.\nMeaning: Allah is the Greatest.",
+    "bn": "উচ্চারণ: আল্লাহু আকবার।\nঅর্থ: আল্লাহ সবচেয়ে মহান।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 5475: Narrated by Muslim (Authentic)",
+      "bn": "HadeethEnc 5475: ইমাম মুসলিম এটি বর্ণনা করেছেন (সহীহ)",
+      "ar": "HadeethEnc 5475: رواه مسلم (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5475"
+    },
+    {
+     "label": {
+      "en": "HadeethEnc 5477: Narrated by Ibn Hebban - Al-Haakim - An-Nasaa’i (Authentic for being narrated by another companion)",
+      "bn": "HadeethEnc 5477: ইবন হিব্বান এটি বর্ণনা করেছেন। - এটি হাকিম বর্ণনা করেছেন। - এটি নাসাঈ বর্ণনা করেছেন। (শাওয়াহেদ (সমঅর্থে আরও) হাদীস থাকার কারণে সহীহ)",
+      "ar": "HadeethEnc 5477: رواه ابن حبان والحاكم، أما النسائي فرواه في الكبرى لكن من حديث أبي هريرة (صحيح بشواهده)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5477"
+    }
+   ],
+   "arabic": "اللهُ أَكْبَرُ",
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 2
+  },
+  {
+   "id": "zikir-four-words",
+   "category": "core",
+   "source": "guide",
+   "title": {
+    "en": "The four words together",
+    "bn": "চারটি বাক্য একসঙ্গে",
+    "ar": "الكلمات الأربع"
+   },
+   "text": {
+    "en": "Pronunciation: Subhan Allah, wal-hamdu lillah, wa la ilaha illallah, wallahu akbar.\nMeaning: Glory be to Allah, praise be to Allah, there is no god but Allah, and Allah is the Greatest.\nThe Prophet said that saying this is dearer to him than everything the sun rises upon.",
+    "bn": "উচ্চারণ: সুবহানাল্লাহ, ওয়াল হামদু লিল্লাহ, ওয়া লা ইলাহা ইল্লাল্লাহ, ওয়াল্লাহু আকবার।\nঅর্থ: আল্লাহ পবিত্র, সমস্ত প্রশংসা আল্লাহর, আল্লাহ ছাড়া কোনো ইলাহ নেই এবং আল্লাহ সবচেয়ে মহান।\nনবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলেছেন, এটি বলা সূর্য যার ওপর ওঠে তার সবকিছুর চেয়ে তাঁর কাছে প্রিয়।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 6211: Narrated by Muslim (Authentic)",
+      "bn": "HadeethEnc 6211: ইমাম মুসলিম এটি বর্ণনা করেছেন (সহীহ)",
+      "ar": "HadeethEnc 6211: رواه مسلم (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/6211"
+    },
+    {
+     "label": {
+      "en": "HadeethEnc 5475: Narrated by Muslim (Authentic)",
+      "bn": "HadeethEnc 5475: ইমাম মুসলিম এটি বর্ণনা করেছেন (সহীহ)",
+      "ar": "HadeethEnc 5475: رواه مسلم (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5475"
+    },
+    {
+     "label": {
+      "en": "HadeethEnc 5477: Narrated by Ibn Hebban - Al-Haakim - An-Nasaa’i (Authentic for being narrated by another companion)",
+      "bn": "HadeethEnc 5477: ইবন হিব্বান এটি বর্ণনা করেছেন। - এটি হাকিম বর্ণনা করেছেন। - এটি নাসাঈ বর্ণনা করেছেন। (শাওয়াহেদ (সমঅর্থে আরও) হাদীস থাকার কারণে সহীহ)",
+      "ar": "HadeethEnc 5477: رواه ابن حبان والحاكم، أما النسائي فرواه في الكبرى لكن من حديث أبي هريرة (صحيح بشواهده)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5477"
+    }
+   ],
+   "arabic": "سُبْحَانَ اللهِ، وَالْحَمْدُ لِلهِ، وَلَا إِلَهَ إِلَّا اللهُ، وَاللهُ أَكْبَرُ",
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "zikir-subhanallah-wabihamdihi",
+   "category": "core",
+   "source": "guide",
+   "title": {
+    "en": "SubhanAllahi wa bihamdihi",
+    "bn": "সুবহানাল্লাহি ওয়া বিহামদিহী",
+    "ar": "سبحان الله وبحمده"
+   },
+   "text": {
+    "en": "Pronunciation: Subhanallahi wa bihamdihi, subhanallahil ‘azim.\nMeaning: Glory and praise be to Allah; glory be to Allah, the Magnificent.\nThe Prophet said these two sayings are light on the tongue, heavy on the scale and dear to the Most Merciful.",
+    "bn": "উচ্চারণ: সুবহানাল্লাহি ওয়া বিহামদিহী, সুবহানাল্লাহিল আযীম।\nঅর্থ: আল্লাহ পবিত্র ও তাঁর প্রশংসা; মহান আল্লাহ পবিত্র।\nনবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলেছেন, এ দুটি বাক্য জিহ্বায় হালকা, দাঁড়িপাল্লায় ভারী এবং রহমানের কাছে প্রিয়।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 5507: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 5507: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 5507: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5507"
+    }
+   ],
+   "arabic": "سُبْحَانَ اللهِ وَبِحَمْدِهِ",
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "zikir-la-hawla",
+   "category": "core",
+   "source": "guide",
+   "title": {
+    "en": "La hawla wa la quwwata illa billah",
+    "bn": "লা হাওলা ওয়ালা কুওয়াতা ইল্লা বিল্লাহ",
+    "ar": "لا حول ولا قوة إلا بالله"
+   },
+   "text": {
+    "en": "Pronunciation: La hawla wa la quwwata illa billah.\nMeaning: There is no power and no might except with Allah.\nThe Prophet counted it among the lasting good deeds.",
+    "bn": "উচ্চারণ: লা হাওলা ওয়ালা কুওয়াতা ইল্লা বিল্লাহ।\nঅর্থ: আল্লাহর সাহায্য ছাড়া কোনো শক্তি ও ক্ষমতা নেই।\nনবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম একে স্থায়ী নেক আমলের মধ্যে গণ্য করেছেন।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 5477: Narrated by Ibn Hebban - Al-Haakim - An-Nasaa’i (Authentic for being narrated by another companion)",
+      "bn": "HadeethEnc 5477: ইবন হিব্বান এটি বর্ণনা করেছেন। - এটি হাকিম বর্ণনা করেছেন। - এটি নাসাঈ বর্ণনা করেছেন। (শাওয়াহেদ (সমঅর্থে আরও) হাদীস থাকার কারণে সহীহ)",
+      "ar": "HadeethEnc 5477: رواه ابن حبان والحاكم، أما النسائي فرواه في الكبرى لكن من حديث أبي هريرة (صحيح بشواهده)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5477"
+    }
+   ],
+   "arabic": "لَا حَوْلَ وَلَا قُوَّةَ إلَّا بِاَللَّهِ",
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 2
+  },
+  {
+   "id": "zikir-sayyid-istighfar",
+   "category": "more",
+   "source": "guide",
+   "title": {
+    "en": "Sayyidul Istighfar",
+    "bn": "সাইয়্যিদুল ইস্তিগফার",
+    "ar": "سيد الاستغفار"
+   },
+   "text": {
+    "en": "The Prophet called this the best way of seeking forgiveness.\nPronunciation: Allahumma anta rabbi la ilaha illa ant, khalaqtani wa ana ‘abduk, wa ana ‘ala ‘ahdika wa wa‘dika mastata‘t, a‘udhu bika min sharri ma sana‘t, abu’u laka bini‘matika ‘alayya, wa abu’u bidhanbi faghfir li, fa innahu la yaghfirudh-dhunuba illa ant.\nMeaning: O Allah, You are my Lord, there is no god but You. You created me and I am Your servant, and I keep Your covenant and promise as far as I can. I seek refuge in You from the evil of what I have done. I acknowledge Your favour upon me and I acknowledge my sin, so forgive me, for none forgives sins but You.",
+    "bn": "নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম একে ক্ষমা প্রার্থনার সর্বোত্তম উপায় বলেছেন।\nউচ্চারণ: আল্লাহুম্মা আনতা রাব্বী লা ইলাহা ইল্লা আনতা, খালাকতানী ওয়া আনা আবদুকা, ওয়া আনা আলা আহদিকা ওয়া ওয়া‘দিকা মাসতাতা‘তু, আউযু বিকা মিন শাররি মা সানা‘তু, আবূউ লাকা বিনি‘মাতিকা আলাইয়া, ওয়া আবূউ বিযাম্বী ফাগফির লী, ফা ইন্নাহু লা ইয়াগফিরুয যুনূবা ইল্লা আনতা।\nঅর্থ: হে আল্লাহ, আপনি আমার রব, আপনি ছাড়া কোনো ইলাহ নেই। আপনি আমাকে সৃষ্টি করেছেন, আমি আপনার বান্দা। আমি যথাসাধ্য আপনার অঙ্গীকার ও প্রতিশ্রুতির ওপর আছি। আমি যা করেছি তার অনিষ্ট থেকে আপনার আশ্রয় চাই। আমার ওপর আপনার নিয়ামত স্বীকার করছি এবং আমার গুনাহও স্বীকার করছি। তাই আমাকে ক্ষমা করুন, কারণ আপনি ছাড়া কেউ গুনাহ ক্ষমা করে না।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 5503: Narrated by Al-Bukhāri (Authentic)",
+      "bn": "HadeethEnc 5503: এটি বুখারী বর্ণনা করেছেন। (সহীহ)",
+      "ar": "HadeethEnc 5503: رواه البخاري (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5503"
+    }
+   ],
+   "arabic": "اللَّهُمَّ أَنْتَ رَبِّي لاَ إِلَهَ إِلَّا أَنْتَ",
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "zikir-salawat",
+   "category": "more",
+   "source": "guide",
+   "title": {
+    "en": "Salawat on the Prophet",
+    "bn": "দরূদ শরীফ",
+    "ar": "الصلاة على النبي"
+   },
+   "text": {
+    "en": "Pronunciation: Allahumma salli ‘ala Muhammadin wa ‘ala ali Muhammad, kama sallayta ‘ala ali Ibrahim, innaka Hamidun Majid.\nMeaning: O Allah, bless Muhammad and the family of Muhammad as You blessed the family of Ibrahim; You are Praiseworthy, Glorious.",
+    "bn": "উচ্চারণ: আল্লাহুম্মা সাল্লি আলা মুহাম্মাদিওঁ ওয়া আলা আলি মুহাম্মাদ, কামা সাল্লাইতা আলা আলি ইবরাহীম, ইন্নাকা হামীদুম মাজীদ।\nঅর্থ: হে আল্লাহ, মুহাম্মদ ও তাঁর পরিবারের ওপর রহমত বর্ষণ করুন, যেমন করেছেন ইবরাহীমের পরিবারের ওপর। নিশ্চয়ই আপনি প্রশংসিত, মহিমান্বিত।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 5377: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 5377: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 5377: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5377"
+    }
+   ],
+   "arabic": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ",
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  }
+ ]
 }

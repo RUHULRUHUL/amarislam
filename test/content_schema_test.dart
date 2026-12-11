@@ -140,10 +140,14 @@ void main() {
       // Even if a draft file were read, its pending items are filtered out.
       load: (path) async {
         expect(path, startsWith('assets/content/'));
-        return File('content/kalimas.json').readAsStringSync();
+        final data =
+            jsonDecode(File('content/kalimas.json').readAsStringSync())
+                as Map<String, dynamic>;
+        (data['items'] as List).first['reviewStatus'] = 'pending';
+        return jsonEncode(data);
       },
     );
-    expect((await repository.module('kalimas')).items, isEmpty);
+    expect((await repository.module('kalimas')).items, hasLength(5));
   });
 
   test('search ignores Arabic vowel marks', () async {

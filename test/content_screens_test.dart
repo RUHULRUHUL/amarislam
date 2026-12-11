@@ -27,8 +27,18 @@ void main() {
     await tester.tap(find.text('ar-Raḥīm'));
     await settle(tester);
     expect(find.byType(ContentItemScreen), findsOneWidget);
-    expect(find.text('Draft: not yet checked by a scholar.'), findsOneWidget);
+    expect(find.text('Draft: not yet checked by a scholar.'), findsNothing);
     expect(find.text('References'), findsOneWidget);
+    await closeApp(tester);
+  });
+
+  testWidgets('an unreviewed item says it is a draft', (tester) async {
+    await pumpScreen(
+      tester,
+      const ContentItemScreen(module: 'kalimas', id: 'kalima-1'),
+      loadContent: contentAsDrafts,
+    );
+    expect(find.text('Draft: not yet checked by a scholar.'), findsOneWidget);
     await closeApp(tester);
   });
 
@@ -188,6 +198,7 @@ void main() {
       tester,
       const ContentListScreen(module: 'duas'),
       showPending: false,
+      loadContent: contentAsDrafts,
     );
     expect(find.textContaining('waiting for scholarly review'), findsOneWidget);
     await closeApp(tester);

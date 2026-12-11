@@ -1,3 +1,4 @@
+import 'dart:convert';
 // Starts the real app widget around one screen, with fake device services.
 import 'dart:async';
 import 'dart:io';
@@ -102,6 +103,18 @@ class _FakeQibla extends QiblaController {
   }
 }
 
+/// The content files as they were before review: every item pending.
+Future<String> contentAsDrafts(String path) async {
+  final data =
+      jsonDecode(File(path).readAsStringSync()) as Map<String, dynamic>;
+  for (final item in data['items'] as List) {
+    (item as Map<String, dynamic>)
+      ..['reviewStatus'] = 'pending'
+      ..['reviewer'] = null;
+  }
+  return jsonEncode(data);
+}
+
 /// A 360x640 phone by default: the small screen is where text overflows.
 Future<Preferences> pumpScreen(
   WidgetTester tester,
@@ -112,6 +125,7 @@ Future<Preferences> pumpScreen(
   Size size = const Size(360, 640),
   Stream<List<ConnectivityResult>>? network,
   bool showPending = true,
+  Future<String> Function(String path)? loadContent,
 }) async {
   tester.view.physicalSize = size;
   tester.view.devicePixelRatio = 1;
@@ -158,7 +172,7 @@ Future<Preferences> pumpScreen(
   DependencyInjection.registerContent(
     favourites: favourites,
     repository: ContentRepository(
-      load: (path) async => File(path).readAsStringSync(),
+      load: loadContent ?? (path) async => File(path).readAsStringSync(),
       showPending: showPending,
     ),
   );

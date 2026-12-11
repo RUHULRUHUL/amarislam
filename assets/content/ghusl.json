@@ -40,5 +40,309 @@
    "retrieved": "2026-12-11"
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "ghusl-intercourse",
+   "category": "required",
+   "source": "guide",
+   "title": {
+    "en": "After marital relations",
+    "bn": "স্বামী-স্ত্রীর মিলনের পর",
+    "ar": "بعد الجماع"
+   },
+   "text": {
+    "en": "A full bath becomes obligatory after intercourse, even without ejaculation.",
+    "bn": "স্বামী-স্ত্রীর মিলনের পর গোসল ফরজ হয়, বীর্যপাত না হলেও।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 3533: Narrated by Muslim - Narrated by Bukhari & Muslim (Authentic hadith)",
+      "bn": "HadeethEnc 3533: এটি মুসলিম বর্ণনা করেছেন। - মুত্তাফাকুন ‘আলাইহি (বুখারী ও মুসলিম)। (সহীহ)",
+      "ar": "HadeethEnc 3533: الرواية الأولى: متفق عليها.\nالرواية الثانية: رواها مسلم (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3533"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "ghusl-dream",
+   "category": "required",
+   "source": "guide",
+   "title": {
+    "en": "After a wet dream",
+    "bn": "স্বপ্নদোষের পর",
+    "ar": "بعد الاحتلام"
+   },
+   "text": {
+    "en": "If a person, man or woman, has a dream and finds discharge on waking, a full bath is obligatory.",
+    "bn": "নারী বা পুরুষ যে কেউ স্বপ্নের পর ঘুম থেকে উঠে তরল নির্গমনের চিহ্ন পেলে গোসল ফরজ হয়।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 3351: Narrated by Bukhari & Muslim (Authentic hadith)",
+      "bn": "HadeethEnc 3351: মুত্তাফাকুন ‘আলাইহি (বুখারী ও মুসলিম)। (সহীহ)",
+      "ar": "HadeethEnc 3351: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3351"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "ghusl-fard",
+   "category": "obligations",
+   "source": "guide",
+   "title": {
+    "en": "The three obligatory acts",
+    "bn": "গোসলের তিন ফরজ",
+    "ar": "فرائض الغسل الثلاثة"
+   },
+   "text": {
+    "en": "1. Rinse the inside of the mouth.\n2. Draw water into the nose.\n3. Wash the whole body, leaving no part dry.",
+    "bn": "১. ভালোভাবে কুলি করা।\n২. নাকে পানি দেওয়া।\n৩. সমস্ত শরীর ধোয়া, কোনো অংশ শুকনো না রাখা।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "English Wikipedia: Ghusl",
+      "bn": "ইংরেজি উইকিপিডিয়া: Ghusl",
+      "ar": "ويكيبيديا الإنجليزية: Ghusl"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388113857"
+    }
+   ],
+   "note": {
+    "en": "These three are the Hanafi position. Other schools differ, for example on whether intention is obligatory.",
+    "bn": "এই তিনটি হানাফি মাযহাবের মত। অন্য মাযহাবে ভিন্নমত আছে, যেমন নিয়ত ফরজ কি না।"
+   },
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "ghusl-hands",
+   "category": "steps",
+   "source": "guide",
+   "title": {
+    "en": "Wash the hands",
+    "bn": "দুই হাত ধোয়া",
+    "ar": "غسل اليدين"
+   },
+   "text": {
+    "en": "Intend to purify yourself, then begin by washing your hands.",
+    "bn": "পবিত্রতার নিয়ত করুন, তারপর দুই হাত ধুয়ে শুরু করুন।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 10032: Narrated by Bukhari & Muslim (Authentic hadith)",
+      "bn": "HadeethEnc 10032: Narrated by Bukhari & Muslim (Authentic hadith)",
+      "ar": "HadeethEnc 10032: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/10032"
+    },
+    {
+     "label": {
+      "en": "HadeethEnc 3310: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 3310: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 3310: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3310"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "ghusl-private-parts",
+   "category": "steps",
+   "source": "guide",
+   "title": {
+    "en": "Wash the private parts",
+    "bn": "লজ্জাস্থান ধোয়া",
+    "ar": "غسل الفرج"
+   },
+   "text": {
+    "en": "Pour water with your right hand over your left, and wash the private parts and any impurity with the left hand.",
+    "bn": "ডান হাতে বাম হাতের ওপর পানি ঢেলে বাম হাত দিয়ে লজ্জাস্থান ও নাপাকি ধুয়ে ফেলুন।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 10032: Narrated by Bukhari & Muslim (Authentic hadith)",
+      "bn": "HadeethEnc 10032: Narrated by Bukhari & Muslim (Authentic hadith)",
+      "ar": "HadeethEnc 10032: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/10032"
+    },
+    {
+     "label": {
+      "en": "HadeethEnc 3310: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 3310: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 3310: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3310"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "ghusl-wudu",
+   "category": "steps",
+   "source": "guide",
+   "title": {
+    "en": "Make wudu",
+    "bn": "ওযু করা",
+    "ar": "الوضوء"
+   },
+   "text": {
+    "en": "Make wudu as you would for prayer, including rinsing the mouth and nose. The feet may be left until the end.",
+    "bn": "নামাজের ওযুর মতো ওযু করুন, কুলি ও নাকে পানি দেওয়াসহ। পা ধোয়া শেষে করা যায়।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 10032: Narrated by Bukhari & Muslim (Authentic hadith)",
+      "bn": "HadeethEnc 10032: Narrated by Bukhari & Muslim (Authentic hadith)",
+      "ar": "HadeethEnc 10032: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/10032"
+    },
+    {
+     "label": {
+      "en": "HadeethEnc 3316: Narrated by Al-Bukhāri (Authentic)",
+      "bn": "HadeethEnc 3316: এটি বুখারী বর্ণনা করেছেন। (সহীহ)",
+      "ar": "HadeethEnc 3316: رواه البخاري (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3316"
+    },
+    {
+     "label": {
+      "en": "HadeethEnc 3310: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 3310: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 3310: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3310"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "ghusl-head",
+   "category": "steps",
+   "source": "guide",
+   "title": {
+    "en": "Wash the head",
+    "bn": "মাথা ধোয়া",
+    "ar": "غسل الرأس"
+   },
+   "text": {
+    "en": "Run wet fingers through your hair until the roots are wet, then pour water over your head three times.",
+    "bn": "ভেজা আঙুল চুলের ভেতর চালিয়ে গোড়া ভিজিয়ে নিন, তারপর মাথায় তিনবার পানি ঢালুন।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 10032: Narrated by Bukhari & Muslim (Authentic hadith)",
+      "bn": "HadeethEnc 10032: Narrated by Bukhari & Muslim (Authentic hadith)",
+      "ar": "HadeethEnc 10032: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/10032"
+    },
+    {
+     "label": {
+      "en": "HadeethEnc 3316: Narrated by Al-Bukhāri (Authentic)",
+      "bn": "HadeethEnc 3316: এটি বুখারী বর্ণনা করেছেন। (সহীহ)",
+      "ar": "HadeethEnc 3316: رواه البخاري (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3316"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "ghusl-body",
+   "category": "steps",
+   "source": "guide",
+   "title": {
+    "en": "Wash the whole body",
+    "bn": "সমস্ত শরীর ধোয়া",
+    "ar": "غسل سائر الجسد"
+   },
+   "text": {
+    "en": "Pour water over the rest of your body so that no part stays dry.",
+    "bn": "শরীরের বাকি অংশে পানি ঢালুন, যেন কোনো জায়গা শুকনো না থাকে।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 10032: Narrated by Bukhari & Muslim (Authentic hadith)",
+      "bn": "HadeethEnc 10032: Narrated by Bukhari & Muslim (Authentic hadith)",
+      "ar": "HadeethEnc 10032: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/10032"
+    },
+    {
+     "label": {
+      "en": "HadeethEnc 3316: Narrated by Al-Bukhāri (Authentic)",
+      "bn": "HadeethEnc 3316: এটি বুখারী বর্ণনা করেছেন। (সহীহ)",
+      "ar": "HadeethEnc 3316: رواه البخاري (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3316"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "ghusl-feet",
+   "category": "steps",
+   "source": "guide",
+   "title": {
+    "en": "Wash the feet",
+    "bn": "দুই পা ধোয়া",
+    "ar": "غسل الرجلين"
+   },
+   "text": {
+    "en": "Finally, step aside from where the water has collected and wash your feet.",
+    "bn": "সবশেষে পানি জমা জায়গা থেকে সরে এসে দুই পা ধুয়ে নিন।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 10032: Narrated by Bukhari & Muslim (Authentic hadith)",
+      "bn": "HadeethEnc 10032: Narrated by Bukhari & Muslim (Authentic hadith)",
+      "ar": "HadeethEnc 10032: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/10032"
+    },
+    {
+     "label": {
+      "en": "HadeethEnc 3310: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 3310: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 3310: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3310"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  }
+ ]
 }

@@ -67,5 +67,534 @@
    "retrieved": "2026-12-12"
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "adab-3706",
+   "category": "greeting",
+   "source": "hadeethenc",
+   "title": {
+    "en": "A Muslim owes another Muslim five rights: returning the greeting of peace, visiting the sick, following the funeral processions, accepting invitations, and saying tashmīt (yarhamuk Allah) (may Allah show mercy to you) to the person who sneezes",
+    "bn": "“এক মুসলিমের প্রতি অপর মুসলিমের হক পাঁচটি: ১. সালামের জবাব দেয়া, ২. অসুস্থ ব্যক্তির খোঁজ-খবর নেয়া, ৩. জানাযায় গিয়ে শরীক হওয়া, ৪. দা’ওয়াত কবুল করা এবং ৫. হাঁচিদাতার জবাব দেয়া।”১",
+    "ar": "حق المسلم على المسلم خمس: رد السلام، وعيادة المريض، واتباع الجنائز، وإجابة الدعوة، وتشميت العاطس"
+   },
+   "arabic": "عن أبي هريرة رضي الله عنه قال: سمعت رسول الله صلى الله عليه وسلم يقول: «حَقُّ الْمُسْلِمِ عَلَى الْمُسْلِمِ خَمْسٌ: رَدُّ السَّلَامِ، وَعِيَادَةُ الْمَرِيضِ، وَاتِّبَاعُ الْجَنَائِزِ، وَإِجَابَةُ الدَّعْوَةِ، وَتَشْمِيتُ الْعَاطِسِ».",
+   "text": {
+    "en": "Abu Hurayrah (may Allah be pleased with him) reported: I heard the Messenger of Allah (may Allah’s peace and blessings be upon him) say: \"A Muslim owes another Muslim five rights: returning the greeting of peace, visiting the sick, following the funeral processions, accepting invitations, and saying tashmīt (yarhamuk Allah) (may Allah show mercy to you) to the person who sneezes.\"",
+    "bn": "আবূ হুরায়রা রাদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, তিনি বলেন, আমি রাসূলুল্লাহ সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লামকে বলতে শুনেছি, তিনি বলেছেন: “এক মুসলিমের প্রতি অপর মুসলিমের হক পাঁচটি: ১. সালামের জবাব দেয়া, ২. অসুস্থ ব্যক্তির খোঁজ-খবর নেয়া, ৩. জানাযায় গিয়ে শরীক হওয়া, ৪. দা’ওয়াত কবুল করা এবং ৫. হাঁচিদাতার জবাব দেয়া।”১"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Agreed upon",
+      "bn": "সহীহ বুখারী ও মুসলিম",
+      "ar": "متفق عليه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3706"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "adab-5365",
+   "category": "greeting",
+   "source": "hadeethenc",
+   "title": {
+    "en": "It is unlawful for a Muslim to desert his fellow Muslim for more than three nights. As they meet, both of them turn their backs on each other. But the best of them is the one who starts by greeting the other",
+    "bn": "“কোন ব্যক্তির জন্য হালাল নয় যে সে তার ভাই এর সাথে তিন দিনের বেশি এমনভাবে সম্পর্ক ছিন্ন রাখবে যে, দু’জনে সাক্ষাৎ হলেও একজন এদিকে আর অপর জন সে দিকে মুখ ফিরিয়ে নেবে। তাদের মধ্যে যে সর্বপ্রথম সালামের সূচনা করবে, সেই উত্তম ব্যক্তি।”",
+    "ar": "لا يحل لرجل أن يهجر أخاه فوق ثلاث ليال، يلتقيان، فيعرض هذا ويعرض هذا، وخيرهما الذي يبدأ بالسلام"
+   },
+   "arabic": "عن أبي أيوب الأنصاري رضي الله عنه أن رسول الله صلى الله عليه وسلم قال: «لَا يَحِلُّ لِرَجُلٍ أَنْ يَهْجُرَ أَخَاهُ فَوْقَ ثَلَاثِ لَيَالٍ، يَلْتَقِيَانِ، فَيُعْرِضُ هَذَا وَيُعْرِضُ هَذَا، وَخَيْرُهُمَا الَّذِي يَبْدَأُ بِالسَّلَامِ».",
+   "text": {
+    "en": "Abu Ayyūb al-Ansāri (may Allah be pleased with him) reported: The Messenger of Allah (may Allah's peace and blessings be upon him) said: \"It is unlawful for a Muslim to desert his fellow Muslim for more than three nights. As they meet, both of them turn their backs on each other. But the best of them is the one who starts by greeting the other.\"",
+    "bn": "আবূ আইয়ূব আল-আনসারী রাদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, রাসূলুল্লাহ সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম বলেছেন: “কোন ব্যক্তির জন্য হালাল নয় যে সে তার ভাই এর সাথে তিন দিনের বেশি এমনভাবে সম্পর্ক ছিন্ন রাখবে যে, দু’জনে সাক্ষাৎ হলেও একজন এদিকে আর অপর জন সে দিকে মুখ ফিরিয়ে নেবে। তাদের মধ্যে যে সর্বপ্রথম সালামের সূচনা করবে, সেই উত্তম ব্যক্তি।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Agreed upon",
+      "bn": "সহীহ বুখারী ও মুসলিম",
+      "ar": "متفق عليه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5365"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "adab-3017",
+   "category": "speech",
+   "source": "hadeethenc",
+   "title": {
+    "en": "When a man loves his brother, he should tell him that he loves him",
+    "bn": "“যখন কোন ব্যক্তি তার কোন ভাইকে ভালোবাসে, তখন সে যেন তাকে জানিয়ে দেয় যে, সে তাকে ভালোবাসে।”",
+    "ar": "إذا أحب الرجل أخاه فليخبره أنه يحبه"
+   },
+   "arabic": "عن المِقدام بن معدي كرب رضي الله عنه عن النبي صلى الله عليه وسلم قال: «إِذَا أَحَبَّ الرَّجُلُ أَخَاهُ فَلْيُخْبِرْهُ أَنَّهُ يُحِبُّهُ».",
+   "text": {
+    "en": "Al-Miqdām ibn Ma‘di Karib (may Allah be pleased with him) reported that the Prophet (may Allah's peace and blessings be upon him) said: \"When a man loves his brother, he should tell him that he loves him.\"",
+    "bn": "মিকদাম ইবনু মা’দীকারাব রদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, নবী সাল্লাল্লাহু ‘আলাইহি ওয়া সাল্লাম বলেছেন: “যখন কোন ব্যক্তি তার কোন ভাইকে ভালোবাসে, তখন সে যেন তাকে জানিয়ে দেয় যে, সে তাকে ভালোবাসে।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Abu Dāwūd, At-Tirmidhi, and An-Nasā’i in Al-Kubra and by Ahmad",
+      "bn": "সুনানে আবূ দাউদ, তিরমিযী, নাসায়ীর সুনানুল কুবরা ও মুসনাদে আহমদ",
+      "ar": "رواه أبو داود والترمذي والنسائي في الكبرى وأحمد"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3017"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "adab-5326",
+   "category": "speech",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Do you know what backbiting is?\" They said: \"Allah and His Messenger know best.\" He said: \"It is to say of your brother what he dislikes",
+    "bn": "“তোমরা কি জান, গীবত কী?” তাঁরা বললেন, আল্লাহ ও তাঁর রাসূলই ভাল জানেন। তিনি বললেন:“ (গীবত হল) তোমার ভাইয়ের সম্পর্কে এমন কিছু আলোচনা করা, যা সে অপছন্দ করে",
+    "ar": "أتدرون ما الغيبة؟، قالوا: الله ورسوله أعلم، قال: ذكرك أخاك بما يكره"
+   },
+   "arabic": "عن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال: «أَتَدْرُونَ مَا الْغِيبَةُ؟»، قَالُوا: اللهُ وَرَسُولُهُ أَعْلَمُ، قَالَ: «ذِكْرُكَ أَخَاكَ بِمَا يَكْرَهُ»، قِيلَ: أَفَرَأَيْتَ إِنْ كَانَ فِي أَخِي مَا أَقُولُ؟ قَالَ: «إِنْ كَانَ فِيهِ مَا تَقُولُ فَقَدِ اغْتَبْتَهُ، وَإِنْ لَمْ يَكُنْ فِيهِ فَقَدْ بَهَتَّهُ».",
+   "text": {
+    "en": "Abu Hurayrah (may Allah be pleased with him) reported: The Messenger of Allah (may Allah's peace and blessings be upon him) said: \"Do you know what backbiting is?\" They said: \"Allah and His Messenger know best.\" He said: \"It is to say of your brother what he dislikes.\" It was said: \"What do you think if what I say of my brother is true?\" He said: \"If what you say of him is true, you have backbitten him; and if not, you have slandered him.\"",
+    "bn": "আবূ হুরায়রা রাদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, রাসূলুল্লাহ সাল্লাল্লাহু ‘আলাইহি ওয়া সাল্লাম বলেছেন: “তোমরা কি জান, গীবত কী?” তাঁরা বললেন, আল্লাহ ও তাঁর রাসূলই ভাল জানেন। তিনি বললেন:“ (গীবত হল) তোমার ভাইয়ের সম্পর্কে এমন কিছু আলোচনা করা, যা সে অপছন্দ করে।” প্রশ্ন করা হল, আমি যা বলছি তা যদি আমার ভাই এর মধ্যে থাকে? তিনি বললেন: “তুমি  যা বলছ তা যদি তার মধ্যে থাকে তাহলেই তুমি তার গীবত করলে। আর যদি তা না থাকে তা হলে তো তুমি তাকে অপবাদ দিলে।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Muslim",
+      "bn": "ইমাম মুসলিম এটি বর্ণনা করেছেন",
+      "ar": "رواه مسلم"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5326"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "adab-5798",
+   "category": "eating",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Allah is pleased with one who eats some food and praises Him for it, or drinks some drink and praises Him for it",
+    "bn": "“নিশ্চয় আল্লাহ তা‘আলা ঐ বান্দাহর প্রতি সন্তুষ্ট হন, যে খাবার খায়, অতঃপর তার উপর আল্লাহর প্রশংসা করে অথবা পানি পান করে, অতঃপর তার উপর আল্লাহর প্রশংসা করে।”",
+    "ar": "إن الله ليرضى عن العبد أن يأكل الأكلة فيحمده عليها، أو يشرب الشربة فيحمده عليها"
+   },
+   "arabic": "عن أنس بن مالك رضي الله عنه قال: قال رسول الله صلى الله عليه وسلم: «إِنَّ اللهَ لَيَرْضَى عَنِ الْعَبْدِ أَنْ يَأْكُلَ الْأَكْلَةَ فَيَحْمَدَهُ عَلَيْهَا، أَوْ يَشْرَبَ الشَّرْبَةَ فَيَحْمَدَهُ عَلَيْهَا».",
+   "text": {
+    "en": "Anas ibn Mālik (may Allah be pleased with him) reported: The Messenger of Allah (may Allah’s peace and blessings be upon him) said: \"Allah is pleased with one who eats some food and praises Him for it, or drinks some drink and praises Him for it.\"",
+    "bn": "আনাস ইবনু মালিক রাদিয়াল্লাহু ‘আনহু হতে বর্ণিত, তিনি বলেছেন, রাসূলুল্লাহ সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম বলেছেন: “নিশ্চয় আল্লাহ তা‘আলা ঐ বান্দাহর প্রতি সন্তুষ্ট হন, যে খাবার খায়, অতঃপর তার উপর আল্লাহর প্রশংসা করে অথবা পানি পান করে, অতঃপর তার উপর আল্লাহর প্রশংসা করে।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Muslim",
+      "bn": "ইমাম মুসলিম এটি বর্ণনা করেছেন",
+      "ar": "رواه مسلم"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5798"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "adab-58120",
+   "category": "eating",
+   "source": "hadeethenc",
+   "title": {
+    "en": "O boy, mention Allah's name, eat with your right hand, and eat from what is nearer to you",
+    "bn": "হে বৎস! বিসমিল্লাহ বলো এবং ডান হাতে আহার কর আর তোমার কাছে থেকে খাও",
+    "ar": "يا غلام، سم الله، وكل بيمينك، وكل مما يليك"
+   },
+   "arabic": "عن عُمر بن أبي سلمة رضي الله عنه قال: كُنْتُ غُلَامًا فِي حَجْرِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، وَكَانَتْ يَدِي تَطِيشُ فِي الصَّحْفَةِ، فَقَالَ لِي رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «يَا غُلَامُ، سَمِّ اللهَ، وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ» فَمَا زَالَتْ تِلْكَ طِعْمَتِي بَعْدُ.",
+   "text": {
+    "en": "‘Umar ibn Abi Salamah (may Allah be pleased with him) reported: I was a young boy under the care of the Messenger of Allah (may Allah's peace and blessings be upon him), and my hand used to wander all over the platter (of food). The Messenger of Allah (may Allah's peace and blessings be upon him) said, \"O boy, mention Allah's name, eat with your right hand, and eat from what is nearer to you.\" Since then, I have been eating that way.",
+    "bn": "’উমার ইবনু আবূ সালামাহ রাদিয়াল্লাহু ‘আনহু হতে বর্ণিত, তিনি বলেন: আমি ছোট বেলায় রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম-এর তত্ত্বাবধানে ছিলাম। খাবার বাসনে আমার হাত ছুটাছুটি করত। রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম আমাকে বললেন, “হে বৎস! বিসমিল্লাহ বলো এবং ডান হাতে আহার কর আর তোমার কাছে থেকে খাও”। এরপর থেকে সেটাই আমার খাদ্য গ্রহণ করার স্থায়ী অভ্যাস ছিল।"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Agreed upon",
+      "bn": "সহীহ বুখারী ও মুসলিম",
+      "ar": "متفق عليه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/58120"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "adab-3260",
+   "category": "parents",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Then return to your parents and accompany them in a best way",
+    "bn": "তুমি তোমার মাতা-পিতার নিকট ফিরে যাও এবং তাদের সাথে উত্তম সাহচর্য অবলম্বন কর।",
+    "ar": "فارجع إلى والديك، فأحسن صحبتُهما"
+   },
+   "arabic": "عن عبد الله بن عمرو رضي الله عنهما قال: أقبَلَ رجل إلى نبي الله صلى الله عليه وسلم فقال: أُبَايِعُكَ على الهجرة والجهاد أَبْتَغِي الأجر من الله تعالى قال: «فَهَل لَكَ من وَالِدَيك أحد حيٌّ؟» قال: نعم، بل كلاهما، قال: «فتبتغي الأجر من الله تعالى؟» قال: نعم، قال: «فَارْجِع إلى وَالِدَيك، فَأَحْسِن صُحْبَتَهُمَا».\n وفي رواية لهما: جاء رجل إلى النبي صلى الله عليه وسلم فاستأذنه في الجهاد، فقال: «أَحَيٌّ والداك؟»، قال: نعم، قال: «فَفِيهِمَا فجاهد».",
+   "text": {
+    "en": "‘Abdullāh ibn ‘Amr ibn al-‘Ās (may Allah be pleased with him) reported: A man came to the Prophet (may Allah's peace and blessings be upon him) and said: \"I pledge allegiance to you to immigrate and fight for Allah's cause seeking Allah's reward.\" He said: \"Is either of your parents alive?\" He replied: \"Yes, both of them.\" The Prophet (may Allah's peace and blessings be upon him) asked him: \"Do you seek reward from Allah?\" He replied: 'Yes.' The Prophet (may Allah's peace and blessings be upon him) said: \"Then return to your parents and accompany them in a best way\" [Al-Bukhāri and Muslim]. This is the wording in Sahīh Muslim. In another narration: \"A man came to the Prophet seeking his permission to fight in Allah's cause, so the Prophet asked him: 'Are your parents alive?' He said: 'Yes.' The Prophet (may Allah's peace and blessings be upon him) said: 'Then strive in serving them.'\"",
+    "bn": "আবদুল্লাহ ইবন ‘আমর রাদিয়াল্লাহু আনহুমা থেকে বর্ণিত, তিনি বলেন, এক ব্যক্তি আল্লাহর নবী -সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম-এর নিকট এসে বলল, আমি হিজরত ও জিহাদের ওপর আপনার হাতে বাই‘আত করলাম, যার দ্বারা আমি মহান আল্লাহর কাছে সাওয়াবের আশা করি। তিনি বললেন, ‘তোমার পিতা-মাতা কেউ জীবিত আছেন কি’? লোকটি বলল, হ্যাঁ, বরং উভয়েই জীবিত। বলল, তুমি আল্লাহর কাছ থেকে সাওয়াব পেতে চাও? বলল, হ্যাঁ, তাহলে তুমি তোমার মাতা-পিতার নিকট ফিরে যাও এবং তাদের সাথে উত্তম সাহচর্য অবলম্বন কর। বুখারী ও মুসলিমের অপর এক বর্ণনায় এসেছে, এক ব্যক্তি এসে রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লামের কাছে জিহাদে যাওয়ার অনুমতি চাইল। তখন তিনি বললেন, তোমার পিতা-মাতা জীবিত আছেন কি? সে বলল, হ্যাঁ। নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বললেন, ‘তবে তুমি তাঁদের খেদমতে জিহাদ কর’।"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Bukhari & Muslim",
+      "bn": "মুত্তাফাকুন ‘আলাইহি (বুখারী ও মুসলিম)।",
+      "ar": "متفق عليه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3260"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "adab-3718",
+   "category": "parents",
+   "source": "hadeethenc",
+   "title": {
+    "en": "May his nose be rubbed in dust, then may his nose be rubbed in dust, and may his nose be rubbed in dust.\" It was said: \"O Messenger of Allah, who? He said: \"The one whose parents, one of them or both, reach old age in his life yet he does not enter Paradise",
+    "bn": "“সে ব্যক্তির নাক ধুলায় মলিন হোক, আবার সে ব্যক্তির নাক ধুলায় মলিন হোক, সে ব্যক্তির নাক ধুলায় মলিন হোক,” জিজ্ঞাসা করা হল: হে আল্লাহর রসূল, কে সে ব্যক্তি ? তিনি বললেন: “যে ব্যক্তি তার পিতা-মাতা উভয়কে কিংবা একজনকে বার্ধক্য অবস্থায় পেল; অথচ সে জান্নাতে প্রবেশ করতে পারল না।”",
+    "ar": "رغم أنف، ثم رغم أنف، ثم رغم أنف، قيل: من؟ يا رسول الله قال: من أدرك أبويه عند الكبر، أحدهما أو كليهما فلم يدخل الجنة"
+   },
+   "arabic": "عَنْ أَبِي هُرَيْرَةَ رضي الله عنه عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: «رَغِمَ أَنْفُ، ثُمَّ رَغِمَ أَنْفُ، ثُمَّ رَغِمَ أَنْفُ»، قِيلَ: مَنْ؟ يَا رَسُولَ اللهِ قَالَ: «مَنْ أَدْرَكَ أَبَوَيْهِ عِنْدَ الْكِبَرِ، أَحَدَهُمَا أَوْ كِلَيْهِمَا فَلَمْ يَدْخُلِ الْجَنَّةَ».",
+   "text": {
+    "en": "Abu Hurayrah (may Allah be pleased with him) reported that the Prophet (may Allah's peace and blessings be upon him) said: \"May his nose be rubbed in dust, then may his nose be rubbed in dust, and may his nose be rubbed in dust.\" It was said: \"O Messenger of Allah, who? He said: \"The one whose parents, one of them or both, reach old age in his life yet he does not enter Paradise.\"",
+    "bn": "আবূ হুরাইরা রদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, নবী সাল্লাল্লাহু ‘আলাইহি  ওয়াসাল্লাম বলেছেন: “সে ব্যক্তির নাক ধুলায় মলিন হোক, আবার সে ব্যক্তির নাক ধুলায় মলিন হোক, সে ব্যক্তির নাক ধুলায় মলিন হোক,” জিজ্ঞাসা করা হল: হে আল্লাহর রসূল, কে সে ব্যক্তি ? তিনি বললেন: “যে ব্যক্তি তার পিতা-মাতা উভয়কে কিংবা একজনকে বার্ধক্য অবস্থায় পেল; অথচ সে জান্নাতে প্রবেশ করতে পারল না।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Muslim",
+      "bn": "ইমাম মুসলিম এটি বর্ণনা করেছেন",
+      "ar": "رواه مسلم"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3718"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "adab-6009",
+   "category": "sick",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Whenever the Prophet (may Allah's peace and blessings be upon him) visited a sick person, he would say: No harm, (it will be) purification (from sins) if Allah wills",
+    "bn": "আর নবী সাল্লাল্লাহ আলাইহি ওয়াসাল্লাম যে রোগীকেই সাক্ষাৎ করতে যেতেন, তাকে বলতেন, অর্থাৎ, কোন ক্ষতি নেই, (গোনাহ থেকে) পবিত্র হবে, ইনশাআল্লাহ।",
+    "ar": "أن النبي صلى الله عليه وسلم كان إذا دخل على من يعوده قال: لا بأس طهور إن شاء الله"
+   },
+   "arabic": "عن عبدالله بن عباس رضي الله عنهما أنّ النبي صلى الله عليه وسلم دخلَ على أعرابيٍّ يَعُودُه، وكان إذا دَخَلَ على مَن يَعودُه، قال: «لا بأس؛ طَهُور إن شاء الله».",
+   "text": {
+    "en": "‘Abdullāh ibn ‘Abbās (may Allah be pleased with him) reported that the Prophet (may Allah's peace and blessings be upon him) visited a Bedouin while he was sick, and whenever he visited a sick person he would say: \"No harm, (it will be) purification (from sins) if Allah wills.\"",
+    "bn": "আব্দুল্লাহ ইবন আব্বাস রাদিয়াল্লাহু ‘আনহুমা হতে বর্ণিত, নবী সাল্লাল্লাহ আলাইহি ওয়াসাল্লাম এক পীড়িত বেদুঈনের সাক্ষাতে গেলেন। আর নবী সাল্লাল্লাহ আলাইহি ওয়াসাল্লাম যে রোগীকেই সাক্ষাৎ করতে যেতেন, তাকে বলতেন, অর্থাৎ, কোন ক্ষতি নেই, (গোনাহ থেকে) পবিত্র হবে, ইনশাআল্লাহ।"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Bukhari",
+      "bn": "এটি বুখারী বর্ণনা করেছেন।",
+      "ar": "رواه البخاري"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/6009"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "adab-3021",
+   "category": "sleep",
+   "source": "hadeethenc",
+   "title": {
+    "en": "O Messenger of Allah, may anyone of us sleep while being ritually impure? He said: Yes, he may sleep if he makes ablution",
+    "bn": "হে আল্লাহর রাসূল আমাদের কারো ওপর যখন গোসল ফরয হয় সে ঘুমাতে পারে? তিনি বললেন, হ্যাঁ, যখন তোমাদের কেউ ওযূ করবে তখন সে ঘুমাবে।",
+    "ar": "يا رسول الله، أيرقد أحدنا وهو جنب؟ قال: نعم، إذا توضأ أحدكم فليرقد"
+   },
+   "arabic": "عن عبد الله بنِ عمر رضي الله عنهما أن عمرَ بْن الخطاب رضي الله عنه قال: ((يا رسول الله، أّيَرقُدُ أَحَدُنا وهو جُنُب؟ قال: نعم، إِذَا تَوَضَّأ أَحَدُكُم فَليَرقُد)).",
+   "text": {
+    "en": "‘Abdullāh ibn ‘Umar (may Allah be pleased with him) reported: ‘Umar ibn al-Khattāb (may Allah be pleased with him) said: \"O Messenger of Allah, may anyone of us sleep while being ritually impure?\" He said: \"Yes, he may sleep if he makes ablution.\"",
+    "bn": "আব্দুল্লাহ ইবন উমার রাদিয়াল্লাহ ‘আনহুমা থেকে বর্ণিত, উমার ইবনুল খাত্তাব রাদিয়াল্লাহু ‘আনহু বলেন, “হে আল্লাহর রাসূল আমাদের কারো ওপর যখন গোসল ফরয হয় সে ঘুমাতে পারে? তিনি বললেন, হ্যাঁ, যখন তোমাদের কেউ ওযূ করবে তখন সে ঘুমাবে”।"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Bukhari & Muslim",
+      "bn": "মুত্তাফাকুন ‘আলাইহি (বুখারী ও মুসলিম)।",
+      "ar": "متفق عليه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3021"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "adab-3033",
+   "category": "sleep",
+   "source": "hadeethenc",
+   "title": {
+    "en": "When any of you performs ablution, let him sniff water in his nose and then blow it out. Whoever cleans his private parts with stones, let him do so with an odd number of stones",
+    "bn": "তোমাদের মধ্যে কেউ যখন অযু করে তখন সে যেন নাকে পানি দেয়, এরপর যেন নাক ঝেড়ে নেয়। আর যে ইস্তিঞ্জা করে সে যেন বেজোড় সংখ্যক ঢিলা-কুলুখ ব্যবহার করে।",
+    "ar": "إذا توضأ أحدكم فليجعل في أنفه ثم لينثر، ومن استجمر فليوتر"
+   },
+   "arabic": "عَنْ أَبِي هُرَيْرَةَ رضي الله عنه أَنَّ رَسُولَ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: «إِذَا تَوَضَّأَ أَحَدُكُمْ فَلْيَجْعَلْ فِي أَنْفِهِ ثُمَّ لِيَنْثُرْ، وَمَنِ اسْتَجْمَرَ فَلْيُوتِرْ، وَإِذَا اسْتَيْقَظَ أَحَدُكُمْ مِنْ نَوْمِهِ فَلْيَغْسِلْ يَدَهُ قَبْلَ أَنْ يُدْخِلَهَا فِي وَضُوئِهِ، فَإِنَّ أَحَدَكُمْ لاَ يَدْرِي أَيْنَ بَاتَتْ يَدُهُ».\nولفظ مسلم: «إِذَا اسْتَيْقَظَ أَحَدُكُمْ مِنْ نَوْمِهِ فَلَا يَغْمِسْ يَدَهُ فِي الْإِنَاءِ حَتَّى يَغْسِلَهَا ثَلَاثًا، فَإِنَّهُ لَا يَدْرِي أَيْنَ بَاتَتْ يَدُهُ».",
+   "text": {
+    "en": "Abu Hurayrah (may Allah be pleased with him) reported that the Messenger of Allah (may Allah's peace and blessings be upon him) said: \"When any of you performs ablution, let him sniff water in his nose and then blow it out. Whoever cleans his private parts with stones, let him do so with an odd number of stones. Whoever wakes up from his sleep, let him wash his hand before putting it in the water container of ablution, for none of you knows where his hand was during his sleep.\" The wording of Muslim reads: \"Whoever wakes up from his sleep, let him not put his hand in the water container until he washes it three times, for he does not  know where his hand was during his sleep.\"",
+    "bn": "আবূ হুরাইরাহ্ রাদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, রাসূলুল্লাহ সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম বলেছেন: «إِذَا تَوَضَّأَ أَحَدُكُمْ فَلْيَجْعَلْ فِي أَنْفِهِ ثُمَّ لِيَنْثُرْ، وَمَنِ اسْتَجْمَرَ فَلْيُوتِرْ، وَإِذَا اسْتَيْقَظَ أَحَدُكُمْ مِنْ نَوْمِهِ فَلْيَغْسِلْ يَدَهُ قَبْلَ أَنْ يُدْخِلَهَا فِي وَضُوئِهِ، فَإِنَّ أَحَدَكُمْ لاَ يَدْرِي أَيْنَ بَاتَتْ يَدُهُ».\n“তোমাদের মধ্যে কেউ যখন অযু করে তখন সে যেন নাকে পানি দেয়, এরপর যেন নাক ঝেড়ে নেয়। আর যে ইস্তিঞ্জা করে সে যেন বেজোড় সংখ্যক ঢিলা-কুলুখ ব্যবহার করে। আর তোমাদের কেউ যখন ঘুম থেকে জাগে তখন সে যেন অযুর পানিতে হাত ঢুকানোর আগে তা ধুয়ে নেয়; কারণ তোমাদের কেউ জানে না যে, ঘুমন্ত অবস্থায় তার হাত কোথায় থাকে।”\nমুসলিমের বর্ণনায় এসেছে:\n «إِذَا اسْتَيْقَظَ أَحَدُكُمْ مِنْ نَوْمِهِ فَلَا يَغْمِسْ يَدَهُ فِي الْإِنَاءِ حَتَّى يَغْسِلَهَا ثَلَاثًا، فَإِنَّهُ لَا يَدْرِي أَيْنَ بَاتَتْ يَدُهُ».\n“তোমাদের কেউ যখন ঘূম থেকে উঠে, তখন সে যেন তার হাত তিনবার না ধোয়া পর্যন্ত পাত্রে না ঢুকায়। কারণ সে জানেনা যে, তার হাত রাতে কোথায় ছিল।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Agreed upon",
+      "bn": "সহীহ বুখারী ও মুসলিম",
+      "ar": "متفق عليه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3033"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "adab-2985",
+   "category": "dress",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Do not wear silk or brocade, and do not drink from gold or silver vessels, and do not eat in platters made therefrom, for they are for them in this world and for us in the Hereafter",
+    "bn": "“তোমরা হালকা ও মোটা রেশমী কাপড় পরিধান করবে না, আর তোমরা সোনা বা রোপার পাত্রে পানও করবে না, এটা দ্বারা নির্মিত থালা-বাসনে কিছু খাবেও না; কেননা এটা দুনিয়াতে তাদের জন্য আর আমাদের জন্য এটি থাকবে আখিরাতে।”",
+    "ar": "لا تلبسوا الحرير ولا الديباج، ولا تشربوا في آنية الذهب والفضة، ولا تأكلوا في صحافها، فإنها لهم في الدنيا ولنا في الآخرة"
+   },
+   "arabic": "عَن عَبْدِ الرَّحْمَنِ بْنِ أَبِي لَيْلَى أَنَّهُمْ كَانُوا عِنْدَ حُذَيْفَةَ، فَاسْتَسْقَى فَسَقَاهُ مَجُوسِيٌّ، فَلَمَّا وَضَعَ القَدَحَ فِي يَدِهِ رَمَاهُ بِهِ، وَقَالَ: لَوْلاَ أَنِّي نَهَيْتُهُ غَيْرَ مَرَّةٍ وَلاَ مَرَّتَيْنِ -كَأَنَّهُ يَقُولُ: لَمْ أَفْعَلْ هَذَا-، وَلَكِنِّي سَمِعْتُ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: «لاَ تَلْبَسُوا الحَرِيرَ وَلاَ الدِّيبَاجَ، وَلاَ تَشْرَبُوا فِي آنِيَةِ الذَّهَبِ وَالفِضَّةِ، وَلاَ تَأْكُلُوا فِي صِحَافِهَا، فَإِنَّهَا لَهُمْ فِي الدُّنْيَا وَلَنَا فِي الآخِرَةِ».",
+   "text": {
+    "en": "‘Abdur-Rahmān ibn Abi Layla reported that they were in the company of Hudhayfah, who asked for water, and a Magian brought him water. On placing the cup in his hand, he threw it at him and said, Had I not forbidden him more than once or twice—as if he were saying, I would not have done this—however, I heard the Prophet (may Allah's peace and blessings be upon him) say: \"Do not wear silk or brocade, and do not drink from gold or silver vessels, and do not eat in platters made therefrom, for they are for them in this world and for us in the Hereafter.\"",
+    "bn": "আব্দুর রহমান ইবনু আবী লাইলা হতে বর্ণিত, তিনি বলেছেন, তারা একদা হুযাইফা (রদিয়াল্লাহু আনহু)-এর কাছে ছিলেন, তখন হুযাইফা পানি চাইলে একজন অগ্নিপূজক তাকে পানি দিল, যখন সে তার পাত্রটি হুযাইফার হাতে দিলেন, তখন তিনি তা ছুড়ে ফেলে দিলেন, আর বললেন: যদি আমি তাকে একবার বা দুইবারেরও বেশী এ ব্যাপারে নিষেধ না করতাম, -যেমন তিনি বলছিলেন-: তাহলে আমি একাজ করতাম না। কিন্তু আমি নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লামকে বলতে শুনেছি: “তোমরা হালকা ও মোটা রেশমী কাপড় পরিধান করবে না, আর তোমরা সোনা বা রোপার পাত্রে পানও করবে না, এটা দ্বারা নির্মিত থালা-বাসনে কিছু খাবেও না; কেননা এটা দুনিয়াতে তাদের জন্য আর আমাদের জন্য এটি থাকবে আখিরাতে।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Agreed upon",
+      "bn": "সহীহ বুখারী ও মুসলিম",
+      "ar": "متفق عليه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/2985"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "adab-2986",
+   "category": "dress",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Whoever wears silk in the life of this world will not wear it in the Hereafter",
+    "bn": "“যে লোক দুনিয়ায় রেশমী কাপড় পরবে, আখিরাতে সে তা পরতে পারবে না”।",
+    "ar": "من لبس الحرير في الدنيا لم يلبسه في الآخرة"
+   },
+   "arabic": "عَنْ عُمَرَ رضي الله عنه قَالَ: قَالَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «مَنْ لَبِسَ الحَرِيرَ فِي الدُّنْيَا لَمْ يَلْبَسْهُ فِي الآخِرَةِ».",
+   "text": {
+    "en": "‘Umar (may Allah be pleased with him) reported: The Prophet (may Allah's peace and blessings be upon him) said: \"Whoever wears silk in the life of this world will not wear it in the Hereafter.\"",
+    "bn": "উমার রাদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, তিনি বলেন, নবী সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম বলেছেন: “যে লোক দুনিয়ায় রেশমী কাপড় পরবে, আখিরাতে সে তা পরতে পারবে না”।"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Agreed upon",
+      "bn": "সহীহ বুখারী ও মুসলিম",
+      "ar": "متفق عليه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/2986"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "adab-3317",
+   "category": "dress",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Whenever the Messenger of Allah (may Allah's peace and blessings be upon him) sneezed, he would put his hand—or his garment—over his mouth and lower—or drop—his voice therewith",
+    "bn": "রাসূল সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম যখন হাঁচি দিতেন, তখন তিনি তাঁর হাত অথবা কাপড় মুখের উপরে রাখতেন এবং তিনি তাঁর আওয়াজকে নিচু অথবা নমনীয় করতেন।",
+    "ar": "كان رسول الله صلى الله عليه وسلم إذا عطس وضع يده أو ثوبه على فيه، وخفض أو غض بها صوته"
+   },
+   "arabic": "عن أبي هريرة رضي الله عنه قال: كان رسولُ الله صلى الله عليه وسلم إذا عَطَس وضَعَ يَدَه -أو ثوبَهُ- على فيهِ، وخَفَضَ -أو غضَّ- بها صوتَهُ.",
+   "text": {
+    "en": "Abu Hurayrah (may Allah be pleased with him) reported: Whenever the Messenger of Allah (may Allah's peace and blessings be upon him) sneezed, he would put his hand—or his garment—over his mouth and lower—or drop—his voice therewith.",
+    "bn": "আবূ হুরাইরা রদিয়াল্লাহু ‘আনহু হতে বর্ণিত আছে, তিনি বলেন, রাসূল সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম যখন হাঁচি দিতেন, তখন তিনি তাঁর হাত অথবা কাপড় মুখের উপরে রাখতেন এবং তিনি তাঁর আওয়াজকে নিচু অথবা নমনীয় করতেন।"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Abu Dāwūd, At-Tirmidhi, and Ahmad",
+      "bn": "এটি আবূ দাউদ, তিরমিযী ও আহমাদ বর্ণনা করেছেন।",
+      "ar": "رواه أبو داود والترمذي وأحمد"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3317"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "adab-5442",
+   "category": "dress",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Whoever passes through any of our mosques or markets with arrows with him, he should hold them by their heads lest he injures any of the Muslims with them",
+    "bn": "যে ব্যক্তি তীর সঙ্গে নিয়ে আমাদের কোনো মসজিদ অথবা কোনো বাজারের ভিতর দিয়ে অতিক্রম করবে, তার উচিৎ হবে, হাতের চেটো দ্বারা তার ফলাকে ধরে নেওয়া। যাতে কোনো মুসলিম তার দ্বারা কোনো প্রকার কষ্ট না পায়।",
+    "ar": "مَنْ مَرَّ في شَيْءٍ مِنْ مَسَاجِدِنَا، أَوْ أَسْوَاقِنَا، وَمَعَهُ نَبْلٌ فَلْيُمْسِكْ، أَوْ لِيَقْبِضْ عَلَى نِصَالِهَا بِكَفِّهِ؛ أَنْ يُصِيبَ أَحَدًا مِنَ المُسْلِمِينَ منها بِشَيْءٍ"
+   },
+   "arabic": "عن أبي موسى الأشعري رضي الله عنه قال: قال رسول اللَّه -صَلّى اللهُ عَلَيْهِ وسَلَّم-: «من مرَّ في شيء من مساجدنا، أو أسواقنا، ومعه نَبْلٌ فَلْيُمْسِكْ، أو لِيَقْبِضْ على نِصَالِهَا بكفِّه؛ أنْ يصيب أحدا من المسلمين منها بشيء».",
+   "text": {
+    "en": "Abu Mūsa al-Ash‘ari (may Allah be pleased with him) reported that the Prophet (may Allah's peace and blessings be upon him) said: \"Whoever passes through any of our mosques or markets with arrows with him, he should hold them by their heads (blades) lest he injures any of the Muslims with them.\"",
+    "bn": "আবূ মূসা আল-আশ‘আরী রাদিয়াল্লাহু ‘আনহু থেকে মারফূ‘ হিসেবে বর্ণিত, “যে ব্যক্তি তীর সঙ্গে নিয়ে আমাদের কোনো মসজিদ অথবা কোনো বাজারের ভিতর দিয়ে অতিক্রম করবে, তার উচিৎ হবে, হাতের চেটো দ্বারা তার ফলাকে ধরে নেওয়া। যাতে কোনো মুসলিম তার দ্বারা কোনো প্রকার কষ্ট না পায়।”"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Bukhari & Muslim",
+      "bn": "মুত্তাফাকুন ‘আলাইহি (বুখারী ও মুসলিম)।",
+      "ar": "متفق عليه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5442"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "adab-5501",
+   "category": "dress",
+   "source": "hadeethenc",
+   "title": {
+    "en": "If you insist on sitting there, then give the road its due rights. They said: What are its rights? He said: Lowering the gaze, refraining from doing harm (to others), returning the greeting, enjoining what is good, and forbidding what is evil",
+    "bn": "তোমরা রাস্তায় বসা থেকে বিরত থাক। লোকেরা বলল, হে আল্লাহর রসূল! ওখানে বসা ছাড়া আমাদের আর কোনো উপায় নেই। আমরা ওখানে বসে আলাপ-আলোচনা করি। রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়া সাল্লাম বললেন, তোমরা যদি রাস্তায় বসা ছাড়া থাকতে না পারো, তাহলে রাস্তার হক আদায় করো। তারা বলল, হে আল্লাহর রসূল! রাস্তার হক কী? তিনি বললেন, দৃষ্টি অবনত রাখা, অপরকে কষ্ট দেওয়া থেকে বিরত থাকা, সালামের জবাব দেওয়া এবং ভালো কাজের আদেশ দেওয়া ও মন্দ কাজে বাধা প্রদান করা।",
+    "ar": "فَأَمَّا إذَا أَبَيْتُمْ فَأَعْطُوا الطَّرِيقَ حَقَّهُ قَالُوا: وَمَا حَقُّهُ؟ قَالَ: غَضُّ الْبَصَرِ، وَكَفُّ الْأَذَى، وَرَدُّ السَّلَامِ، وَالْأَمْرُ بِالْمَعْرُوفِ، وَالنَّهْيُ عَنْ الْمُنْكَرِ"
+   },
+   "arabic": "عن أبي سعيد الخدري رضي الله عنه مرفوعًا: \"إياكم والجلوسَ على الطُّرُقَاتِ\". قالوا: يا رسول الله، ما لنا بُدٌّ من مجالسنا، نتحدث فيها. قال: \"فأما إذا أَبَيْتُمْ فأعطوا الطريق حَقَّهُ\". قالوا: وما حَقُّهُ؟ قال: \"غَضُّ البصر، وكَفُّ الأذى، ورد السلام، والأمر بالمعروف، والنهي عن المنكر\".",
+   "text": {
+    "en": "Abu Sa‘īd al-Khudri (may Allah be pleased with him) reported that the Prophet (may Allah's peace and blessings be upon him) said: \"Beware! Avoid sitting on the roads.\" They said: \"O Messenger of Allah, we cannot help sitting there, as these are our places where we talk to one another.\" He said: \"If you insist on sitting there, then give the road its due rights.\" They said: \"What are its rights?\" He said: \"Lowering the gaze, refraining from doing harm (to others), returning the greeting, enjoining what is good, and forbidding what is evil.\"",
+    "bn": "আবূ সাঈদ খুদরী রাদিয়াল্লাহু আনহু হতে বর্ণিত, নবী সাল্লাল্লাহ আলাইহি ওয়া সাল্লাম বলেছেন, “তোমরা রাস্তায় বসা থেকে বিরত থাকো। লোকেরা বলল, হে আল্লাহর রসূল! ওখানে আমাদের বসা ছাড়া অন্য কোন উপায় নেই। আমরা ওখানে বসে আলাপ-আলোচনা করি। রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বললেন, তোমরা যদি রাস্তায় বসা ছাড়া থাকতে না পার, তাহলে রাস্তার হক আদায় করো। তারা বলল, হে আল্লাহর রসূল! রাস্তার হক কী? তিনি বললেন, দৃষ্টি অবনত রাখা, অপরকে কষ্ট দেওয়া থেকে বিরত থাকা, সালামের জবাব দেওয়া এবং ভালো কাজের আদেশ দেওয়া ও মন্দ কাজে বাধা প্রদান করা।”"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Narrated by Bukhari & Muslim",
+      "bn": "মুত্তাফাকুন ‘আলাইহি (বুখারী ও মুসলিম)।",
+      "ar": "متفق عليه"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5501"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  }
+ ]
 }

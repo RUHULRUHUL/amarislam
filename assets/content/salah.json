@@ -48,5 +48,988 @@
    "retrieved": "2026-12-11"
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "salah-conditions",
+   "category": "before",
+   "source": "guide",
+   "title": {
+    "en": "Seven conditions before prayer",
+    "bn": "নামাজের বাইরের সাত ফরজ",
+    "ar": "شروط الصلاة السبعة"
+   },
+   "text": {
+    "en": "1. Your body is clean, with wudu (and ghusl if required).\n2. Your clothes are clean.\n3. The place is clean.\n4. You are properly covered.\n5. You face the Qibla.\n6. The time of the prayer has come.\n7. You intend the prayer in your heart.",
+    "bn": "১. শরীর পবিত্র হওয়া (ওযু, প্রয়োজন হলে গোসল)।\n২. কাপড় পবিত্র হওয়া।\n৩. নামাজের জায়গা পবিত্র হওয়া।\n৪. সতর ঢাকা।\n৫. কিবলামুখী হওয়া।\n৬. নামাজের ওয়াক্ত হওয়া।\n৭. মনে মনে নিয়ত করা।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia: নামাজ",
+      "bn": "বাংলা উইকিপিডিয়া: নামাজ",
+      "ar": "ويكيبيديا البنغالية: নামাজ"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9071368"
+    },
+    {
+     "label": {
+      "en": "Quran 5:6 (Al-Ma'idah)",
+      "bn": "কুরআন 5:6",
+      "ar": "القرآن 5:6"
+     },
+     "url": "https://quran.com/5/6"
+    },
+    {
+     "label": {
+      "en": "Quran 2:144 (Al-Baqarah)",
+      "bn": "কুরআন 2:144",
+      "ar": "القرآن 2:144"
+     },
+     "url": "https://quran.com/2/144"
+    },
+    {
+     "label": {
+      "en": "Quran 4:103 (An-Nisa)",
+      "bn": "কুরআন 4:103",
+      "ar": "القرآن 4:103"
+     },
+     "url": "https://quran.com/4/103"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "salah-pillars",
+   "category": "before",
+   "source": "guide",
+   "title": {
+    "en": "Seven obligations inside prayer",
+    "bn": "নামাজের ভেতরের সাত ফরজ",
+    "ar": "أركان الصلاة"
+   },
+   "text": {
+    "en": "1. The opening takbir (Allahu Akbar).\n2. Standing.\n3. Reciting from the Quran.\n4. Bowing (ruku).\n5. The two prostrations (sajdah).\n6. The final sitting.\n7. Ending with salam.",
+    "bn": "১. তাকবীরে তাহরীমা (আল্লাহু আকবার)।\n২. দাঁড়িয়ে নামাজ পড়া।\n৩. কুরআন পড়া।\n৪. রুকু করা।\n৫. দুই সিজদা করা।\n৬. শেষ বৈঠক।\n৭. সালামের মাধ্যমে নামাজ শেষ করা।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia: নামাজ",
+      "bn": "বাংলা উইকিপিডিয়া: নামাজ",
+      "ar": "ويكيبيديا البنغالية: নামাজ"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9071368"
+    },
+    {
+     "label": {
+      "en": "HadeethEnc 3185: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 3185: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 3185: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3185"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "salah-fajr",
+   "category": "rakats",
+   "source": "guide",
+   "title": {
+    "en": "Fajr: 4 rak‘ahs",
+    "bn": "ফজর: ৪ রাকাত",
+    "ar": "الفجر"
+   },
+   "text": {
+    "en": "Sunnah before: 2 (emphasised)\nFard: 2\nSunnah after: none",
+    "bn": "ফরজের আগে সুন্নত: ২ (মুয়াক্কাদা)\nফরজ: ২\nফরজের পরে সুন্নত: নেই"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia: নামাজ",
+      "bn": "বাংলা উইকিপিডিয়া: নামাজ",
+      "ar": "ويكيبيديا البنغالية: নামাজ"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9071368"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "salah-dhuhr",
+   "category": "rakats",
+   "source": "guide",
+   "title": {
+    "en": "Dhuhr: 10 rak‘ahs",
+    "bn": "যোহর: ১০ রাকাত",
+    "ar": "الظهر"
+   },
+   "text": {
+    "en": "Sunnah before: 4 (emphasised)\nFard: 4\nSunnah after: 2 (emphasised)",
+    "bn": "ফরজের আগে সুন্নত: ৪ (মুয়াক্কাদা)\nফরজ: ৪\nফরজের পরে সুন্নত: ২ (মুয়াক্কাদা)"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia: নামাজ",
+      "bn": "বাংলা উইকিপিডিয়া: নামাজ",
+      "ar": "ويكيبيديا البنغالية: নামাজ"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9071368"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "salah-asr",
+   "category": "rakats",
+   "source": "guide",
+   "title": {
+    "en": "Asr: 8 rak‘ahs",
+    "bn": "আসর: ৮ রাকাত",
+    "ar": "العصر"
+   },
+   "text": {
+    "en": "Sunnah before: 4 (optional sunnah)\nFard: 4\nSunnah after: none",
+    "bn": "ফরজের আগে সুন্নত: ৪ (গায়রে মুয়াক্কাদা)\nফরজ: ৪\nফরজের পরে সুন্নত: নেই"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia: নামাজ",
+      "bn": "বাংলা উইকিপিডিয়া: নামাজ",
+      "ar": "ويكيبيديا البنغالية: নামাজ"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9071368"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "salah-maghrib",
+   "category": "rakats",
+   "source": "guide",
+   "title": {
+    "en": "Maghrib: 5 rak‘ahs",
+    "bn": "মাগরিব: ৫ রাকাত",
+    "ar": "المغرب"
+   },
+   "text": {
+    "en": "Sunnah before: none\nFard: 3\nSunnah after: 2 (emphasised)",
+    "bn": "ফরজের আগে সুন্নত: নেই\nফরজ: ৩\nফরজের পরে সুন্নত: ২ (মুয়াক্কাদা)"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia: নামাজ",
+      "bn": "বাংলা উইকিপিডিয়া: নামাজ",
+      "ar": "ويكيبيديا البنغالية: নামাজ"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9071368"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "salah-isha",
+   "category": "rakats",
+   "source": "guide",
+   "title": {
+    "en": "Isha: 10 rak‘ahs, then Witr",
+    "bn": "ইশা: ১০ রাকাত, তারপর বিতর",
+    "ar": "العشاء"
+   },
+   "text": {
+    "en": "Sunnah before: 4 (optional sunnah)\nFard: 4\nSunnah after: 2 (emphasised)\nWitr follows.",
+    "bn": "ফরজের আগে সুন্নত: ৪ (গায়রে মুয়াক্কাদা)\nফরজ: ৪\nফরজের পরে সুন্নত: ২ (মুয়াক্কাদা)\nএরপর বিতর।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia: নামাজ",
+      "bn": "বাংলা উইকিপিডিয়া: নামাজ",
+      "ar": "ويكيبيديا البنغالية: নামাজ"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9071368"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "salah-witr",
+   "category": "rakats",
+   "source": "guide",
+   "title": {
+    "en": "Witr: after Isha",
+    "bn": "বিতর: ইশার পর",
+    "ar": "الوتر"
+   },
+   "text": {
+    "en": "Witr is prayed after Isha and before dawn. In the Hanafi school it is necessary (wajib) and has three rak‘ahs, with a sitting after the second.",
+    "bn": "ইশার পর থেকে ফজরের আগে বিতর পড়তে হয়। হানাফি মাযহাবে এটি ওয়াজিব এবং তিন রাকাত, দ্বিতীয় রাকাতে বৈঠকসহ।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Bangla Wikipedia: নামাজ",
+      "bn": "বাংলা উইকিপিডিয়া: নামাজ",
+      "ar": "ويكيبيديا البنغالية: নামাজ"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9071368"
+    }
+   ],
+   "note": {
+    "en": "Some scholars do not count witr as wajib, and pray it with a different number of rak‘ahs or without the middle sitting.",
+    "bn": "কোনো কোনো আলেম বিতরকে ওয়াজিব বলেন না, এবং ভিন্ন রাকাত সংখ্যায় বা মাঝের বৈঠক ছাড়া পড়েন।"
+   },
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "salah-takbir",
+   "category": "steps",
+   "source": "guide",
+   "title": {
+    "en": "Opening takbir",
+    "bn": "তাকবীরে তাহরীমা",
+    "ar": "تكبيرة الإحرام"
+   },
+   "text": {
+    "en": "Stand facing the Qibla with the intention of the prayer. Raise your hands to your ears and say Allahu Akbar (Allah is the Greatest).",
+    "bn": "নিয়ত করে কিবলামুখী হয়ে দাঁড়ান। কান পর্যন্ত হাত তুলে বলুন: আল্লাহু আকবার (আল্লাহ সবচেয়ে মহান)।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 10908: Narrated by Muslim (Authentic hadith)",
+      "bn": "HadeethEnc 10908: এটি মুসলিম বর্ণনা করেছেন। (সহীহ)",
+      "ar": "HadeethEnc 10908: رواه مسلم (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/10908"
+    },
+    {
+     "label": {
+      "en": "HadeethEnc 3185: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 3185: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 3185: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3185"
+    },
+    {
+     "label": {
+      "en": "HadeethEnc 3095: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 3095: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 3095: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3095"
+    },
+    {
+     "label": {
+      "en": "Bangla Wikipedia: নামাজ",
+      "bn": "বাংলা উইকিপিডিয়া: নামাজ",
+      "ar": "ويكيبيديا البنغالية: নামাজ"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9071368"
+    }
+   ],
+   "arabic": "الله أكبر",
+   "note": {
+    "en": "Hanafis raise the hands to the ears. Raising them to the shoulders is also reported and followed by others.",
+    "bn": "হানাফিগণ কান পর্যন্ত হাত তোলেন। কাঁধ পর্যন্ত তোলার বর্ণনাও আছে এবং অন্যরা তা অনুসরণ করেন।"
+   },
+   "pose": "takbir",
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "salah-thana",
+   "category": "steps",
+   "source": "guide",
+   "title": {
+    "en": "Fold the hands and praise Allah",
+    "bn": "হাত বেঁধে সানা পড়া",
+    "ar": "دعاء الاستفتاح"
+   },
+   "text": {
+    "en": "Place your right hand over your left and recite the opening praise, in the first rak‘ah only.\nPronunciation: Subhanaka Allahumma wa bihamdika, wa tabarakasmuka, wa ta‘ala jadduka, wa la ilaha ghayruk.\nMeaning: Glory and praise be to You, O Allah. Blessed is Your name, exalted is Your majesty, and there is no god but You.",
+    "bn": "ডান হাত বাম হাতের ওপর রেখে শুধু প্রথম রাকাতে সানা পড়ুন।\nউচ্চারণ: সুবহানাকা আল্লাহুম্মা ওয়া বিহামদিকা, ওয়া তাবারাকাসমুকা, ওয়া তাআলা জাদ্দুকা, ওয়া লা ইলাহা গাইরুকা।\nঅর্থ: হে আল্লাহ, আপনি পবিত্র, সমস্ত প্রশংসা আপনার। আপনার নাম বরকতময়, আপনার মর্যাদা সুউচ্চ, আপনি ছাড়া কোনো ইলাহ নেই।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 10905: Narrated by Ibn Majah - An-Nasaa’i - Narrated by Abu Daoud - Narrated by Ahmad (Authentic hadith)",
+      "bn": "HadeethEnc 10905: এটি ইবন মাজাহ বর্ণনা করেছেন। - এটি নাসাঈ বর্ণনা করেছেন। - এটি আবূ দাঊদ বর্ণনা করেছেন। - এটি আহমাদ বর্ণনা করেছেন। (সহীহ)",
+      "ar": "HadeethEnc 10905: رواه أبو داود وابن ماجه والنسائي وأحمد (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/10905"
+    },
+    {
+     "label": {
+      "en": "HadeethEnc 10909: Ibn Khuzaymah (Authentic hadith)",
+      "bn": "HadeethEnc 10909: ইবন খুযাইমাহ এটি বর্ণনা করেছেন। (সহীহ)",
+      "ar": "HadeethEnc 10909: رواه ابن خزيمة (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/10909"
+    },
+    {
+     "label": {
+      "en": "Bangla Wikipedia: নামাজ",
+      "bn": "বাংলা উইকিপিডিয়া: নামাজ",
+      "ar": "ويكيبيديا البنغالية: নামাজ"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9071368"
+    }
+   ],
+   "arabic": "سُبْحَانك اللَّهم وبحَمْدِك وتبارك اسْمُك، وتعالى جَدُّك، ولا إله غَيْرك",
+   "note": {
+    "en": "Hanafis fold the hands below the navel. Others, including the Ahl-e-Hadith, place them on the chest, following the narration of Wa’il ibn Hujr.",
+    "bn": "হানাফিগণ নাভির নিচে হাত বাঁধেন। আহলে হাদীসসহ অন্যরা ওয়াইল ইবনে হুজর (রা.)-এর বর্ণনা অনুযায়ী বুকের ওপর হাত রাখেন।"
+   },
+   "pose": "stand",
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "salah-fatihah",
+   "category": "steps",
+   "source": "guide",
+   "title": {
+    "en": "Recite al-Fatihah",
+    "bn": "সূরা ফাতিহা পড়া",
+    "ar": "قراءة الفاتحة"
+   },
+   "text": {
+    "en": "Recite Surah al-Fatihah in every rak‘ah.",
+    "bn": "প্রতি রাকাতে সূরা ফাতিহা পড়ুন।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 5378: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 5378: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 5378: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5378"
+    },
+    {
+     "label": {
+      "en": "HadeethEnc 10910: Narrated by At-Termedhy - Narrated by Abu Daoud - Narrated by Ahmad (Good hadith)",
+      "bn": "HadeethEnc 10910: এটি তিরমিযী বর্ণনা করেছেন। - এটি আবূ দাঊদ বর্ণনা করেছেন। - এটি আহমাদ বর্ণনা করেছেন। (হাসান)",
+      "ar": "HadeethEnc 10910: رواه أبو داود والترمذي وأحمد (حسن)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/10910"
+    },
+    {
+     "label": {
+      "en": "Bangla Wikipedia: নামাজ",
+      "bn": "বাংলা উইকিপিডিয়া: নামাজ",
+      "ar": "ويكيبيديا البنغالية: নামাজ"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9071368"
+    }
+   ],
+   "quran": {
+    "surah": 1,
+    "from": 1,
+    "to": 7
+   },
+   "note": {
+    "en": "Scholars differ on whether someone praying behind an imam also recites it.",
+    "bn": "ইমামের পেছনে মুক্তাদি সূরা ফাতিহা পড়বেন কি না, তা নিয়ে আলেমদের মতভেদ আছে।"
+   },
+   "pose": "stand",
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "salah-surah",
+   "category": "steps",
+   "source": "guide",
+   "title": {
+    "en": "Say Amin and recite more Quran",
+    "bn": "আমীন বলা ও সূরা মিলানো",
+    "ar": "التأمين وقراءة سورة"
+   },
+   "text": {
+    "en": "Say Amin after al-Fatihah. In the first two rak‘ahs, recite another surah or some verses after it. In the third and fourth rak‘ahs of a fard prayer, recite only al-Fatihah.",
+    "bn": "ফাতিহার পর আমীন বলুন। প্রথম দুই রাকাতে এরপর আরেকটি সূরা বা কিছু আয়াত পড়ুন। ফরজ নামাজের তৃতীয় ও চতুর্থ রাকাতে শুধু ফাতিহা পড়ুন।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 5844: Narrated by Bukhari & Muslim (Authentic hadith)",
+      "bn": "HadeethEnc 5844: মুত্তাফাকুন ‘আলাইহি (বুখারী ও মুসলিম)। (সহীহ)",
+      "ar": "HadeethEnc 5844: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5844"
+    },
+    {
+     "label": {
+      "en": "HadeethEnc 10916: Narrated by Bukhari & Muslim (Authentic hadith)",
+      "bn": "HadeethEnc 10916: মুত্তাফাকুন ‘আলাইহি (বুখারী ও মুসলিম)। (সহীহ)",
+      "ar": "HadeethEnc 10916: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/10916"
+    },
+    {
+     "label": {
+      "en": "Bangla Wikipedia: নামাজ",
+      "bn": "বাংলা উইকিপিডিয়া: নামাজ",
+      "ar": "ويكيبيديا البنغالية: নামাজ"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9071368"
+    }
+   ],
+   "note": {
+    "en": "Hanafis say Amin quietly. Others say it aloud when the imam recites aloud.",
+    "bn": "হানাফিগণ আস্তে আমীন বলেন। অন্যরা ইমাম জোরে কিরাত পড়লে সশব্দে আমীন বলেন।"
+   },
+   "pose": "stand",
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "salah-ruku",
+   "category": "steps",
+   "source": "guide",
+   "title": {
+    "en": "Bow (ruku)",
+    "bn": "রুকু করা",
+    "ar": "الركوع"
+   },
+   "text": {
+    "en": "Say Allahu Akbar and bow with your hands on your knees and your back level, until you are still. Say three times or more:\nPronunciation: Subhana Rabbiyal ‘Azim.\nMeaning: Glory be to my Lord, the Magnificent.",
+    "bn": "আল্লাহু আকবার বলে রুকুতে যান, হাঁটুতে হাত রেখে পিঠ সোজা রাখুন এবং স্থির হোন। তিনবার বা তার বেশি পড়ুন:\nউচ্চারণ: সুবহানা রাব্বিয়াল আযীম।\nঅর্থ: আমার মহান রব পবিত্র।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 3185: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 3185: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 3185: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3185"
+    },
+    {
+     "label": {
+      "en": "HadeethEnc 3095: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 3095: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 3095: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3095"
+    },
+    {
+     "label": {
+      "en": "English Wikipedia: Ruku",
+      "bn": "ইংরেজি উইকিপিডিয়া: Ruku",
+      "ar": "ويكيبيديا الإنجليزية: Ruku"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1383623118"
+    },
+    {
+     "label": {
+      "en": "Bangla Wikipedia: নামাজ",
+      "bn": "বাংলা উইকিপিডিয়া: নামাজ",
+      "ar": "ويكيبيديا البنغالية: নামাজ"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9071368"
+    }
+   ],
+   "arabic": "سُبْحَانَ رَبِّيَ الْعَظِيم",
+   "note": {
+    "en": "Hanafis do not raise the hands when bowing or rising. Others raise them, following the narration of Ibn ‘Umar.",
+    "bn": "হানাফিগণ রুকুতে যাওয়া ও ওঠার সময় হাত তোলেন না। অন্যরা ইবনে উমর (রা.)-এর বর্ণনা অনুযায়ী হাত তোলেন।"
+   },
+   "pose": "bow",
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "salah-rise",
+   "category": "steps",
+   "source": "guide",
+   "title": {
+    "en": "Rise from bowing",
+    "bn": "রুকু থেকে দাঁড়ানো",
+    "ar": "الرفع من الركوع"
+   },
+   "text": {
+    "en": "Rise until you stand upright.\nPronunciation: Sami‘ Allahu liman hamidah, Rabbana wa lakal hamd.\nMeaning: Allah hears the one who praises Him. Our Lord, to You is all praise.",
+    "bn": "সোজা হয়ে দাঁড়ান।\nউচ্চারণ: সামিআল্লাহু লিমান হামিদাহ, রাব্বানা ওয়া লাকাল হামদ।\nঅর্থ: যে আল্লাহর প্রশংসা করে আল্লাহ তা শোনেন। হে আমাদের রব, সমস্ত প্রশংসা আপনার।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 3095: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 3095: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 3095: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3095"
+    },
+    {
+     "label": {
+      "en": "HadeethEnc 3185: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 3185: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 3185: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3185"
+    }
+   ],
+   "arabic": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ، رَبَّنَا وَلَكَ الحَمْدُ",
+   "pose": "stand",
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "salah-sujud",
+   "category": "steps",
+   "source": "guide",
+   "title": {
+    "en": "Prostrate (sajdah)",
+    "bn": "সিজদা করা",
+    "ar": "السجود"
+   },
+   "text": {
+    "en": "Say Allahu Akbar and prostrate on seven parts: the forehead with the nose, both hands, both knees and the toes of both feet. Keep your forearms off the ground. Say three times or more:\nPronunciation: Subhana Rabbiyal A‘la.\nMeaning: Glory be to my Lord, the Most High.",
+    "bn": "আল্লাহু আকবার বলে সাতটি অঙ্গে সিজদা করুন: নাকসহ কপাল, দুই হাত, দুই হাঁটু ও দুই পায়ের আঙুল। কনুই মাটি থেকে উঁচু রাখুন। তিনবার বা তার বেশি পড়ুন:\nউচ্চারণ: সুবহানা রাব্বিয়াল আ‘লা।\nঅর্থ: আমার সর্বোচ্চ রব পবিত্র।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 10925: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 10925: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 10925: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/10925"
+    },
+    {
+     "label": {
+      "en": "HadeethEnc 3111: Narrated by Bukhari & Muslim (Authentic hadith)",
+      "bn": "HadeethEnc 3111: মুত্তাফাকুন ‘আলাইহি (বুখারী ও মুসলিম)। (সহীহ)",
+      "ar": "HadeethEnc 3111: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3111"
+    },
+    {
+     "label": {
+      "en": "HadeethEnc 10938: Narrated by At-Termedhy - An-Nasaa’i - Narrated by Abu Daoud - Narrated by Ahmad - Ad-Daarimi (Authentic hadith)",
+      "bn": "HadeethEnc 10938: এটি তিরমিযী বর্ণনা করেছেন। - এটি নাসাঈ বর্ণনা করেছেন। - এটি আবূ দাঊদ বর্ণনা করেছেন। - এটি আহমাদ বর্ণনা করেছেন। - এটি দারিমী বর্ণনা করেছেন (সহীহ)",
+      "ar": "HadeethEnc 10938: رواه أبو داود والترمذي مختصرًا والنسائي والدارمي وأحمد (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/10938"
+    },
+    {
+     "label": {
+      "en": "Bangla Wikipedia: সিজদা",
+      "bn": "বাংলা উইকিপিডিয়া: সিজদা",
+      "ar": "ويكيبيديا البنغالية: সিজদা"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=6745748"
+    }
+   ],
+   "arabic": "سُبْحَانَ رَبِّيَ الْأَعْلَى",
+   "note": {
+    "en": "Scholars differ on whether the knees or the hands touch the ground first. Both are reported.",
+    "bn": "আগে হাঁটু নাকি আগে হাত মাটিতে রাখা হবে, তা নিয়ে মতভেদ আছে। দুই রকম বর্ণনাই আছে।"
+   },
+   "pose": "prostrate",
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "salah-between",
+   "category": "steps",
+   "source": "guide",
+   "title": {
+    "en": "Sit between the two prostrations",
+    "bn": "দুই সিজদার মাঝে বসা",
+    "ar": "الجلوس بين السجدتين"
+   },
+   "text": {
+    "en": "Sit up until you are still.\nPronunciation: Rabbighfir li, Rabbighfir li.\nMeaning: My Lord, forgive me; my Lord, forgive me.",
+    "bn": "সোজা হয়ে বসে স্থির হোন।\nউচ্চারণ: রাব্বিগফির লী, রাব্বিগফির লী।\nঅর্থ: হে আমার রব, আমাকে ক্ষমা করুন।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 65104: Narrated by Abu Dāwūd, An-Nasā’i, Ibn Mājah, and Ahmad (Authentic)",
+      "bn": "HadeethEnc 65104: এটি আবূ দাঊদ, নাসায়ী, ইবনে মাজাহ ও আহমাদ বর্ণনা করেছেন। (সহীহ)",
+      "ar": "HadeethEnc 65104: رواه أبو داود والنسائي وابن ماجه وأحمد (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/65104"
+    },
+    {
+     "label": {
+      "en": "HadeethEnc 3185: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 3185: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 3185: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3185"
+    }
+   ],
+   "arabic": "رَبِّ اغْفِرْ لِي، رَبِّ اغْفِرْ لِي",
+   "pose": "sit",
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "salah-next",
+   "category": "steps",
+   "source": "guide",
+   "title": {
+    "en": "Second prostration, then continue",
+    "bn": "দ্বিতীয় সিজদা ও পরের রাকাত",
+    "ar": "السجدة الثانية"
+   },
+   "text": {
+    "en": "Prostrate a second time in the same way. This completes one rak‘ah. Stand for the next one and repeat from al-Fatihah.",
+    "bn": "একইভাবে দ্বিতীয় সিজদা করুন। এতে এক রাকাত পূর্ণ হলো। পরের রাকাতের জন্য দাঁড়িয়ে সূরা ফাতিহা থেকে আবার শুরু করুন।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 3185: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 3185: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 3185: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3185"
+    },
+    {
+     "label": {
+      "en": "Bangla Wikipedia: নামাজ",
+      "bn": "বাংলা উইকিপিডিয়া: নামাজ",
+      "ar": "ويكيبيديا البنغالية: নামাজ"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9071368"
+    }
+   ],
+   "pose": "prostrate",
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "salah-tashahhud",
+   "category": "steps",
+   "source": "guide",
+   "title": {
+    "en": "Sit and recite the tashahhud",
+    "bn": "বসে তাশাহহুদ পড়া",
+    "ar": "التشهد"
+   },
+   "text": {
+    "en": "After the second rak‘ah, sit and recite the tashahhud. In a prayer of three or four rak‘ahs, stand up after it to complete the rest, and recite it again in the last sitting.\nPronunciation: At-tahiyyatu lillahi was-salawatu wat-tayyibat. As-salamu ‘alayka ayyuhan-nabiyyu wa rahmatullahi wa barakatuh. As-salamu ‘alayna wa ‘ala ‘ibadillahis-salihin. Ashhadu alla ilaha illallah, wa ashhadu anna Muhammadan ‘abduhu wa rasuluh.\nMeaning: All greetings, prayers and good things are for Allah. Peace be upon you, O Prophet, and the mercy of Allah and His blessings. Peace be upon us and upon the righteous servants of Allah. I bear witness that there is no god but Allah, and that Muhammad is His servant and messenger.",
+    "bn": "দ্বিতীয় রাকাতের পর বসে তাশাহহুদ পড়ুন। তিন বা চার রাকাতের নামাজে এরপর দাঁড়িয়ে বাকি রাকাত পড়ুন এবং শেষ বৈঠকে আবার পড়ুন।\nউচ্চারণ: আত্তাহিয়্যাতু লিল্লাহি ওয়াস সালাওয়াতু ওয়াত তাইয়্যিবাত। আস সালামু আলাইকা আইয়্যুহান নাবিয়্যু ওয়া রাহমাতুল্লাহি ওয়া বারাকাতুহ। আস সালামু আলাইনা ওয়া আলা ইবাদিল্লাহিস সালিহীন। আশহাদু আল্লা ইলাহা ইল্লাল্লাহু ওয়া আশহাদু আন্না মুহাম্মাদান আবদুহু ওয়া রাসূলুহ।\nঅর্থ: সমস্ত অভিবাদন, নামাজ ও পবিত্র কাজ আল্লাহর জন্য। হে নবী, আপনার ওপর শান্তি, আল্লাহর রহমত ও বরকত বর্ষিত হোক। আমাদের ও আল্লাহর নেক বান্দাদের ওপর শান্তি বর্ষিত হোক। আমি সাক্ষ্য দিচ্ছি আল্লাহ ছাড়া কোনো ইলাহ নেই, এবং মুহাম্মদ তাঁর বান্দা ও রাসূল।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 3096: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 3096: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 3096: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3096"
+    },
+    {
+     "label": {
+      "en": "Bangla Wikipedia: নামাজ",
+      "bn": "বাংলা উইকিপিডিয়া: নামাজ",
+      "ar": "ويكيبيديا البنغالية: নামাজ"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9071368"
+    }
+   ],
+   "arabic": "التَّحِيَّاتُ لِلَّهِ، وَالصَّلَوَاتُ وَالطَّيِّبَاتُ، السَّلاَمُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلاَمُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لاَ إِلَهَ إِلَّا اللَّهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+   "pose": "sit",
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "salah-durud",
+   "category": "steps",
+   "source": "guide",
+   "title": {
+    "en": "Send blessings on the Prophet",
+    "bn": "দরূদ পড়া",
+    "ar": "الصلاة على النبي"
+   },
+   "text": {
+    "en": "In the last sitting, after the tashahhud, recite the salawat.\nPronunciation: Allahumma salli ‘ala Muhammadin wa ‘ala ali Muhammad, kama sallayta ‘ala ali Ibrahim, innaka Hamidun Majid. Allahumma barik ‘ala Muhammadin wa ‘ala ali Muhammad, kama barakta ‘ala ali Ibrahim, innaka Hamidun Majid.\nMeaning: O Allah, bless Muhammad and the family of Muhammad as You blessed the family of Ibrahim; You are Praiseworthy, Glorious.",
+    "bn": "শেষ বৈঠকে তাশাহহুদের পর দরূদ পড়ুন।\nউচ্চারণ: আল্লাহুম্মা সাল্লি আলা মুহাম্মাদিওঁ ওয়া আলা আলি মুহাম্মাদ, কামা সাল্লাইতা আলা আলি ইবরাহীম, ইন্নাকা হামীদুম মাজীদ। আল্লাহুম্মা বারিক আলা মুহাম্মাদিওঁ ওয়া আলা আলি মুহাম্মাদ, কামা বারাকতা আলা আলি ইবরাহীম, ইন্নাকা হামীদুম মাজীদ।\nঅর্থ: হে আল্লাহ, মুহাম্মদ ও তাঁর পরিবারের ওপর রহমত ও বরকত দিন, যেমন দিয়েছেন ইবরাহীমের পরিবারকে। নিশ্চয়ই আপনি প্রশংসিত, মহিমান্বিত।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 5377: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 5377: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 5377: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/5377"
+    },
+    {
+     "label": {
+      "en": "Bangla Wikipedia: নামাজ",
+      "bn": "বাংলা উইকিপিডিয়া: নামাজ",
+      "ar": "ويكيبيديا البنغالية: নামাজ"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9071368"
+    }
+   ],
+   "arabic": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ",
+   "pose": "sit",
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "salah-dua",
+   "category": "steps",
+   "source": "guide",
+   "title": {
+    "en": "Make a closing supplication",
+    "bn": "দোয়া মাসুরা পড়া",
+    "ar": "الدعاء قبل السلام"
+   },
+   "text": {
+    "en": "Before ending, ask Allah for protection.\nPronunciation: Allahumma inni a‘udhu bika min ‘adhabil qabr, wa min ‘adhabin nar, wa min fitnatil mahya wal mamat, wa min fitnatil masihid dajjal.\nMeaning: O Allah, I seek refuge with You from the punishment of the grave and of the Fire, from the trials of life and death, and from the trial of the False Messiah.",
+    "bn": "সালাম ফেরানোর আগে আল্লাহর কাছে আশ্রয় চান।\nউচ্চারণ: আল্লাহুম্মা ইন্নী আউযু বিকা মিন আযাবিল কাবরি, ওয়া মিন আযাবিন নার, ওয়া মিন ফিতনাতিল মাহইয়া ওয়াল মামাত, ওয়া মিন ফিতনাতিল মাসীহিদ দাজ্জাল।\nঅর্থ: হে আল্লাহ, আমি আপনার কাছে আশ্রয় চাই কবরের আযাব ও জাহান্নামের আযাব থেকে, জীবন ও মৃত্যুর ফিতনা থেকে এবং দাজ্জালের ফিতনা থেকে।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 3103: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 3103: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 3103: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3103"
+    },
+    {
+     "label": {
+      "en": "Bangla Wikipedia: নামাজ",
+      "bn": "বাংলা উইকিপিডিয়া: নামাজ",
+      "ar": "ويكيبيديا البنغالية: নামাজ"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9071368"
+    }
+   ],
+   "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ القَبْرِ، وَمِنْ عَذَابِ النَّارِ، وَمِنْ فِتْنَةِ المَحْيَا وَالمَمَاتِ، وَمِنْ فِتْنَةِ المَسِيحِ الدَّجَّالِ",
+   "pose": "sit",
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "salah-salam",
+   "category": "steps",
+   "source": "guide",
+   "title": {
+    "en": "End with salam",
+    "bn": "সালাম ফেরানো",
+    "ar": "التسليم"
+   },
+   "text": {
+    "en": "Turn your face to the right, then to the left, saying each time:\nPronunciation: As-salamu ‘alaykum wa rahmatullah.\nMeaning: Peace be upon you, and the mercy of Allah.",
+    "bn": "প্রথমে ডানে, তারপর বামে মুখ ফিরিয়ে প্রতিবার বলুন:\nউচ্চারণ: আস সালামু আলাইকুম ওয়া রাহমাতুল্লাহ।\nঅর্থ: আপনাদের ওপর শান্তি ও আল্লাহর রহমত বর্ষিত হোক।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 10945: Narrated by Abu Dāwūd (Hasan)",
+      "bn": "HadeethEnc 10945: আবু দাউদ এটি বর্ণনা করেছেন (হাসান)",
+      "ar": "HadeethEnc 10945: رواه أبو داود (حسن)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/10945"
+    },
+    {
+     "label": {
+      "en": "Bangla Wikipedia: নামাজ",
+      "bn": "বাংলা উইকিপিডিয়া: নামাজ",
+      "ar": "ويكيبيديا البنغالية: নামাজ"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9071368"
+    }
+   ],
+   "arabic": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ",
+   "pose": "sit",
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "salah-mistake-hurry",
+   "category": "mistakes",
+   "source": "guide",
+   "title": {
+    "en": "Rushing the bowing and prostration",
+    "bn": "রুকু-সিজদায় তাড়াহুড়া",
+    "ar": "عدم الطمأنينة"
+   },
+   "text": {
+    "en": "Be still in each position before moving on. The Prophet told a man who rushed to pray again, and called not completing the bowing and prostration stealing from the prayer.",
+    "bn": "প্রতিটি অবস্থানে স্থির হয়ে তারপর পরেরটিতে যান। তাড়াহুড়া করা এক ব্যক্তিকে নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম আবার নামাজ পড়তে বলেছিলেন, এবং রুকু-সিজদা পূর্ণ না করাকে নামাজ চুরি বলেছেন।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 3185: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 3185: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 3185: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3185"
+    },
+    {
+     "label": {
+      "en": "HadeethEnc 65100: Narrated by Ibn Hibbaan (Authentic)",
+      "bn": "HadeethEnc 65100: ইবনু হিব্বান এটি বর্ণনা করেছেন (সহীহ)",
+      "ar": "HadeethEnc 65100: رواه ابن حبان (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/65100"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "salah-mistake-looking",
+   "category": "mistakes",
+   "source": "guide",
+   "title": {
+    "en": "Looking around or upward",
+    "bn": "এদিক-ওদিক বা ওপরে তাকানো",
+    "ar": "الالتفات ورفع البصر"
+   },
+   "text": {
+    "en": "Do not glance around or raise your eyes to the sky while praying.",
+    "bn": "নামাজে এদিক-ওদিক তাকাবেন না এবং আকাশের দিকে চোখ তুলবেন না।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 10878: Narrated by Bukhari (Authentic hadith)",
+      "bn": "HadeethEnc 10878: এটি বুখারী বর্ণনা করেছেন। (সহীহ)",
+      "ar": "HadeethEnc 10878: رواه البخاري (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/10878"
+    },
+    {
+     "label": {
+      "en": "HadeethEnc 10883: Narrated by Al-Bukhāri (Authentic)",
+      "bn": "HadeethEnc 10883: এটি বুখারী বর্ণনা করেছেন। (সহীহ)",
+      "ar": "HadeethEnc 10883: رواه البخاري (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/10883"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "salah-mistake-waist",
+   "category": "mistakes",
+   "source": "guide",
+   "title": {
+    "en": "Hands on the waist",
+    "bn": "কোমরে হাত রাখা",
+    "ar": "الاختصار"
+   },
+   "text": {
+    "en": "The Prophet forbade praying with the hands on the waist.",
+    "bn": "নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম কোমরে হাত রেখে নামাজ পড়তে নিষেধ করেছেন।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 10874: Narrated by Bukhari & Muslim (Authentic hadith)",
+      "bn": "HadeethEnc 10874: Narrated by Bukhari & Muslim (Authentic hadith)",
+      "ar": "HadeethEnc 10874: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/10874"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "salah-mistake-talking",
+   "category": "mistakes",
+   "source": "guide",
+   "title": {
+    "en": "Talking during prayer",
+    "bn": "নামাজে কথা বলা",
+    "ar": "الكلام في الصلاة"
+   },
+   "text": {
+    "en": "Ordinary speech is not allowed in prayer; it is only glorifying Allah, takbir and reciting the Quran.",
+    "bn": "নামাজে সাধারণ কথাবার্তা বলা যায় না; নামাজ কেবল তাসবীহ, তাকবীর ও কুরআন তিলাওয়াত।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 10650: Narrated by Muslim (Authentic hadith)",
+      "bn": "HadeethEnc 10650: এটি মুসলিম বর্ণনা করেছেন। (সহীহ)",
+      "ar": "HadeethEnc 10650: رواه مسلم (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/10650"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "salah-mistake-distracted",
+   "category": "mistakes",
+   "source": "guide",
+   "title": {
+    "en": "Praying while distracted by hunger or need",
+    "bn": "ক্ষুধা বা হাজত চেপে নামাজ",
+    "ar": "الصلاة مع مدافعة الأخبثين"
+   },
+   "text": {
+    "en": "If food is served, or you need the toilet, take care of that first.",
+    "bn": "খাবার সামনে থাকলে বা শৌচাগারের প্রয়োজন হলে আগে তা সেরে নিন।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 3088: Narrated by Muslim (Authentic)",
+      "bn": "HadeethEnc 3088: ইমাম মুসলিম এটি বর্ণনা করেছেন (সহীহ)",
+      "ar": "HadeethEnc 3088: رواه مسلم (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3088"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  }
+ ]
 }

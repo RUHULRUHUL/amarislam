@@ -19,5 +19,206 @@
    "retrieved": "2026-12-11"
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "kalima-1",
+   "category": "kalimas",
+   "source": "wikipedia",
+   "title": {
+    "en": "Kalima Tayyibah",
+    "bn": "কালিমা তাইয়্যিবা",
+    "ar": "الكلمة الطيبة"
+   },
+   "arabic": "لَا إِلَٰهَ إِلَّا ٱللَّٰهُ مُحَمَّدٌ رَّسُولُ ٱللَّٰهِ",
+   "text": {
+    "en": "There is no deity but Allah (God), Muhammad is the messenger of Allah (God).",
+    "bn": "আল্লাহ ছাড়া আর কোন ইলাহ (ইবাদতের যােগ্য) নেই। হযরত মুহাম্মদ আল্লাহর প্রেরিত রাসূল।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390814759"
+    },
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=5881539"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "kalima-2",
+   "category": "kalimas",
+   "source": "wikipedia",
+   "title": {
+    "en": "Kalima Shahadah",
+    "bn": "কালিমা শাহাদাত",
+    "ar": "كلمة الشهادة"
+   },
+   "arabic": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا ٱللَّٰهُ وَحْدَهُ لَا شَرِيكَ لَهُ وأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+   "text": {
+    "en": "I bear witness that there is no deity but Allah (God), the One, there is no partner to Him, and I bear witness that Muhammad is His servant and His messenger.",
+    "bn": "আমি সাক্ষ্য দিচ্ছি যে, আল্লাহ ব্যতীত আর কোন ইলাহ (ইবাদতের যােগ্য) নেই। তিনি এক এবং তাঁর কোন শরীক নেই। আমি আরও সাক্ষ্য দিচ্ছি যে, হযরত মুহাম্মদ তাঁর বান্দা ও রাসূল।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390814759"
+    },
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=5881539"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "kalima-3",
+   "category": "kalimas",
+   "source": "wikipedia",
+   "title": {
+    "en": "Kalima Tamjid",
+    "bn": "কালিমা তামজিদ",
+    "ar": "كلمة التمجيد"
+   },
+   "arabic": "سُبْحَانَ ٱللَّٰهِ وَٱلْحَمْدُ لِلَّٰهِ وَلَا إِلَٰهَ إِلَّا ٱللَّٰهُ وَٱللَّٰهُ أَكْبَرُ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِٱللَّٰهِ ٱلْعَلِيِّ ٱلْعَظِيمِ",
+   "text": {
+    "en": "Glorified is Allah (God), [all] praise is due to Allah (God), there is no deity except Allah (God), Allah (God) is greater [than everything], and there is no power nor strength except in Allah (God), the Lofty, the Great."
+   },
+   "references": [
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390814759"
+    }
+   ],
+   "reviewNote": "Bangla meaning left out: the Bangla Wikipedia text does not match this Arabic.",
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "kalima-4",
+   "category": "kalimas",
+   "source": "wikipedia",
+   "title": {
+    "en": "Kalima Tawhid",
+    "bn": "কালিমা তাওহিদ",
+    "ar": "كلمة التوحيد"
+   },
+   "arabic": "لَا إِلَٰهَ إِلَّا ٱللَّٰهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ ٱلْمُلْكُ وَلَهُ ٱلْحَمْدُ، يُحْيِي وَيُمِيتُ وَهُوَ حَيٌّ لَا يَمُوتُ أَبَدًا أَبَدًا، ذُو ٱلْجَلَالِ وَٱلْإِكْرَامِ بِيَدِهِ ٱلْخَيْرُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+   "text": {
+    "en": "There is no deity but Allah (God) alone and has no partners. To Him belongs all sovereignty and to Him belongs all Praise. He gives life and causes death, and He [Himself] is alive and does not die, ever! Ever! He of Majesty and Munificence. In His hand is all goodness and He has power over everything."
+   },
+   "references": [
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390814759"
+    }
+   ],
+   "reviewNote": "Bangla meaning left out: the Bangla Wikipedia text does not match this Arabic.",
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "kalima-5",
+   "category": "kalimas",
+   "source": "wikipedia",
+   "title": {
+    "en": "Kalima Istighfar",
+    "bn": "কালিমা ইস্তিগফার",
+    "ar": "كلمة الاستغفار"
+   },
+   "arabic": "أَسْتَغْفِرُ ٱللَّٰهَ رَبِّي مِنْ كُلِّ ذَنْبٍ أَذْنَبْتُهُ عَمَدًا أَوْ خَطَأً سِرًّا أوْ عَلَانِيَةً وَأَتُوبُ إِلَيْهِ مِنَ ٱلذَّنْبِ ٱلَّذِي أَعْلَمُ وَمِنَ ٱلذَّنْبِ ٱلَّذِي لَا أَعْلَمُ، إِنَّكَ أَنْتَ عَلَّامُ ٱلْغُيُوبِ وَسَتَّارُ ٱلْعُيُوْبِ وَغَفَّارُ ٱلذُّنُوبِ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِٱللَّٰهِ ٱلْعَلِيِّ ٱلْعَظِيمِ",
+   "text": {
+    "en": "I seek the forgiveness of Allah (God), my Lord, for every sin which I knowingly committed and every sin which I unknowingly committed. Verily, You are the Knower of the hidden, the Concealer of the faults, and the Forgiver of the sins, and there is no power nor strength except in Allah (God), the Lofty, the Great.",
+    "bn": "আমি আল্লাহর কাছে ক্ষমা চাই সকল পাপ থেকে, যা আমি সংঘটিত করেছি আমার জ্ঞাতসারে অথবা অজ্ঞাতসারে, গোপনে বা প্রকাশ্যে এবং আমি আমার পালনকর্তার আশ্রয় চাই সেই পাপ থেকে, যে পাপ আমি জানি এবং যে পাপ আমি জানিনা। অবশ্যই আপনি লুকানো এবং গোপন (ভুল) পাপ সম্পর্কে জানেন এবং ক্ষমাশীল। আল্লাহ ছাড়া কোন শক্তি নেই, কোন ক্ষমতা নেই, তিনি সম্মানিত, তিনি মহান।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390814759"
+    },
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=5881539"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "kalima-6",
+   "category": "kalimas",
+   "source": "wikipedia",
+   "title": {
+    "en": "Kalima Radd al-Kufr",
+    "bn": "কালিমা রদ্দে কুফর",
+    "ar": "كلمة رد الكفر"
+   },
+   "arabic": "ٱللَّٰهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ أَنْ أُشْرِكَ بِكَ شَيْءً وَأَنَا أَعْلَمُ بِهِ وَأَسْتَغْفِرُكَ لِمَا لَا أَعْلَمُ بِهِ تُبْتُ عَنْهُ وَتَبَرَّأَتُ مِنَ ٱلْكُفْر وَٱلشِّرْكِ وَٱلْكِذْبِ وَٱلْغِيبَةِ وَٱلْبِدْعَةِ وَٱلنَّمِيمَةِ وَٱلْفَوَاحِشِ وَٱلْبُهْتَانِ وَٱلْمَعَاصِي كُلِِّهَا وَأَسْلَمْتُ  وَأَقُولُ لَا إِلَٰهَ إِلَّا ٱللَّٰهُ مُحَمَّدٌ رَسُولُ ٱللَّٰهِ",
+   "text": {
+    "en": "O Allah (God)! I seek refuge in You from that I should not join any partner with You and I know of it, and I seek Your forgiveness from that which I do not know. I repent from it and I reject disbelief, polytheism, falsehood, backbiting, deviation, defamation, immorality, calumny and all sinfulness. I submit to You and I declare: There is no deity but Allah (God), Muhammad is the messenger of Allah (God).",
+    "bn": "ওগাে আল্লাহ! আমি তােমার নিকট আশ্রয় প্রার্থনা করি তােমার সাথে অন্য কাউকে শরীক করা হতে। আমি আমার জানা অজানা সকল কিছুর উপর ঈমান এনেছি। তােমার নিকট আমার জানা আজানা সকল গুণা হতে ক্ষমা প্রার্থনা করছি এবং তওবা করছি। আমি তােমার উপর ঈমান এনেছি ও স্বীকার করছি যে, আল্লাহ ছাড়া আর কোন ইলাহ নেই এবং হযরত মুহাম্মদ আল্লাহর প্রেরিত রাসূল।"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "English Wikipedia",
+      "bn": "ইংরেজি উইকিপিডিয়া",
+      "ar": "ويكيبيديا الإنجليزية"
+     },
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390814759"
+    },
+    {
+     "label": {
+      "en": "Bangla Wikipedia",
+      "bn": "বাংলা উইকিপিডিয়া",
+      "ar": "ويكيبيديا البنغالية"
+     },
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=5881539"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  }
+ ]
 }

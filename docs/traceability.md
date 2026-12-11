@@ -17,7 +17,7 @@ Plan requirement, where it is built, and how it is checked. "Phone" means the re
 | Hajj and Umrah guide: ihram, Umrah, Hajj day by day, references, checklist | `content/hajj.json`, `features/content/` | `content_schema_test`, `content_screens_test` | Pass |
 | Manners and daily quotes (Home card removed at owner's request) | `content/manners.json`, `content/quotes.json` | `content_schema_test`, `content_screens_test` | Pass (small set: about 25 items) |
 | Zikir phrase library (simple) | `content/zikir.json` | `content_schema_test`, `content_screens_test` | Pass |
-| Stories, food | — | — | Not built |
+| Stories, food | — | — | Skipped by owner (2026-12-12) |
 
 ## Phase 2 — Localization, theme and settings shell
 
