@@ -3,6 +3,7 @@ import 'package:amarislam/core/app_log.dart';
 import 'package:amarislam/core/constants/app_info.dart';
 import 'package:amarislam/core/widgets/state_views.dart';
 import 'package:amarislam/features/content/content_repository.dart';
+import 'package:amarislam/features/content/prayer_pose.dart';
 import 'package:amarislam/features/quran/ayah_share.dart';
 import 'package:amarislam/features/quran/models/ayah_model.dart';
 import 'package:amarislam/features/quran/quran_repository.dart';
@@ -15,7 +16,13 @@ import 'package:share_plus/share_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 class _Loaded {
-  const _Loaded(this.module, this.item, this.ayahs, this.quran);
+  const _Loaded(
+    this.module,
+    this.item, [
+    this.ayahs = const [],
+    this.quran,
+    this.surahName = '',
+  ]);
 
   final ContentModule module;
   final ContentItem? item;
@@ -23,6 +30,7 @@ class _Loaded {
   /// Filled for items that are verses of the Quran.
   final List<Ayah> ayahs;
   final QuranMeta? quran;
+  final String surahName;
 }
 
 /// One item: Arabic, translations, references, and where the text came from.
@@ -39,13 +47,14 @@ class ContentItemScreen extends StatefulWidget {
 class _ContentItemScreenState extends State<ContentItemScreen> {
   final _settings = Get.find<SettingsController>();
   final _favourites = Get.find<ContentFavourites>();
+  late String _id = widget.id;
   late Future<_Loaded> _data = _load();
 
   Future<_Loaded> _load() async {
     final module = await Get.find<ContentRepository>().module(widget.module);
-    final item = module.items.firstWhereOrNull((i) => i.id == widget.id);
+    final item = module.items.firstWhereOrNull((i) => i.id == _id);
     final range = item?.quran;
-    if (range == null) return _Loaded(module, item, const [], null);
+    if (range == null) return _Loaded(module, item);
     final quran = Get.find<QuranRepository>();
     final surah = await quran.ayahs(range.surah);
     return _Loaded(
@@ -53,6 +62,7 @@ class _ContentItemScreenState extends State<ContentItemScreen> {
       item,
       surah.sublist(range.from - 1, range.to),
       await quran.meta(),
+      (await quran.surahs())[range.surah - 1].nameEnglish,
     );
   }
 
@@ -109,6 +119,8 @@ class _ContentItemScreenState extends State<ContentItemScreen> {
         ],
       ),
       body: ListView(
+        // A new item starts at the top.
+        key: ValueKey(item.id),
         padding: EdgeInsets.fromLTRB(
           16,
           16,
@@ -117,8 +129,21 @@ class _ContentItemScreenState extends State<ContentItemScreen> {
         ),
         children: [
           if (!item.approved) _pendingNotice(theme),
+          if (data.module.isGuide)
+            Text(
+              pick(data.module.method, language),
+              style: theme.textTheme.bodySmall,
+            ),
           Text(pick(item.title, language), style: theme.textTheme.titleMedium),
+          if (item.pose != null) ...[
+            const SizedBox(height: 12),
+            PrayerPose(key: ValueKey(item.id), pose: item.pose!),
+          ],
           Obx(() => _body(data, item, theme)),
+          if (item.note.isNotEmpty) ...[
+            const SizedBox(height: 20),
+            _differences(item, language, theme),
+          ],
           if (item.grade.isNotEmpty) ...[
             const SizedBox(height: 20),
             Text('grade'.tr, style: theme.textTheme.titleSmall),
@@ -141,6 +166,7 @@ class _ContentItemScreenState extends State<ContentItemScreen> {
             ].join(' · '),
             style: theme.textTheme.bodySmall,
           ),
+          if (data.module.isGuide) ..._guideControls(data.module, item),
           const SizedBox(height: 12),
           Align(
             alignment: AlignmentDirectional.centerStart,
@@ -153,6 +179,66 @@ class _ContentItemScreenState extends State<ContentItemScreen> {
         ],
       ),
     );
+  }
+
+  Widget _differences(ContentItem item, String language, ThemeData theme) =>
+      Card(
+        margin: EdgeInsets.zero,
+        child: Padding(
+          padding: const EdgeInsets.all(12),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Text('differences'.tr, style: theme.textTheme.titleSmall),
+              const SizedBox(height: 4),
+              Text(pick(item.note, language)),
+            ],
+          ),
+        ),
+      );
+
+  /// The checklist tick, and the steps before and after in the same section.
+  List<Widget> _guideControls(ContentModule module, ContentItem item) {
+    final section = [
+      for (final i in module.items)
+        if (i.category == item.category) i,
+    ];
+    final at = section.indexWhere((i) => i.id == item.id);
+    void show(ContentItem other) => setState(() {
+      _id = other.id;
+      _data = _load();
+    });
+
+    return [
+      Obx(
+        () => CheckboxListTile(
+          contentPadding: EdgeInsets.zero,
+          controlAffinity: ListTileControlAffinity.leading,
+          title: Text('learned'.tr),
+          value: _favourites.learned.contains(item.id),
+          onChanged: (_) => _favourites.toggleLearned(item.id),
+        ),
+      ),
+      Row(
+        children: [
+          if (at > 0)
+            Expanded(
+              child: OutlinedButton(
+                onPressed: () => show(section[at - 1]),
+                child: Text('previous'.tr),
+              ),
+            ),
+          if (at > 0 && at < section.length - 1) const SizedBox(width: 12),
+          if (at < section.length - 1)
+            Expanded(
+              child: FilledButton(
+                onPressed: () => show(section[at + 1]),
+                child: Text('next'.tr),
+              ),
+            ),
+        ],
+      ),
+    ];
   }
 
   Widget _pendingNotice(ThemeData theme) => Card(
@@ -235,22 +321,20 @@ class _ContentItemScreenState extends State<ContentItemScreen> {
     return [
       if (!item.approved) 'content_pending'.tr,
       pick(item.title, language),
-      if (data.quran != null)
-        for (final ayah in data.ayahs)
-          ayahShareText(
-            ayah,
-            surahName: pick(item.references.first.label, language),
-            meta: data.quran!,
-            bangla: bangla,
-            english: english,
-          )
-      else ...[
-        if (item.arabic != null) item.arabic!,
-        ...item.text.values,
-        if (item.grade.isNotEmpty) pick(item.grade, language),
-        for (final r in item.references) '${pick(r.label, language)}\n${r.url}',
-        '${source.name} — ${source.license}',
-      ],
+      if (item.arabic != null) item.arabic!,
+      ...item.text.values,
+      for (final ayah in data.ayahs)
+        ayahShareText(
+          ayah,
+          surahName: data.surahName,
+          meta: data.quran!,
+          bangla: bangla,
+          english: english,
+        ),
+      if (item.grade.isNotEmpty) pick(item.grade, language),
+      if (item.note.isNotEmpty) pick(item.note, language),
+      for (final r in item.references) '${pick(r.label, language)}\n${r.url}',
+      '${source.name} — ${source.license}',
     ].join('\n\n');
   }
 

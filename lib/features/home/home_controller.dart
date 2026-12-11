@@ -92,7 +92,7 @@ class HomeController extends GetxController {
       Icons.volunteer_activism_rounded,
       '/content/duas',
     ),
-    IslamicCategoryModel('cat_namaz', Icons.mosque_rounded, '/namaz'),
+    IslamicCategoryModel('cat_namaz', Icons.mosque_rounded, '/content/salah'),
     IslamicCategoryModel('cat_qibla', Icons.explore_rounded, '/qiblaScreen'),
     IslamicCategoryModel('cat_hadith', Icons.auto_stories_rounded, '/hadith'),
     IslamicCategoryModel('cat_tasbih', Icons.radio_button_checked, '/tasbih'),

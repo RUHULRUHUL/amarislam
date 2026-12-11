@@ -11,7 +11,7 @@ The second form copies only approved items to `assets/content/`, which is what
 release builds contain. Run it after changing a review status.
 
 Sources: HadeethEnc.com (republished unchanged, source named), Wikipedia
-(CC BY-SA 4.0). Quran duas hold only a verse range; the app shows its own
+(CC BY-SA 4.0). The Wudu, Ghusl and Salah steps come from `tool/guides.json`. Quran duas hold only a verse range; the app shows its own
 verified Quran text.
 """
 import json
@@ -294,6 +294,103 @@ def kalimas(downloads):
         )
 
 
+# ---------------------------------------------------------------- guides
+# Wudu, Ghusl and Salah. The step text is in tool/guides.json, written for this
+# app from the references listed with each step.
+
+GUIDE_PAGES = {
+    # reference key -> download file name
+    'w:bn:নামাজ': 'w_bn_নামাজ.json',
+    'w:bn:সিজদা': 'w_bn_সিজদা.json',
+    'w:en:Ruku': 'w_en_Ruku.json',
+    'w:en:Wudu': 'w_en_Wudu.json',
+    'w:en:Ghusl': 'w_en_Ghusl.json',
+}
+HANAFI = title('Method: Hanafi', 'পদ্ধতি: হানাফি', 'المذهب الحنفي')
+
+
+def hadith(downloads, key, lang):
+    return fetch(f'https://hadeethenc.com/api/v1/hadeeths/one/?language={lang}&id={key}',
+                 downloads / f'h_{key}_{lang}.json')
+
+
+def reference(downloads, surahs, ref):
+    """Returns (reference, Arabic text of the source if it can be quoted)."""
+    kind, _, rest = ref.partition(':')
+    if kind == 'q':
+        surah, ayah = map(int, rest.split(':'))
+        name = surahs[surah - 1]['nameEnglish']
+        return {'label': title(f'Quran {surah}:{ayah} ({name})', f'কুরআন {surah}:{ayah}',
+                               f'القرآن {surah}:{ayah}'),
+                'url': f'https://quran.com/{surah}/{ayah}'}, ''
+    if kind == 'h':
+        one = {'en': hadith(downloads, rest, 'en')}
+        try:
+            one['bn'] = hadith(downloads, rest, 'bn')
+        except urllib.error.HTTPError as e:
+            if e.code != 404:
+                raise
+            print('reference label in English only, no Bangla:', rest)
+            one['bn'] = one['en']
+        grade_ar = clean(one['en']['grade_ar'])
+        assert 'صحيح' in grade_ar or 'حسن' in grade_ar, f'weak hadith {rest}: {grade_ar}'
+        # "Agreed upon" alone does not say which hadith, so name the number.
+        label = {l: f"HadeethEnc {rest}: {clean(one[l]['attribution'])} ({clean(one[l]['grade'])})"
+                 for l in one}
+        label['ar'] = f"HadeethEnc {rest}: {clean(one['en']['attribution_ar'])} ({grade_ar})"
+        return {'label': label,
+                'url': f'https://hadeethenc.com/en/browse/hadith/{rest}'}, one['en']['hadeeth_ar']
+    lang, _, page = rest.partition(':')
+    text, url = wiki(lang, page, downloads / GUIDE_PAGES[ref])
+    names = {'bn': ('Bangla Wikipedia', 'বাংলা উইকিপিডিয়া', 'ويكيبيديا البنغالية'),
+             'en': ('English Wikipedia', 'ইংরেজি উইকিপিডিয়া', 'ويكيبيديا الإنجليزية')}[lang]
+    label = title(*(f'{n}: {page}' for n in names))
+    return {'label': label, 'url': url}, text
+
+
+def letters(text):
+    """Arabic letters only, with each one's position in the original."""
+    found = [(i, {'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ى': 'ي'}.get(c, c))
+             for i, c in enumerate(text) if '\u0621' <= c <= '\u064a' and c != '\u0640']
+    return ''.join(c for _, c in found), [i for i, _ in found]
+
+
+def quote(source, start, end, where):
+    """The passage from `start` to `end`, copied from the source with its marks."""
+    plain_source, positions = letters(source)
+    first = plain_source.find(letters(start)[0])
+    assert first >= 0, f'{where}: start not in source'
+    tail = letters(end)[0]
+    last = plain_source.find(tail, first)
+    assert last >= 0, f'{where}: end not in source'
+    stop = positions[last + len(tail) - 1] + 1
+    while stop < len(source) and '\u064b' <= source[stop] <= '\u065f':
+        stop += 1
+    return source[positions[first]:stop]
+
+
+def guide(downloads, surahs, spec):
+    items = []
+    for step in spec['items']:
+        extra = {}
+        references = [reference(downloads, surahs, r)[0] for r in step['refs']]
+        if 'arabic' in step:
+            source, start, end = step['arabic']
+            extra['arabic'] = quote(reference(downloads, surahs, source)[1], start, end, step['id'])
+        if 'quran' in step:
+            surah, first, last = step['quran']
+            extra['quran'] = {'surah': surah, 'from': first, 'to': last}
+        if 'note' in step:
+            extra['note'] = {'en': step['note'][0], 'bn': step['note'][1]}
+        if 'pose' in step:
+            extra['pose'] = step['pose']
+        items.append(item(
+            step['id'], step['category'], 'guide', title(*step['title']),
+            text={'en': step['en'], 'bn': step['bn']}, references=references, **extra,
+        ))
+    return items
+
+
 # ---------------------------------------------------------------- output
 
 def keep_reviews(new_items, path):
@@ -360,6 +457,19 @@ def build(downloads, repo):
             'items': list(kalimas(downloads)),
         },
     }
+    guides = json.loads((repo / 'tool/guides.json').read_text(encoding='utf-8'))
+    for name, spec in guides.items():
+        modules[name] = {
+            'method': HANAFI,
+            'categories': [{'id': c, 'title': title(*t)} for c, *t in spec['categories']],
+            'sources': {'guide': {
+                'name': 'Summary written for Amar Islam from the references above',
+                'url': 'https://hadeethenc.com',
+                'license': 'HadeethEnc.com; Wikipedia (CC BY-SA 4.0)',
+                'retrieved': today,
+            }},
+            'items': guide(downloads, surahs, spec),
+        }
     for name, data in modules.items():
         path = repo / 'content' / f'{name}.json'
         data['items'] = keep_reviews(data['items'], path)

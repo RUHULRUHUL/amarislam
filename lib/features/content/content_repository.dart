@@ -67,6 +67,8 @@ class ContentItem {
         for (final r in json['references'] as List)
           ContentReference(_localized(r['label']), r['url'] as String),
       ],
+      note = _localized(json['note']),
+      pose = json['pose'] as String?,
       approved = json['reviewStatus'] == 'approved';
 
   final String id;
@@ -78,6 +80,12 @@ class ContentItem {
   final Localized grade;
   final QuranRange? quran;
   final List<ContentReference> references;
+
+  /// Where schools of law differ on this step.
+  final Localized note;
+
+  /// A prayer position to draw, for guide steps.
+  final String? pose;
   final bool approved;
 
   late final String _searchText = normalizeText(
@@ -108,7 +116,14 @@ class ContentModule {
     required this.categories,
     required this.sources,
     required this.items,
+    this.method = const {},
   });
+
+  /// The school of law a guide follows. Empty for collections.
+  final Localized method;
+
+  /// Guides are ordered steps that can be ticked off as learned.
+  bool get isGuide => method.isNotEmpty;
 
   final List<ContentCategory> categories;
   final Map<String, ContentSource> sources;
@@ -123,7 +138,7 @@ class ContentRepository {
   }) : _load = load ?? rootBundle.loadString,
        showPending = showPending ?? _testBuild;
 
-  static const modules = ['duas', 'kalimas', 'names'];
+  static const modules = ['salah', 'wudu', 'ghusl', 'duas', 'kalimas', 'names'];
 
   /// Dev and staging builds carry unreviewed drafts. Release (prod) builds do
   /// not even bundle them: see the `flavors` entry in pubspec.yaml.
@@ -143,6 +158,7 @@ class ContentRepository {
         ContentItem.fromJson(item as Map<String, dynamic>),
     ].where((i) => showPending || i.approved).toList();
     return _cache[id] = ContentModule(
+      method: _localized(data['method']),
       categories: [
         for (final c in data['categories'] as List)
           ContentCategory(c['id'] as String, _localized(c['title'])),
@@ -161,20 +177,28 @@ class ContentRepository {
   }
 }
 
-/// Items the user saved.
+/// Items the user saved, and guide steps they ticked off as learned.
 class ContentFavourites {
   ContentFavourites(this._box)
-    : ids = {
-        ...(_box.get(_key, defaultValue: const []) as List).cast<String>(),
-      }.obs;
+    : ids = _read(_box, _savedKey),
+      learned = _read(_box, _learnedKey);
 
-  static const _key = 'contentFavourites';
+  static const _savedKey = 'contentFavourites';
+  static const _learnedKey = 'contentLearned';
+
+  static RxSet<String> _read(Box<dynamic> box, String key) =>
+      {...(box.get(key, defaultValue: const []) as List).cast<String>()}.obs;
 
   final Box<dynamic> _box;
   final RxSet<String> ids;
+  final RxSet<String> learned;
 
-  Future<void> toggle(String id) async {
-    if (!ids.remove(id)) ids.add(id);
-    await _box.put(_key, ids.toList());
+  Future<void> toggle(String id) => _toggle(ids, _savedKey, id);
+
+  Future<void> toggleLearned(String id) => _toggle(learned, _learnedKey, id);
+
+  Future<void> _toggle(RxSet<String> set, String key, String id) async {
+    if (!set.remove(id)) set.add(id);
+    await _box.put(key, set.toList());
   }
 }

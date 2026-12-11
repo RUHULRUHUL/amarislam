@@ -21,7 +21,7 @@ Newest entry goes at the top of the log. Read this file before starting any work
 | 1 | App foundation | Built and tested on phone 2026-12-11. Open: commit, first CI run, tab names (D1) |
 | 2 | Localization, theme, settings shell (Gate G2) | Built and tested on phone 2026-12-11. Open: emulator run, CI, privacy policy URL |
 | 3 | Quran reader and audio | Built and tested on phone 2026-12-11. Open: emulator run, CI result, phone-call interruption and headphone unplug |
-| 4 | Local learning content | In progress: framework, Duas, Kalimas, 99 Names built and tested on phone (all content pending review). Open: emulator run, CI result, reviewer, remaining modules |
+| 4 | Local learning content | In progress: framework, Duas, Kalimas, 99 Names, Salah, Wudu, Ghusl built and tested on phone (all content pending review). Open: emulator run, CI result, reviewer, remaining modules |
 | 5 | Prayer times, Qibla, Hijri, Ramadan | Not started |
 | 6 | Tools and learning games | Not started |
 | 7 | Firebase project and security | Not started |
@@ -58,6 +58,16 @@ Newest entry goes at the top of the log. Read this file before starting any work
 - (open) `cached_network_image`, `flutter_svg` and `shimmer` look unused in `pubspec.yaml`.
 
 ## Log
+
+### 2026-12-11 — Phase 4, part 2: Salah, Wudu, Ghusl (approved by owner)
+- Salah (26 pages: conditions, rak'ahs per prayer, steps, mistakes), Wudu (11), Ghusl (9). Hanafi method shown on each page; known differences labelled. All pending review.
+- Step text and meanings were **written for this app** from the references on each page (`tool/guides.json`). Arabic recitations are copied from the cited source by the build tool, which fails if the words are not there. Al-Fatihah comes from the bundled Quran.
+- App: drawn prayer positions that animate once (still when reduced motion is on), "where scholars differ" box, learned checklist, previous/next. Learn tab and Home "Namaz" tile open them.
+- Fixed: sharing a Quran dua printed the reference twice.
+- Checks: `dart format`, `flutter analyze` (0 issues), 282 tests pass.
+- Phone (main app, phone-only build with drafts): Salah list, steps with next/previous, four positions, new references, learned tick kept after restart, Wudu and Ghusl, no errors in logcat.
+- Gaps: no audio (no licensed source found); the nafl rak'ahs are not listed (the source table omits them); no Bangla reference label for HadeethEnc 10032 and 10874.
+- The owner asked to see drafts in the main app on their phone. That is a temporary local build (drafts switched on, then reverted); the repository still hides drafts in release builds.
 
 ### 2026-12-11 — Phase 4, part 1: phone test before commit (owner asked to test, commit and push)
 - Fixed: in Arabic, the 99 Names list showed each name twice.

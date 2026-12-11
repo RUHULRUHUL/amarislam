@@ -11,6 +11,9 @@ class LearnScreen extends StatelessWidget {
     body: ListView(
       children: [
         for (final (module, icon) in const [
+          ('salah', Icons.mosque_rounded),
+          ('wudu', Icons.water_drop_rounded),
+          ('ghusl', Icons.shower_rounded),
           ('duas', Icons.volunteer_activism_rounded),
           ('kalimas', Icons.format_quote_rounded),
           ('names', Icons.auto_awesome_rounded),

@@ -11,6 +11,8 @@
 | Quran duas (16) | `content/duas.json` (verse numbers only) | Text from `assets/quran/` | As the Quran rows above. Titles were written for this app | Review titles |
 | Six Kalimas | `content/kalimas.json` | English and Bangla Wikipedia, revision links per item | CC BY-SA 4.0 | Scholar review; supply Bangla meaning for 3 and 4 |
 | 99 Names | `content/names.json` | Bangla and English Wikipedia, revision links per item | CC BY-SA 4.0 | Scholar review; supply English meaning for 84 |
+| Salah, Wudu, Ghusl step text | `content/{salah,wudu,ghusl}.json`, from `tool/guides.json` | Written for this app from HadeethEnc hadiths, Quran verses and Bangla/English Wikipedia (revision links per page) | Our text; quoted hadith Arabic under HadeethEnc terms; Wikipedia CC BY-SA 4.0 | **Scholar review of every page**, including translations and transliterations |
+| Prayer position figures | drawn in `features/content/prayer_pose.dart` | Made for this app | – | Reviewer to confirm the postures |
 | Surah metadata | `assets/json/surahs.json` | Unknown | Unknown | Confirm |
 | Hadith texts (22) | `assets/json/useful_hadiths.json` | References given per item | Translation licence unknown; no grade field | Scholar review |
 | Hadith book list | `assets/json/hadith_books.json` | Unknown | – | Counts do not match bundled content |

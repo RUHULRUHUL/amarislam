@@ -6,6 +6,7 @@ import 'package:amarislam/app/routes.dart';
 import 'package:amarislam/features/content/content_item_screen.dart';
 import 'package:amarislam/features/content/content_list_screen.dart';
 import 'package:amarislam/features/content/content_repository.dart';
+import 'package:amarislam/features/content/prayer_pose.dart';
 import 'package:amarislam/features/learn/learn_screen.dart';
 import 'package:amarislam/localization/app_language.dart';
 import 'package:flutter/material.dart';
@@ -52,6 +53,58 @@ void main() {
     final list = tester.widget<ListView>(find.byType(ListView));
     expect(list.padding, const EdgeInsets.fromLTRB(16, 16, 16, 64));
     await closeApp(tester);
+  });
+
+  testWidgets('a guide steps forward and keeps the learned ticks', (
+    tester,
+  ) async {
+    await pumpScreen(
+      tester,
+      const ContentItemScreen(module: 'salah', id: 'salah-takbir'),
+      size: const Size(360, 3000),
+    );
+    expect(find.text('Method: Hanafi'), findsOneWidget);
+    expect(find.text('Where scholars differ'), findsOneWidget);
+    expect(find.byType(PrayerPose), findsOneWidget);
+    expect(find.text('Previous'), findsNothing);
+
+    await tester.tap(find.text('I have learned this'));
+    await tester.pump();
+    expect(Get.find<ContentFavourites>().learned, {'salah-takbir'});
+
+    await tester.tap(find.text('Next'));
+    await settle(tester);
+    expect(find.text('Fold the hands and praise Allah'), findsOneWidget);
+    expect(find.text('Previous'), findsOneWidget);
+    await closeApp(tester);
+  });
+
+  testWidgets('with reduced motion the figure is still', (tester) async {
+    tester.platformDispatcher.accessibilityFeaturesTestValue =
+        const FakeAccessibilityFeatures(disableAnimations: true);
+    addTearDown(tester.platformDispatcher.clearAccessibilityFeaturesTestValue);
+    await pumpScreen(
+      tester,
+      const ContentItemScreen(module: 'salah', id: 'salah-ruku'),
+    );
+    expect(find.bySemanticsLabel('Figure: bowing'), findsOneWidget);
+    expect(tester.hasRunningAnimations, isFalse);
+    await closeApp(tester);
+  });
+
+  testWidgets('every guide opens from Learn', (tester) async {
+    for (final title in [
+      'Salah (Prayer)',
+      'Wudu (Ablution)',
+      'Ghusl (Full bath)',
+    ]) {
+      await pumpScreen(tester, const LearnScreen());
+      await tester.tap(find.text(title));
+      await settle(tester);
+      expect(find.text('Method: Hanafi'), findsOneWidget, reason: title);
+      expect(find.byType(Checkbox), findsWidgets, reason: title);
+      await closeApp(tester);
+    }
   });
 
   testWidgets('search narrows the list', (tester) async {
@@ -135,6 +188,10 @@ void main() {
         ContentListScreen(module: 'names'),
         ContentItemScreen(module: 'duas', id: 'hadeeth-3504'),
         ContentItemScreen(module: 'kalimas', id: 'kalima-3'),
+        ContentListScreen(module: 'salah'),
+        ContentItemScreen(module: 'salah', id: 'salah-tashahhud'),
+        ContentItemScreen(module: 'salah', id: 'salah-fatihah'),
+        ContentItemScreen(module: 'ghusl', id: 'ghusl-fard'),
       ]) {
         await pumpScreen(
           tester,

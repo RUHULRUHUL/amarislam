@@ -54,6 +54,14 @@ class _ContentListScreenState extends State<ContentListScreen> {
     final language = Localizations.localeOf(context).languageCode;
     return Column(
       children: [
+        if (module.isGuide)
+          Padding(
+            padding: const EdgeInsets.only(top: 4),
+            child: Text(
+              pick(module.method, language),
+              style: Theme.of(context).textTheme.bodySmall,
+            ),
+          ),
         Padding(
           padding: const EdgeInsets.fromLTRB(16, 8, 16, 0),
           child: TextField(
@@ -82,6 +90,7 @@ class _ContentListScreenState extends State<ContentListScreen> {
         Expanded(
           child: Obx(() {
             final saved = _favourites.ids.toSet();
+            final learned = _favourites.learned.toSet();
             final items = [
               for (final i in module.items)
                 if (i.matches(_query) &&
@@ -97,8 +106,12 @@ class _ContentListScreenState extends State<ContentListScreen> {
             }
             return ListView.builder(
               itemCount: items.length,
-              itemBuilder: (context, index) =>
-                  _tile(items[index], language, saved),
+              itemBuilder: (context, index) => _tile(
+                items[index],
+                language,
+                saved,
+                module.isGuide ? learned : null,
+              ),
             );
           }),
         ),
@@ -112,7 +125,13 @@ class _ContentListScreenState extends State<ContentListScreen> {
     onSelected: (_) => setState(() => _filter = value),
   );
 
-  Widget _tile(ContentItem item, String language, Set<String> saved) {
+  /// [learned] is given for guides, which show a checklist.
+  Widget _tile(
+    ContentItem item,
+    String language,
+    Set<String> saved,
+    Set<String>? learned,
+  ) {
     final title = pick(item.title, language);
     // Names are short, so the Arabic fits beside them, unless it is already
     // the title.
@@ -123,7 +142,15 @@ class _ContentListScreenState extends State<ContentListScreen> {
     return ListTile(
       title: Text(title, maxLines: 2, overflow: TextOverflow.ellipsis),
       subtitle: meaning == null ? null : Text(meaning),
-      leading: saved.contains(item.id) ? const Icon(Icons.favorite) : null,
+      leading: learned != null
+          ? Checkbox(
+              value: learned.contains(item.id),
+              semanticLabel: 'learned'.tr,
+              onChanged: (_) => _favourites.toggleLearned(item.id),
+            )
+          : saved.contains(item.id)
+          ? const Icon(Icons.favorite)
+          : null,
       trailing: arabic == null
           ? const Icon(Icons.chevron_right)
           : Text(

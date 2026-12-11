@@ -1,0 +1,44 @@
+{
+ "module": "ghusl",
+ "schema": 1,
+ "method": {
+  "en": "Method: Hanafi",
+  "bn": "পদ্ধতি: হানাফি",
+  "ar": "المذهب الحنفي"
+ },
+ "categories": [
+  {
+   "id": "required",
+   "title": {
+    "en": "When it is required",
+    "bn": "কখন ফরজ হয়",
+    "ar": "موجبات الغسل"
+   }
+  },
+  {
+   "id": "obligations",
+   "title": {
+    "en": "Obligations",
+    "bn": "ফরজ",
+    "ar": "الفرائض"
+   }
+  },
+  {
+   "id": "steps",
+   "title": {
+    "en": "Step by step",
+    "bn": "ধাপে ধাপে",
+    "ar": "الخطوات"
+   }
+  }
+ ],
+ "sources": {
+  "guide": {
+   "name": "Summary written for Amar Islam from the references above",
+   "url": "https://hadeethenc.com",
+   "license": "HadeethEnc.com; Wikipedia (CC BY-SA 4.0)",
+   "retrieved": "2026-12-11"
+  }
+ },
+ "items": []
+}

@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:amarislam/features/content/content_repository.dart';
+import 'package:amarislam/features/content/prayer_pose.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 Map<String, dynamic> _read(String path) =>
@@ -57,7 +58,10 @@ void main() {
             expect(range['to'], greaterThanOrEqualTo(range['from']));
             expect(range['to'], lessThanOrEqualTo(surah['numberOfAyahs']));
           } else {
-            expect(_filled(item['arabic']), isTrue, reason: id);
+            // Guide steps are instructions; not every one has a recitation.
+            if (item['source'] != 'guide') {
+              expect(_filled(item['arabic']), isTrue, reason: id);
+            }
             final text = item['text'] as Map<String, dynamic>;
             expect(text, isNotEmpty, reason: id);
             expect(text.values.every(_filled), isTrue, reason: id);
@@ -103,6 +107,14 @@ void main() {
       });
     });
   }
+
+  test('every prayer position in the guide can be drawn', () {
+    for (final item in _items(_read('content/salah.json'))) {
+      if (item['pose'] != null) {
+        expect(PrayerPose.names, contains(item['pose']));
+      }
+    }
+  });
 
   test('the lists are whole', () {
     expect(_items(_read('content/names.json')), hasLength(99));

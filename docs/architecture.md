@@ -60,7 +60,7 @@ Boxes: `settingsBox`, `bookmarkBox`, `hadithBookmarkBox`, `miscBox`, `cacheBox`,
 - To approve an item: in `content/`, set `reviewStatus` to `approved` and `reviewer` to the person's name, then run `python -I -X utf8 tool/build_content.py --publish .`. A test fails if the two folders disagree.
 - To rebuild from sources: `python -I -X utf8 tool/build_content.py <download folder> .`. An approval is kept only while the item's text is unchanged.
 - Quran items store verse numbers; the text comes from `assets/quran/`.
-- Salah content (later) follows the Hanafi method (owner's decision D2); known differences are labelled.
+- Salah, Wudu and Ghusl follow the Hanafi method (owner's decision D2); differences go in the item's `note`. Their text lives in `tool/guides.json`; edit it there and rebuild.
 
 ## Build flavors
 

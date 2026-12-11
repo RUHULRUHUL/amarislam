@@ -10,7 +10,11 @@ Plan requirement, where it is built, and how it is checked. "Phone" means the re
 | Release builds exclude unapproved items | `pubspec.yaml` flavors, `ContentRepository` | `content_schema_test`; prod APK listed | Release build shows "waiting for review" |
 | Lazy loader, search, saved items, share, font controls, report issue | `features/content/` | `content_screens_test` (share and report: not covered) | Pass (dev build); offline |
 | Duas, Azkar, Kalimas, 99 Names | `content/` | `content_schema_test`, `content_screens_test` | Pass, en/bn/ar, offline |
-| Zikir phrase library, Salah, Wudu, Ghusl, Hajj, manners, quotes, stories, food | — | — | Not built |
+| Salah guide: steps, rak'ahs, recitations, methodology and differences, checklist | `content/salah.json`, `features/content/` | `content_schema_test`, `content_screens_test` | Pass |
+| Animated positions with a still alternative | `features/content/prayer_pose.dart` | `content_screens_test` (reduced motion) | Pass (animated); reduced motion: tests only |
+| Wudu and Ghusl guides | `content/wudu.json`, `content/ghusl.json` | same | Pass |
+| Recitation audio | — | — | Not built: no licensed source |
+| Zikir phrase library, Hajj, manners, quotes, stories, food | — | — | Not built |
 
 ## Phase 2 — Localization, theme and settings shell
 
