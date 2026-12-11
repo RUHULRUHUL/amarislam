@@ -117,7 +117,11 @@ class HomeController extends GetxController {
     IslamicCategoryModel('cat_quiz', Icons.quiz_rounded, '/quiz'),
     IslamicCategoryModel('cat_hajj', Icons.flight_rounded, '/content/hajj'),
     IslamicCategoryModel('cat_audio', Icons.headphones_rounded, '/audio'),
-    IslamicCategoryModel('cat_quotes', Icons.format_quote_rounded, '/quotes'),
+    IslamicCategoryModel(
+      'cat_quotes',
+      Icons.format_quote_rounded,
+      '/content/quotes',
+    ),
   ];
 
   @override

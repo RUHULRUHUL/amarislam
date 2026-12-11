@@ -108,6 +108,13 @@ void main() {
     });
   }
 
+  test('daily quotes are short enough for the Home card', () {
+    for (final item in _items(_read('content/quotes.json'))) {
+      final text = (item['text'] as Map)['en'] as String;
+      expect(text.length, lessThanOrEqualTo(330), reason: '${item['id']}');
+    }
+  });
+
   test('every prayer position in the guide can be drawn', () {
     for (final item in _items(_read('content/salah.json'))) {
       if (item['pose'] != null) {

@@ -122,18 +122,45 @@ def quran_duas(surahs):
         )
 
 
+# Manners (adab): HadeethEnc categories, one section each.
+MANNERS_CATEGORIES = [
+    ('greeting', [286], 'Greeting and visiting', 'সালাম ও সাক্ষাৎ', 'السلام والاستئذان'),
+    ('speech', [287], 'Speech and silence', 'কথা ও নীরবতা', 'الكلام والصمت'),
+    ('eating', [290], 'Eating and drinking', 'খাওয়া ও পান করা', 'الأكل والشرب'),
+    ('parents', [273], 'Parents', 'পিতামাতা', 'بر الوالدين'),
+    ('sick', [297], 'Visiting the sick', 'রোগী দেখা', 'عيادة المريض'),
+    ('sleep', [293], 'Sleeping and waking', 'ঘুম ও জাগরণ', 'النوم والاستيقاظ'),
+    ('dress', [298, 296, 291], 'Dress, sneezing, the road', 'পোশাক, হাঁচি, পথ', 'اللباس والعطاس والطريق'),
+]
+
+# Daily quotes: the shorter reports on character, kept to one or two lines.
+QUOTE_CATEGORIES = [
+    ('virtues', [282], 'Good character', 'উত্তম চরিত্র', 'محاسن الأخلاق'),
+    ('warnings', [283], 'Faults to avoid', 'যা থেকে বিরত থাকতে হবে', 'مساوئ الأخلاق'),
+]
+# Reports about narrow rulings or unclear wording that suit no daily card.
+QUOTE_SKIP = {'8914', '8945'}
+QUOTE_MAX_ARABIC = 230
+QUOTE_MAX_ENGLISH = 330
+
+
 def hadith_duas(downloads):
+    return hadith_items(downloads, HADITH_CATEGORIES, 'hadeeth')
+
+
+def hadith_items(downloads, categories, prefix, short=False, limit=None):
     api = 'https://hadeethenc.com/api/v1/hadeeths'
     seen = set()
-    for category, numbers, *_ in HADITH_CATEGORIES:
+    for category, numbers, *_ in categories:
         for number in numbers:
             listing = fetch(
                 f'{api}/list/?language=en&category_id={number}&page=1&per_page=100',
                 downloads / f'list_{number}.json',
             )['data']
-            for row in listing:
+            # The source site slows downloads, so each section is capped.
+            for row in listing[:limit]:
                 key = row['id']
-                if key in seen:
+                if key in seen or (short and key in QUOTE_SKIP):
                     continue
                 seen.add(key)
                 try:
@@ -158,8 +185,10 @@ def hadith_duas(downloads):
                 if not arabic or not all(text.values()):
                     print('skipped, missing text', key)
                     continue
+                if short and (len(arabic) > QUOTE_MAX_ARABIC or len(text['en']) > QUOTE_MAX_ENGLISH):
+                    continue
                 yield item(
-                    f'hadeeth-{key}', category, 'hadeethenc',
+                    f'{prefix}-{key}', category, 'hadeethenc',
                     title(clean(one['en']['title']), clean(one['bn']['title']),
                           clean(ar['title'])),
                     arabic=arabic,
@@ -435,6 +464,10 @@ def build(downloads, repo):
         'name': 'Wikipedia contributors', 'url': 'https://www.wikipedia.org',
         'license': 'CC BY-SA 4.0', 'retrieved': today,
     }
+    hadeethenc = {
+        'name': 'HadeethEnc.com', 'url': 'https://hadeethenc.com',
+        'license': 'Republished unchanged, source named', 'retrieved': today,
+    }
     modules = {
         'duas': {
             'categories': [{'id': 'quran', 'title': title('From the Quran', 'কুরআনের দোয়া', 'أدعية القرآن')}]
@@ -447,6 +480,16 @@ def build(downloads, repo):
                 },
             },
             'items': list(quran_duas(surahs)) + list(hadith_duas(downloads)),
+        },
+        'manners': {
+            'categories': [{'id': c, 'title': title(*t)} for c, _, *t in MANNERS_CATEGORIES],
+            'sources': {'hadeethenc': hadeethenc},
+            'items': list(hadith_items(downloads, MANNERS_CATEGORIES, 'adab', limit=2)),
+        },
+        'quotes': {
+            'categories': [{'id': c, 'title': title(*t)} for c, _, *t in QUOTE_CATEGORIES],
+            'sources': {'hadeethenc': hadeethenc},
+            'items': list(hadith_items(downloads, QUOTE_CATEGORIES, 'quote', short=True, limit=12)),
         },
         'names': {
             'categories': [{'id': 'names', 'title': title('99 Names', '৯৯টি নাম', 'الأسماء الحسنى')}],

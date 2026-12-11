@@ -257,4 +257,7 @@ const Map<String, String> bn = {
   'pose_prostrate': 'ছবি: সিজদা',
   'pose_sit': 'ছবি: বসা',
   'module_hajj': 'হজ ও উমরাহ',
+  'module_manners': 'ইসলামি আদব',
+  'module_quotes': 'দৈনিক বাণী',
+  'quote_of_the_day': 'আজকের বাণী',
 };

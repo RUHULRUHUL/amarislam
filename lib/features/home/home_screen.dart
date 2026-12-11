@@ -1,4 +1,5 @@
 import 'package:amarislam/core/constants/app_image.dart';
+import 'package:amarislam/features/content/quote_of_the_day.dart';
 import 'package:amarislam/features/home/home_controller.dart';
 import 'package:amarislam/features/profile/profile_controller.dart';
 import 'package:amarislam/localization/locale_controller.dart';
@@ -42,6 +43,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
           children: [
             _buildGreetingSection(),
             _buildNextPrayerCard(),
+            Obx(() => QuoteOfTheDay(today: controller.today.value)),
             _buildHeader('todays_schedule'.tr),
             _buildHorizontalPrayerList(),
             const SizedBox(height: 5),

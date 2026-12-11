@@ -21,7 +21,7 @@ Newest entry goes at the top of the log. Read this file before starting any work
 | 1 | App foundation | Built and tested on phone 2026-12-11. Open: commit, first CI run, tab names (D1) |
 | 2 | Localization, theme, settings shell (Gate G2) | Built and tested on phone 2026-12-11. Open: emulator run, CI, privacy policy URL |
 | 3 | Quran reader and audio | Built and tested on phone 2026-12-11. Open: emulator run, CI result, phone-call interruption and headphone unplug |
-| 4 | Local learning content | In progress: framework, Duas, Kalimas, 99 Names, Salah, Wudu, Ghusl, Hajj and Umrah built and tested on phone (all content pending review). Open: emulator run, CI result, reviewer, remaining modules |
+| 4 | Local learning content | In progress: framework, Duas, Kalimas, 99 Names, Salah, Wudu, Ghusl, Hajj, Umrah, Manners and Daily Quotes built and tested on phone (all content pending review). Open: emulator run, CI result, reviewer, remaining modules |
 | 5 | Prayer times, Qibla, Hijri, Ramadan | Not started |
 | 6 | Tools and learning games | Not started |
 | 7 | Firebase project and security | Not started |
@@ -58,6 +58,14 @@ Newest entry goes at the top of the log. Read this file before starting any work
 - (open) `cached_network_image`, `flutter_svg` and `shimmer` look unused in `pubspec.yaml`.
 
 ## Log
+
+### 2026-12-12 — Phase 4, part 4: Manners and Daily Quotes (requested by owner)
+- **Islamic Manners**: 16 sound hadiths in 7 sections (greeting, speech, eating, parents, the sick, sleep, dress and road).
+- **Daily Quotes**: 9 short sound hadiths on character. Home shows a "Saying of the day" card (same all day, changes at midnight); it is absent when no saying is approved, so release builds show no card until review.
+- All pending review. Source: HadeethEnc (republished unchanged, source and grade shown). Only sahih/hasan reports are kept.
+- **Smaller than planned:** about 30 items, not hundreds, because the HadeethEnc site throttles downloads (about 2 files a minute) and the owner asked to cut it. The build script caps each section (`limit` in `tool/build_content.py`) and can be rerun with a higher cap later. Two auto-picked quotes (HadeethEnc 8914, 8945) were excluded as unsuitable for a daily card.
+- Tests: Home goldens regenerated (the card now appears), navigation test checks the first Learn tile, new tests for the daily pick and the card. 301 tests pass, analyze clean.
+- Phone (phone-only build with drafts, Bangla): Home card, opening it, Manners list, Daily Quotes list and item; no errors in logcat.
 
 ### 2026-12-11 — Phase 4, part 3: Hajj and Umrah (requested by owner)
 - One guide, 22 pages: before you go, ihram, Umrah steps, Hajj day by day, cautions. All pending review.

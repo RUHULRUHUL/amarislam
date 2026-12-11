@@ -1,0 +1,31 @@
+{
+ "module": "quotes",
+ "schema": 1,
+ "categories": [
+  {
+   "id": "virtues",
+   "title": {
+    "en": "Good character",
+    "bn": "উত্তম চরিত্র",
+    "ar": "محاسن الأخلاق"
+   }
+  },
+  {
+   "id": "warnings",
+   "title": {
+    "en": "Faults to avoid",
+    "bn": "যা থেকে বিরত থাকতে হবে",
+    "ar": "مساوئ الأخلاق"
+   }
+  }
+ ],
+ "sources": {
+  "hadeethenc": {
+   "name": "HadeethEnc.com",
+   "url": "https://hadeethenc.com",
+   "license": "Republished unchanged, source named",
+   "retrieved": "2026-12-12"
+  }
+ },
+ "items": []
+}

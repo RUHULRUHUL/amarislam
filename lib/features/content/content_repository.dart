@@ -143,6 +143,8 @@ class ContentRepository {
     'wudu',
     'ghusl',
     'hajj',
+    'manners',
+    'quotes',
     'duas',
     'kalimas',
     'names',

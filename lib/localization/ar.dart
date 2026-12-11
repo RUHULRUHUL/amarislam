@@ -256,4 +256,7 @@ const Map<String, String> ar = {
   'pose_prostrate': 'صورة: السجود',
   'pose_sit': 'صورة: الجلوس',
   'module_hajj': 'الحج والعمرة',
+  'module_manners': 'الآداب الإسلامية',
+  'module_quotes': 'أقوال يومية',
+  'quote_of_the_day': 'حديث اليوم',
 };

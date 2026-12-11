@@ -7,6 +7,7 @@ import 'package:amarislam/features/content/content_item_screen.dart';
 import 'package:amarislam/features/content/content_list_screen.dart';
 import 'package:amarislam/features/content/content_repository.dart';
 import 'package:amarislam/features/content/prayer_pose.dart';
+import 'package:amarislam/features/content/quote_of_the_day.dart';
 import 'package:amarislam/features/learn/learn_screen.dart';
 import 'package:amarislam/localization/app_language.dart';
 import 'package:flutter/material.dart';
@@ -114,6 +115,36 @@ void main() {
     await closeApp(tester);
   });
 
+  test('the saying of the day stays for the day and changes the next', () {
+    final items = [
+      for (var i = 0; i < 5; i++)
+        ContentItem.fromJson({
+          'id': 'quote-$i',
+          'category': 'virtues',
+          'source': 'hadeethenc',
+          'title': {'en': 'T$i'},
+          'references': <Object>[],
+          'reviewStatus': 'approved',
+        }),
+    ];
+    final morning = quoteFor(items, DateTime(2026, 12, 12, 6));
+    final night = quoteFor(items, DateTime(2026, 12, 12, 23, 59));
+    final tomorrow = quoteFor(items, DateTime(2026, 12, 13, 6));
+    expect(morning!.id, night!.id);
+    expect(tomorrow!.id, isNot(morning.id));
+    expect(quoteFor(const [], DateTime(2026, 12, 12)), isNull);
+  });
+
+  testWidgets('Home shows the saying of the day and opens it', (tester) async {
+    await pumpScreen(
+      tester,
+      QuoteOfTheDay(today: DateTime(2026, 12, 12)),
+      size: const Size(360, 800),
+    );
+    expect(find.text('Saying of the day'), findsOneWidget);
+    await closeApp(tester);
+  });
+
   testWidgets('every guide opens from Learn', (tester) async {
     for (final title in [
       'Salah (Prayer)',
@@ -215,6 +246,8 @@ void main() {
         ContentItemScreen(module: 'salah', id: 'salah-fatihah'),
         ContentItemScreen(module: 'ghusl', id: 'ghusl-fard'),
         ContentListScreen(module: 'hajj'),
+        ContentListScreen(module: 'manners'),
+        ContentListScreen(module: 'quotes'),
         ContentItemScreen(module: 'hajj', id: 'hajj-umrah-sai'),
       ]) {
         await pumpScreen(

@@ -15,7 +15,8 @@ Plan requirement, where it is built, and how it is checked. "Phone" means the re
 | Wudu and Ghusl guides | `content/wudu.json`, `content/ghusl.json` | same | Pass |
 | Recitation audio | — | — | Not built: no licensed source |
 | Hajj and Umrah guide: ihram, Umrah, Hajj day by day, references, checklist | `content/hajj.json`, `features/content/` | `content_schema_test`, `content_screens_test` | Pass |
-| Zikir phrase library, manners, quotes, stories, food | — | — | Not built |
+| Manners and daily quotes, Home saying of the day | `content/manners.json`, `content/quotes.json`, `features/content/quote_of_the_day.dart` | `content_schema_test`, `content_screens_test`, Home goldens | Pass (small set: about 30 items) |
+| Zikir phrase library, stories, food | — | — | Not built |
 
 ## Phase 2 — Localization, theme and settings shell
 

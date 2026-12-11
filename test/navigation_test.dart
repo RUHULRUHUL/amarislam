@@ -44,7 +44,7 @@ void main() {
 
     await tester.tap(find.text('Learn'));
     await tester.pumpAndSettle();
-    expect(find.text('Digital Tasbih'), findsOneWidget);
+    expect(find.text('Salah (Prayer)'), findsOneWidget);
 
     await tester.tap(find.text('More'));
     await tester.pumpAndSettle();

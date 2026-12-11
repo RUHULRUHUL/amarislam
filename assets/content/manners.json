@@ -1,0 +1,71 @@
+{
+ "module": "manners",
+ "schema": 1,
+ "categories": [
+  {
+   "id": "greeting",
+   "title": {
+    "en": "Greeting and visiting",
+    "bn": "সালাম ও সাক্ষাৎ",
+    "ar": "السلام والاستئذان"
+   }
+  },
+  {
+   "id": "speech",
+   "title": {
+    "en": "Speech and silence",
+    "bn": "কথা ও নীরবতা",
+    "ar": "الكلام والصمت"
+   }
+  },
+  {
+   "id": "eating",
+   "title": {
+    "en": "Eating and drinking",
+    "bn": "খাওয়া ও পান করা",
+    "ar": "الأكل والشرب"
+   }
+  },
+  {
+   "id": "parents",
+   "title": {
+    "en": "Parents",
+    "bn": "পিতামাতা",
+    "ar": "بر الوالدين"
+   }
+  },
+  {
+   "id": "sick",
+   "title": {
+    "en": "Visiting the sick",
+    "bn": "রোগী দেখা",
+    "ar": "عيادة المريض"
+   }
+  },
+  {
+   "id": "sleep",
+   "title": {
+    "en": "Sleeping and waking",
+    "bn": "ঘুম ও জাগরণ",
+    "ar": "النوم والاستيقاظ"
+   }
+  },
+  {
+   "id": "dress",
+   "title": {
+    "en": "Dress, sneezing, the road",
+    "bn": "পোশাক, হাঁচি, পথ",
+    "ar": "اللباس والعطاس والطريق"
+   }
+  }
+ ],
+ "sources": {
+  "hadeethenc": {
+   "name": "HadeethEnc.com",
+   "url": "https://hadeethenc.com",
+   "license": "Republished unchanged, source named",
+   "retrieved": "2026-12-12"
+  }
+ },
+ "items": []
+}

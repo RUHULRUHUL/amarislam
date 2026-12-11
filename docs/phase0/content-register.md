@@ -13,6 +13,7 @@
 | 99 Names | `content/names.json` | Bangla and English Wikipedia, revision links per item | CC BY-SA 4.0 | Scholar review; supply English meaning for 84 |
 | Salah, Wudu, Ghusl step text | `content/{salah,wudu,ghusl}.json`, from `tool/guides.json` | Written for this app from HadeethEnc hadiths, Quran verses and Bangla/English Wikipedia (revision links per page) | Our text; quoted hadith Arabic under HadeethEnc terms; Wikipedia CC BY-SA 4.0 | **Scholar review of every page**, including translations and transliterations |
 | Hajj and Umrah text | `content/hajj.json`, from `tool/guides.json` | Written for this app from Quran, HadeethEnc and English Wikipedia (revision links per page) | Our text; HadeethEnc terms; Wikipedia CC BY-SA 4.0 | **Scholar review**; add the Hanafi fard/wajib list from an approved source |
+| Manners, Daily Quotes | `content/manners.json`, `content/quotes.json` | HadeethEnc.com (sahih/hasan only) | Republished unchanged, source named | Scholar review |
 | Prayer position figures | drawn in `features/content/prayer_pose.dart` | Made for this app | – | Reviewer to confirm the postures |
 | Surah metadata | `assets/json/surahs.json` | Unknown | Unknown | Confirm |
 | Hadith texts (22) | `assets/json/useful_hadiths.json` | References given per item | Translation licence unknown; no grade field | Scholar review |

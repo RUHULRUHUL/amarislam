@@ -259,4 +259,7 @@ const Map<String, String> en = {
   'pose_prostrate': 'Figure: prostrating',
   'pose_sit': 'Figure: sitting',
   'module_hajj': 'Hajj and Umrah',
+  'module_manners': 'Islamic Manners',
+  'module_quotes': 'Daily Quotes',
+  'quote_of_the_day': 'Saying of the day',
 };
