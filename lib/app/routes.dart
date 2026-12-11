@@ -1,0 +1,61 @@
+import 'package:amarislam/app/coming_soon_screen.dart';
+import 'package:amarislam/app/route_screens.dart';
+import 'package:amarislam/app/shell_screen.dart';
+import 'package:amarislam/features/hadith/hadith_controller.dart';
+import 'package:amarislam/features/hadith/hadith_screen.dart';
+import 'package:amarislam/features/onboarding/onboarding_screen.dart';
+import 'package:amarislam/features/profile/enter_name_screen.dart';
+import 'package:amarislam/features/profile/profile_screen.dart';
+import 'package:amarislam/features/qibla/qibla_screen.dart';
+import 'package:amarislam/features/quran/quran_screen.dart';
+import 'package:amarislam/features/settings/settings_screen.dart';
+import 'package:amarislam/features/splash/splash_screen.dart';
+import 'package:amarislam/features/tasbih/tasbih_screen.dart';
+import 'package:get/get.dart';
+
+/// Every screen that can be linked to has a named route. Items are addressed
+/// by path parameters, so notification links (Phase 10) can use them as is.
+class Routes {
+  static const String splashScreen = '/splashScreen';
+  static const String onbordingScreen = '/onbordingScreen';
+  static const String nameSetScreen = '/nameSetScreen';
+  static const String profileSetScreen = '/profileSetScreen';
+  static const String bottomNavScreen = '/bottomNavScreen';
+  static const String settingScreen = '/settingScreen';
+  static const String qiblaScreen = '/qiblaScreen';
+  static const String tasbihScreen = '/tasbih';
+  static const String hadithScreen = '/hadith';
+  static const String quranScreen = '/quran';
+  static const String surah = '/quran/:surah';
+  static const String hadithCategory = '/hadith/category/:categoryId';
+  static const String notFound = '/coming-soon';
+
+  static String surahPath(int number) => '/quran/$number';
+  static String hadithCategoryPath(String id) => '/hadith/category/$id';
+
+  static final GetPage<dynamic> unknown = GetPage(
+    name: notFound,
+    page: () => const ComingSoonScreen(),
+  );
+
+  static final List<GetPage<dynamic>> pages = [
+    GetPage(name: splashScreen, page: () => const SplashScreen()),
+    GetPage(name: onbordingScreen, page: () => const Onboardscreen()),
+    GetPage(name: bottomNavScreen, page: () => const BottomNavScreen()),
+    GetPage(name: nameSetScreen, page: () => const EnterNameScreen()),
+    GetPage(name: profileSetScreen, page: () => const ProfileScreen()),
+    GetPage(name: settingScreen, page: () => const SettingsScreen()),
+    GetPage(name: qiblaScreen, page: () => const QiblaScreen()),
+    GetPage(name: tasbihScreen, page: () => const TasbihScreen()),
+    GetPage(name: hadithScreen, page: () => const HadithScreen()),
+    GetPage(name: quranScreen, page: () => const QuranScreen()),
+    GetPage(name: surah, page: () => const SurahRouteScreen()),
+    GetPage(
+      name: hadithCategory,
+      page: () => const HadithCategoryRouteScreen(),
+      binding: BindingsBuilder(() {
+        Get.put(HadithController());
+      }),
+    ),
+  ];
+}

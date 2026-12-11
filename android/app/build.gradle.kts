@@ -30,6 +30,26 @@ android {
         versionName = flutter.versionName
     }
 
+    // One build per environment. Each gets its own Firebase app in Phase 7.
+    // prod keeps the original applicationId.
+    flavorDimensions += "env"
+    productFlavors {
+        create("dev") {
+            dimension = "env"
+            applicationIdSuffix = ".dev"
+            manifestPlaceholders["appName"] = "amarislam dev"
+        }
+        create("staging") {
+            dimension = "env"
+            applicationIdSuffix = ".staging"
+            manifestPlaceholders["appName"] = "amarislam staging"
+        }
+        create("prod") {
+            dimension = "env"
+            manifestPlaceholders["appName"] = "amarislam"
+        }
+    }
+
     buildTypes {
         release {
             // TODO: Add your own signing config for the release build.

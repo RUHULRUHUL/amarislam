@@ -17,8 +17,8 @@ Newest entry goes at the top of the log. Read this file before starting any work
 
 | Phase | Name | Status |
 |---|---|---|
-| 0 | Existing project audit | Audit done 2026-12-11. Gate open: baseline not clean, fixture not committed |
-| 1 | App foundation | Not started |
+| 0 | Existing project audit | Done 2026-12-11, committed `ff6b3e3` |
+| 1 | App foundation | Built and tested on phone 2026-12-11. Open: commit, first CI run, tab names (D1) |
 | 2 | Localization, theme, settings shell (Gate G2) | Not started |
 | 3 | Quran reader and audio | Not started |
 | 4 | Local learning content | Not started |
@@ -46,14 +46,26 @@ Newest entry goes at the top of the log. Read this file before starting any work
 - (open) `assets/json/quran.json` holds only surah 1 (7 ayahs) and surah 2 (5 ayahs). `surahs.json` lists all 114 (6236 ayahs). The plan assumes full local data.
 - (fixed 2026-12-11) `lib/main.dart` called `HiveHelper().init()` without `await`.
 - (fixed 2026-12-11) Main `AndroidManifest.xml` had no `INTERNET` permission.
-- Release build is signed with the debug key.
+- (open) Release build is signed with the debug key.
 - Most Home quick-access items point to routes that do not exist; Explore tab is a placeholder.
-- `test/widget_test.dart` is still the default counter test (expected to fail; not run yet).
-- `flutter analyze`: 104 issues.
-- Unused or leftover code: `go_router`, `flutter_riverpod`, `easy_localization` dependencies (check before removing), QR-app models, duplicate `core/constant` and `models/constant`.
-- `path_provider` is imported but not declared in `pubspec.yaml`.
+- (fixed, Phase 1) Default `widget_test.dart` replaced; `flutter analyze` went from 104 issues to 0.
+- (fixed, Phase 1) Unused `go_router`, `flutter_riverpod`, `easy_localization` removed; `path_provider` declared.
+- (open) Leftover QR-app storage models; two colour files and two image-constant files.
 
 ## Log
+
+### 2026-12-11 — Phase 1: app foundation (approved by owner)
+- Feature-first folders (`app`, `core`, `domain`, `data`, `storage`, `theme`, `features/*`). Class names unchanged. Four never-imported files deleted.
+- Named routes with path parameters: `/quran/:surah`, `/hadith/category/:categoryId`. Missing features show "coming soon".
+- Bottom tabs: Home, Quran, Explore, Learn (Hadith, Tasbih), More (Qibla, Settings). This is the plan's proposal for D1; owner to confirm.
+- Result/failure types, repository contracts, cache-first repository.
+- Hive: new `cacheBox`, `progressBox`, `syncMetaBox`; schema version 1 with migration runner. Existing data kept.
+- Shared loading/empty/error/offline/stale widgets, connectivity service, logger that records no personal data, global error handler.
+- Flavors `dev`, `staging`, `prod` (default; same applicationId as before).
+- CI workflow `.github/workflows/ci.yml` — **not yet run**, needs a push.
+- `docs/architecture.md`.
+- Checks: `dart format`, `flutter analyze` (0 issues), 25 tests pass; prod release and dev debug builds pass.
+- Phone (Infinix X6885): all tabs, surah + audio, Hadith, both deep links, "coming soon", airplane-mode launch, last-read kept across upgrade and restart. Screenshots in `docs/phase1/screenshots/`. Emulator not tested (owner asked for phone only).
 
 ### 2026-12-11 — Four urgent fixes (approved by owner), verified on phone
 - `assets/json/quran.json`: 1:4 U+09AE → U+0645, 1:7 U+0997 → U+063A. All 7 ayahs of surah 1 now match the Quran.com Uthmani text (`api.quran.com/api/v4/quran/verses/uthmani?chapter_number=1`) exactly.
