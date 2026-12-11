@@ -88,6 +88,10 @@ class _ProfileScreenState extends State<ProfileScreen> {
                 icon: const Icon(Icons.photo_library),
                 label: const Text('Choose Image'),
               ),
+              TextButton(
+                onPressed: () => Get.offNamed(Routes.bottomNavScreen),
+                child: const Text('Skip'),
+              ),
             ],
           ),
         ),

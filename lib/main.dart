@@ -7,7 +7,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  HiveHelper().init();
+  await HiveHelper().init();
   DependencyInjection().dependencies();
   runApp(const MyApp());
 }

@@ -1,0 +1,64 @@
+{
+  "quran.json": {
+    "1": {
+      "count": 7,
+      "sha256": "2ba2195e4abc07d8551ba06ed4df0b956322f5106c777ff3bee0bdc805a0810a"
+    },
+    "2": {
+      "count": 5,
+      "sha256": "625b11c81e5b652b8e885157906566a88194a7b16e95ddd0feee0ac81d20f3be"
+    }
+  },
+  "surahs.json": {
+    "nameArabic": {
+      "count": 114,
+      "sha256": "653173f02120ef567bc46a3b3cf7306cc9644df1b07452f3efbf34fc20fb1c6d"
+    }
+  },
+  "useful_hadiths.json": {
+    "iman": {
+      "count": 3,
+      "sha256": "d8e8412355d3600e05c63f82619c491aa82d4d60b1f77e088a85a533a3dd4db3"
+    },
+    "akhlaq": {
+      "count": 3,
+      "sha256": "ebb544b2423090599870bcda8b38a4068b443e4a3f211fc1996c674ffa089809"
+    },
+    "family": {
+      "count": 3,
+      "sha256": "8dcb093f77155dcb98a1a305da56d09d8828299b13693b13755bdd1ae8128561"
+    },
+    "earning": {
+      "count": 2,
+      "sha256": "962446c9b5f0b88c3ed79a04fc1c90561227053f434b6f91918ecb8722d5042c"
+    },
+    "patience": {
+      "count": 2,
+      "sha256": "71c061ae0ded16d4871b898f5ba5420236e4e4ec2202eb016efe1d0c4d2bd294"
+    },
+    "knowledge": {
+      "count": 2,
+      "sha256": "5ac93e15e8dab8b1f8fe97f3b7b0b9bc6d14bc81a7b0e5ce0ce2a7d0fd6c6407"
+    },
+    "dua": {
+      "count": 2,
+      "sha256": "a4a076f417981a115851c266cdea7ca08f0a0fa3f6f20448c77bc2c57ec78590"
+    },
+    "bukhari": {
+      "count": 2,
+      "sha256": "993d05de1cd1cd82e0cf5ea50f7bba99838eb02c4243bf15793e49f70c22f0b7"
+    },
+    "muslim": {
+      "count": 1,
+      "sha256": "72f80dd623d311e7e5bb851d63fb4947582f828cd68577905c1075511425fb93"
+    },
+    "tirmidhi": {
+      "count": 1,
+      "sha256": "ae54d05a5f998d6e5140edaf41e595f64fc92fd70ab4e0b80240d1fb2efd71ee"
+    },
+    "abudawood": {
+      "count": 1,
+      "sha256": "aa8c253f4a310d1baf23da60302060dd5cba100b5a71e5146ab37068a86c5051"
+    }
+  }
+}
