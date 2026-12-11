@@ -1,0 +1,76 @@
+{
+ "module": "duas",
+ "schema": 1,
+ "categories": [
+  {
+   "id": "quran",
+   "title": {
+    "en": "From the Quran",
+    "bn": "কুরআনের দোয়া",
+    "ar": "أدعية القرآن"
+   }
+  },
+  {
+   "id": "morning_evening",
+   "title": {
+    "en": "Morning and evening",
+    "bn": "সকাল ও সন্ধ্যা",
+    "ar": "أذكار الصباح والمساء"
+   }
+  },
+  {
+   "id": "dhikr",
+   "title": {
+    "en": "Daily dhikr",
+    "bn": "প্রতিদিনের যিকির",
+    "ar": "الذكر المطلق"
+   }
+  },
+  {
+   "id": "home_mosque",
+   "title": {
+    "en": "Home and mosque",
+    "bn": "ঘর ও মসজিদ",
+    "ar": "المنزل والمسجد"
+   }
+  },
+  {
+   "id": "occasions",
+   "title": {
+    "en": "Food, sleep, travel",
+    "bn": "খাওয়া, ঘুম, সফর",
+    "ar": "الطعام والنوم والسفر"
+   }
+  },
+  {
+   "id": "hardship",
+   "title": {
+    "en": "In difficulty",
+    "bn": "বিপদের সময়",
+    "ar": "عند الشدة"
+   }
+  },
+  {
+   "id": "general",
+   "title": {
+    "en": "Duas of the Prophet",
+    "bn": "নবীজির দোয়া",
+    "ar": "الأدعية المأثورة"
+   }
+  }
+ ],
+ "sources": {
+  "quran": {
+   "name": "Tanzil.net and QuranEnc.com",
+   "url": "https://quranenc.com",
+   "license": "See Quran sources"
+  },
+  "hadeethenc": {
+   "name": "HadeethEnc.com",
+   "url": "https://hadeethenc.com",
+   "license": "Republished unchanged, source named",
+   "retrieved": "2026-12-11"
+  }
+ },
+ "items": []
+}

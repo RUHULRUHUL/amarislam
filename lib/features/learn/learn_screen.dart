@@ -10,6 +10,17 @@ class LearnScreen extends StatelessWidget {
     appBar: AppBar(title: Text('tab_learn'.tr)),
     body: ListView(
       children: [
+        for (final (module, icon) in const [
+          ('duas', Icons.volunteer_activism_rounded),
+          ('kalimas', Icons.format_quote_rounded),
+          ('names', Icons.auto_awesome_rounded),
+        ])
+          ListTile(
+            leading: Icon(icon),
+            title: Text('module_$module'.tr),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => Get.toNamed(Routes.contentPath(module)),
+          ),
         ListTile(
           leading: const Icon(Icons.auto_stories_rounded),
           title: Text('hadith'.tr),

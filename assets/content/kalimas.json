@@ -1,0 +1,23 @@
+{
+ "module": "kalimas",
+ "schema": 1,
+ "categories": [
+  {
+   "id": "kalimas",
+   "title": {
+    "en": "Six Kalimas",
+    "bn": "ছয় কালিমা",
+    "ar": "الكلمات الست"
+   }
+  }
+ ],
+ "sources": {
+  "wikipedia": {
+   "name": "Wikipedia contributors",
+   "url": "https://www.wikipedia.org",
+   "license": "CC BY-SA 4.0",
+   "retrieved": "2026-12-11"
+  }
+ },
+ "items": []
+}

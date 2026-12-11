@@ -1,5 +1,8 @@
 import 'package:amarislam/app/coming_soon_screen.dart';
 import 'package:amarislam/core/widgets/state_views.dart';
+import 'package:amarislam/features/content/content_item_screen.dart';
+import 'package:amarislam/features/content/content_list_screen.dart';
+import 'package:amarislam/features/content/content_repository.dart';
 import 'package:amarislam/features/hadith/hadith_controller.dart';
 import 'package:amarislam/features/hadith/hadith_list_screen.dart';
 import 'package:amarislam/features/quran/quran_controller.dart';
@@ -66,4 +69,26 @@ class _HadithCategoryRouteScreenState extends State<HadithCategoryRouteScreen> {
         ? const ComingSoonScreen()
         : const Scaffold(body: LoadingView());
   });
+}
+
+class ContentRouteScreen extends StatefulWidget {
+  const ContentRouteScreen({super.key});
+
+  @override
+  State<ContentRouteScreen> createState() => _ContentRouteScreenState();
+}
+
+class _ContentRouteScreenState extends State<ContentRouteScreen> {
+  final String module = Get.parameters['module'] ?? '';
+  final String? item = Get.parameters['item'];
+
+  @override
+  Widget build(BuildContext context) {
+    if (!ContentRepository.modules.contains(module)) {
+      return const ComingSoonScreen();
+    }
+    return item == null
+        ? ContentListScreen(module: module)
+        : ContentItemScreen(module: module, id: item!);
+  }
 }

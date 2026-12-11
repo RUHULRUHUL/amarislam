@@ -7,6 +7,10 @@
 | Quran Arabic text | `assets/quran/*.json` | Tanzil Project, Uthmani 1.1 (tanzil.net) | CC BY 3.0; no changes allowed; credit, link and notice required | Done: shown in Quran sources and licences, notice in `assets/quran/LICENSE-tanzil.txt` |
 | Bangla translation | `assets/quran/*.json` | Rowwad Translation Center, via QuranEnc.com, v1.1.4 | Republish unchanged, name publisher and source, state version | Keep up to date with new versions. QuranEnc states no commercial terms: ask before monetising |
 | English translation | `assets/quran/*.json` | Saheeh International (listed as Noor International Center), via QuranEnc.com, v1.1.2 | Same QuranEnc terms | Same as above |
+| Duas from hadith (74) | `content/duas.json` | HadeethEnc.com API, Arabic, Bangla, English, with grade | Republish unchanged, name the source, state the version, keep up to date, no inappropriate ads (their terms page). The API gives no version number, so the retrieval date is recorded | Scholar review. Confirm the terms before release |
+| Quran duas (16) | `content/duas.json` (verse numbers only) | Text from `assets/quran/` | As the Quran rows above. Titles were written for this app | Review titles |
+| Six Kalimas | `content/kalimas.json` | English and Bangla Wikipedia, revision links per item | CC BY-SA 4.0 | Scholar review; supply Bangla meaning for 3 and 4 |
+| 99 Names | `content/names.json` | Bangla and English Wikipedia, revision links per item | CC BY-SA 4.0 | Scholar review; supply English meaning for 84 |
 | Surah metadata | `assets/json/surahs.json` | Unknown | Unknown | Confirm |
 | Hadith texts (22) | `assets/json/useful_hadiths.json` | References given per item | Translation licence unknown; no grade field | Scholar review |
 | Hadith book list | `assets/json/hadith_books.json` | Unknown | – | Counts do not match bundled content |

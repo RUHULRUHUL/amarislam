@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:amarislam/core/connectivity_service.dart';
+import 'package:amarislam/features/content/content_repository.dart';
 import 'package:amarislam/features/quran/audio/audio_cache.dart';
 import 'package:amarislam/features/quran/audio/quran_audio.dart';
 import 'package:amarislam/features/quran/quran_repository.dart';
@@ -35,6 +36,7 @@ class DependencyInjection extends Bindings {
         ),
       ),
     );
+    registerContent(favourites: ContentFavourites(hive.miscBox));
     // fenix: recreate after GetX disposes them along with a route.
     Get.lazyPut(() => HomeController(), fenix: true);
     Get.lazyPut(() => QuranController(), fenix: true);
@@ -48,6 +50,15 @@ class DependencyInjection extends Bindings {
     Get.put(QuranRepository(), permanent: true);
     Get.put(store, permanent: true);
     Get.put(QuranAudio(Get.find<Preferences>(), cache), permanent: true);
+  }
+
+  /// Learning content and the items the user saved.
+  static void registerContent({
+    required ContentFavourites favourites,
+    ContentRepository? repository,
+  }) {
+    Get.put(repository ?? ContentRepository(), permanent: true);
+    Get.put(favourites, permanent: true);
   }
 
   /// Language, theme and settings. Needed before the first frame.

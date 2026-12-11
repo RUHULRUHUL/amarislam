@@ -87,7 +87,11 @@ class HomeController extends GetxController {
   //quick access items
   static const categories = [
     IslamicCategoryModel('cat_quran', Icons.menu_book_rounded, '/quran'),
-    IslamicCategoryModel('cat_dua', Icons.volunteer_activism_rounded, '/dua'),
+    IslamicCategoryModel(
+      'cat_dua',
+      Icons.volunteer_activism_rounded,
+      '/content/duas',
+    ),
     IslamicCategoryModel('cat_namaz', Icons.mosque_rounded, '/namaz'),
     IslamicCategoryModel('cat_qibla', Icons.explore_rounded, '/qiblaScreen'),
     IslamicCategoryModel('cat_hadith', Icons.auto_stories_rounded, '/hadith'),
@@ -97,7 +101,7 @@ class HomeController extends GetxController {
     IslamicCategoryModel(
       'cat_names',
       Icons.auto_awesome_rounded,
-      '/names-of-allah',
+      '/content/names',
     ),
     IslamicCategoryModel(
       'cat_calendar',

@@ -21,7 +21,7 @@ Newest entry goes at the top of the log. Read this file before starting any work
 | 1 | App foundation | Built and tested on phone 2026-12-11. Open: commit, first CI run, tab names (D1) |
 | 2 | Localization, theme, settings shell (Gate G2) | Built and tested on phone 2026-12-11. Open: emulator run, CI, privacy policy URL |
 | 3 | Quran reader and audio | Built and tested on phone 2026-12-11. Open: emulator run, CI result, phone-call interruption and headphone unplug |
-| 4 | Local learning content | Not started |
+| 4 | Local learning content | In progress: framework, Duas, Kalimas, 99 Names built and tested on phone (all content pending review). Open: emulator run, CI result, reviewer, remaining modules |
 | 5 | Prayer times, Qibla, Hijri, Ramadan | Not started |
 | 6 | Tools and learning games | Not started |
 | 7 | Firebase project and security | Not started |
@@ -58,6 +58,25 @@ Newest entry goes at the top of the log. Read this file before starting any work
 - (open) `cached_network_image`, `flutter_svg` and `shimmer` look unused in `pubspec.yaml`.
 
 ## Log
+
+### 2026-12-11 — Phase 4, part 1: phone test before commit (owner asked to test, commit and push)
+- Fixed: in Arabic, the 99 Names list showed each name twice.
+- Fixed: the item page did not leave room for the system navigation bar at the bottom.
+- Checks: `dart format`, `flutter analyze` (0 issues), 263 tests pass; prod release build contains no pending items.
+- Phone, dev build: Duas list, categories, search, saved items; Quran and hadith duas; translation toggle; share sheet; reference link; report draft (subject and body); Kalimas; 99 Names; Home tiles; Bangla and Arabic (right to left); all three modules offline after a restart, saved item kept.
+- Phone, release build (upgrade install): all three modules show "waiting for review"; Quran reading data kept; no errors in logcat.
+- Not run: emulator, TalkBack, large system font on the phone (covered by tests only).
+- Screenshots in `docs/phase4/screenshots/`.
+
+### 2026-12-11 — Phase 4, part 1: content framework, Duas, Kalimas, 99 Names (approved by owner)
+- Owner's decisions: Salah methodology (D2) is **Hanafi**; **no reviewer yet**, so all content is "pending", visible in dev/staging and absent from release builds; content comes from open sources; framework and Duas first.
+- Content: 90 duas (16 from the Quran, 74 from HadeethEnc.com, sahih or hasan only, incl. morning/evening, food, sleep, travel), Six Kalimas and 99 Names (Wikipedia, CC BY-SA 4.0). Built by `tool/build_content.py`.
+- Gaps, left blank and not filled in by hand: Kalima 3 and 4 have no Bangla meaning (the Bangla Wikipedia text does not match the Arabic); name 84 has no English meaning; 4 HadeethEnc entries skipped for lack of a translation.
+- App: list with search, categories and saved items; item page with references, grade, source, share, text controls and "Report a content issue". Learn tab and the Home "Dua & Azkar" and "99 Names" tiles open them.
+- Checks: `flutter analyze` 0 issues, 261 tests pass (includes content validation, which CI runs); prod APK checked to contain no pending items.
+- Phone testing: see the entry above.
+- Not yet built: Salah, Wudu and Ghusl, Hajj and Umrah, manners, daily quotes, stories, food, Zikir phrase library.
+- Needed from owner: a reviewer; an email address for content reports (`AppInfo.contentReportEmail` is empty).
 
 ### 2026-12-11 — Phase 3: full check before commit (owner asked to test, commit and push)
 - Fixed: when a verse could not load (offline), the player silently skipped to a later verse. It now stays, closes and shows an error. `just_audio` 0.9.46 → 0.10.6, which no longer skips by itself.

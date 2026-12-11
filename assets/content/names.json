@@ -1,0 +1,23 @@
+{
+ "module": "names",
+ "schema": 1,
+ "categories": [
+  {
+   "id": "names",
+   "title": {
+    "en": "99 Names",
+    "bn": "৯৯টি নাম",
+    "ar": "الأسماء الحسنى"
+   }
+  }
+ ],
+ "sources": {
+  "wikipedia": {
+   "name": "Wikipedia contributors",
+   "url": "https://www.wikipedia.org",
+   "license": "CC BY-SA 4.0",
+   "retrieved": "2026-12-11"
+  }
+ },
+ "items": []
+}

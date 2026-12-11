@@ -53,6 +53,15 @@ Boxes: `settingsBox`, `bookmarkBox`, `hadithBookmarkBox`, `miscBox`, `cacheBox`,
 - `ReadingStore` holds last read (`miscBox`), bookmarks (`bookmarkBox`, key `surah_ayah`), favourites, progress and daily goal (`progressBox`).
 - `QuranAudio` is the one player. A surah screen stops recitation when it closes. `AudioCache` keeps played files in the app support folder and removes the oldest past the user's limit.
 
+## Learning content
+
+- `content/<module>.json` holds every item with `reviewStatus`, `reviewer`, `contentVersion` and `references`. Bundled in dev and staging only.
+- `assets/content/<module>.json` holds the approved items and is what release builds contain. Do not edit it by hand.
+- To approve an item: in `content/`, set `reviewStatus` to `approved` and `reviewer` to the person's name, then run `python -I -X utf8 tool/build_content.py --publish .`. A test fails if the two folders disagree.
+- To rebuild from sources: `python -I -X utf8 tool/build_content.py <download folder> .`. An approval is kept only while the item's text is unchanged.
+- Quran items store verse numbers; the text comes from `assets/quran/`.
+- Salah content (later) follows the Hanafi method (owner's decision D2); known differences are labelled.
+
 ## Build flavors
 
 | Flavor | applicationId | Command |

@@ -32,10 +32,15 @@ class Routes {
   static const String notFound = '/coming-soon';
 
   static const String quranSearch = '/quran-search';
+  static const String content = '/content/:module';
+  static const String contentItem = '/content/:module/:item';
 
   static String surahPath(int number, {int? ayah}) =>
       ayah == null ? '/quran/$number' : '/quran/$number?ayah=$ayah';
   static String hadithCategoryPath(String id) => '/hadith/category/$id';
+  static String contentPath(String module) => '/content/$module';
+  static String contentItemPath(String module, String item) =>
+      '/content/$module/$item';
 
   static final GetPage<dynamic> unknown = GetPage(
     name: notFound,
@@ -54,6 +59,8 @@ class Routes {
     GetPage(name: hadithScreen, page: () => const HadithScreen()),
     GetPage(name: quranScreen, page: () => const QuranScreen()),
     GetPage(name: surah, page: () => const SurahRouteScreen()),
+    GetPage(name: content, page: () => const ContentRouteScreen()),
+    GetPage(name: contentItem, page: () => const ContentRouteScreen()),
     GetPage(
       name: quranSearch,
       page: () => QuranSearchScreen(

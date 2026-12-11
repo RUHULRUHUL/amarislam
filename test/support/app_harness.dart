@@ -5,6 +5,7 @@ import 'dart:io';
 import 'package:amarislam/app/app.dart';
 import 'package:amarislam/app/bindings.dart';
 import 'package:amarislam/core/connectivity_service.dart';
+import 'package:amarislam/features/content/content_repository.dart';
 import 'package:amarislam/features/home/home_controller.dart';
 import 'package:amarislam/features/profile/profile_controller.dart';
 import 'package:amarislam/features/quran/audio/audio_cache.dart';
@@ -110,6 +111,7 @@ Future<Preferences> pumpScreen(
   double systemTextScale = 1,
   Size size = const Size(360, 640),
   Stream<List<ConnectivityResult>>? network,
+  bool showPending = true,
 }) async {
   tester.view.physicalSize = size;
   tester.view.devicePixelRatio = 1;
@@ -119,6 +121,7 @@ Future<Preferences> pumpScreen(
 
   late Preferences prefs;
   late ReadingStore store;
+  late ContentFavourites favourites;
   await tester.runAsync(() async {
     // In memory, so writes made by the widgets finish inside the test.
     prefs = Preferences(
@@ -136,6 +139,9 @@ Future<Preferences> pumpScreen(
       ),
       clock: () => DateTime(2026, 12, 11, 10, 30),
     );
+    favourites = ContentFavourites(
+      await Hive.openBox('content$n', bytes: Uint8List(0)),
+    );
     for (final asset in _assets) {
       await rootBundle.loadString(asset);
     }
@@ -147,6 +153,14 @@ Future<Preferences> pumpScreen(
   DependencyInjection.registerQuran(
     store: store,
     cache: AudioCache(() async => Directory('${_dir.path}/recitation')),
+  );
+  // Read from disk: drafts are not bundled in the default (prod) flavor.
+  DependencyInjection.registerContent(
+    favourites: favourites,
+    repository: ContentRepository(
+      load: (path) async => File(path).readAsStringSync(),
+      showPending: showPending,
+    ),
   );
   Get.put(
     ConnectivityService(

@@ -2,6 +2,16 @@
 
 Plan requirement, where it is built, and how it is checked. "Phone" means the release or dev build on the Infinix X6885, 2026-12-11; screenshots in `docs/phase2/screenshots/`.
 
+## Phase 4 — Local learning content (part 1)
+
+| Requirement | Code | Automated check | Phone |
+|---|---|---|---|
+| Schema: id, localized text, references, review status, reviewer, version | `content/`, `features/content/content_repository.dart` | `content_schema_test` | — |
+| Release builds exclude unapproved items | `pubspec.yaml` flavors, `ContentRepository` | `content_schema_test`; prod APK listed | Release build shows "waiting for review" |
+| Lazy loader, search, saved items, share, font controls, report issue | `features/content/` | `content_screens_test` (share and report: not covered) | Pass (dev build); offline |
+| Duas, Azkar, Kalimas, 99 Names | `content/` | `content_schema_test`, `content_screens_test` | Pass, en/bn/ar, offline |
+| Zikir phrase library, Salah, Wudu, Ghusl, Hajj, manners, quotes, stories, food | — | — | Not built |
+
 ## Phase 2 — Localization, theme and settings shell
 
 | # | Requirement | Code | Automated check | Phone |

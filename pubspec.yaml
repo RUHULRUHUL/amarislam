@@ -94,6 +94,13 @@ flutter:
     - assets/icons/
     - assets/json/
     - assets/quran/
+    # Reviewed learning content, in every build.
+    - assets/content/
+    # All drafts, only in the builds used for testing and review.
+    - path: content/
+      flavors:
+        - dev
+        - staging
     - assets/fonts/OFL-amiri.txt
     - assets/fonts/OFL-hindsiliguri.txt
     - assets/fonts/OFL-poppins.txt
