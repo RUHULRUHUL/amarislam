@@ -159,10 +159,7 @@ class SurahDetailsController extends GetxController {
       audioPlayer.play();
     } catch (e) {
       AppLog.error('surah_detail_controller', e);
-      Get.snackbar(
-        "Error",
-        "Error playing audio. Please check your connection.",
-      );
+      Get.snackbar('error'.tr, 'audio_error'.tr);
     }
   }
 
@@ -189,8 +186,8 @@ class SurahDetailsController extends GetxController {
   void saveLastRead(int surahNumber, int ayahNumber) {
     HiveHelper().saveLastRead(surahNumber, ayahNumber);
     Get.snackbar(
-      "Success",
-      "Marked as last read",
+      'success'.tr,
+      'marked_last_read'.tr,
       snackPosition: SnackPosition.BOTTOM,
     );
   }
@@ -202,8 +199,8 @@ class SurahDetailsController extends GetxController {
       ),
     );
     Get.snackbar(
-      "Copied",
-      "Copied to clipboard",
+      'success'.tr,
+      'copied'.tr,
       snackPosition: SnackPosition.BOTTOM,
     );
   }

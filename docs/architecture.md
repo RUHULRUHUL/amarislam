@@ -10,8 +10,8 @@ lib/
   data/           repository implementations
   storage/        Hive boxes and schema migrations
   features/<x>/   screens, controllers and models of one feature
-  theme/          colours and ThemeData
-  localization/   Phase 2
+  theme/          colour tokens, fonts, ThemeData, theme controller
+  localization/   en/bn/ar strings, language controller, digit and date formats
   sync/           Phase 8
   notifications/  Phase 10
 ```
@@ -24,6 +24,14 @@ lib/
 4. Log only through `AppLog`. No names, locations, reading history, tokens or content.
 5. Every loading, empty and error state uses the widgets in `core/widgets/state_views.dart`.
 6. Quran Arabic text is never altered. `test/arabic_integrity_test.dart` enforces it.
+7. Every user-facing string is a key used with `.tr`, present in `en.dart`, `bn.dart` and `ar.dart`. `test/no_literal_ui_strings_test.dart` fails on literals.
+8. Colours come from `context.colors` (`docs/theme-tokens.md`). `test/no_hardcoded_colors_test.dart` enforces it.
+9. Layouts use directional values (`EdgeInsetsDirectional`, `AlignmentDirectional`, `TextAlign.start`) so Arabic mirrors. Arabic content sets `textDirection: TextDirection.rtl` itself.
+10. Numbers, times and dates shown to the user go through the helpers in `localization/locale_controller.dart`.
+
+## Language and settings
+
+`Preferences` (Hive `preferencesBox`) is the only store for settings. `LocaleController` and `ThemeController` expose them and apply changes without a restart. Do not call `Get.updateLocale`; use `LocaleController.setLanguage`.
 
 ## Controller disposal checklist (check in review)
 
@@ -36,7 +44,7 @@ Every linkable screen has a named route. Items use path parameters: `/quran/:sur
 
 ## Storage
 
-Boxes: `settingsBox`, `bookmarkBox`, `hadithBookmarkBox`, `miscBox`, `cacheBox`, `progressBox`, `syncMetaBox`, `historyBox` (legacy). Schema changes are a new entry in `HiveHelper.migrations`; never edit a shipped one.
+Boxes: `settingsBox`, `bookmarkBox`, `hadithBookmarkBox`, `miscBox`, `cacheBox`, `progressBox`, `syncMetaBox`, `preferencesBox`, `historyBox` (legacy). Schema changes are a new entry in `HiveHelper.migrations`; never edit a shipped one.
 
 ## Build flavors
 
@@ -49,3 +57,5 @@ Boxes: `settingsBox`, `bookmarkBox`, `hadithBookmarkBox`, `miscBox`, `cacheBox`,
 ## Checks
 
 `dart format lib test`, `flutter analyze`, `flutter test`. CI (`.github/workflows/ci.yml`) runs them plus a debug build on every push.
+
+Screenshot tests (`test/golden_test.dart`) are compared on Windows only, because font rendering differs on the Linux CI machine. After an intended visual change: `flutter test test/golden_test.dart --update-goldens`, then look at the changed images in `test/goldens/`.

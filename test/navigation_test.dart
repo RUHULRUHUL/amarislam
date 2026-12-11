@@ -3,7 +3,6 @@ import 'dart:async';
 import 'package:amarislam/app/coming_soon_screen.dart';
 import 'package:amarislam/app/routes.dart';
 import 'package:amarislam/app/shell_screen.dart';
-import 'package:amarislam/core/connectivity_service.dart';
 import 'package:amarislam/features/learn/learn_screen.dart';
 import 'package:amarislam/features/more/more_screen.dart';
 import 'package:amarislam/features/settings/settings_screen.dart';
@@ -11,37 +10,18 @@ import 'package:connectivity_plus/connectivity_plus.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:get/get.dart';
-import 'package:shared_preferences/shared_preferences.dart';
+
+import 'support/app_harness.dart';
 
 void main() {
+  useAppStorage();
+
   late StreamController<List<ConnectivityResult>> network;
+  setUp(() => network = StreamController.broadcast());
+  tearDown(() => network.close());
 
-  setUp(() {
-    SharedPreferences.setMockInitialValues({});
-    network = StreamController();
-    Get.put(
-      ConnectivityService(
-        changes: network.stream,
-        check: () async => [ConnectivityResult.wifi],
-      ),
-    );
-  });
-
-  tearDown(() async {
-    Get.reset();
-    await network.close();
-  });
-
-  Future<void> start(WidgetTester tester, Widget home) async {
-    await tester.pumpWidget(
-      GetMaterialApp(
-        home: home,
-        getPages: Routes.pages,
-        unknownRoute: Routes.unknown,
-      ),
-    );
-    await tester.pumpAndSettle();
-  }
+  Future<void> start(WidgetTester tester, Widget home) =>
+      pumpScreen(tester, home, network: network.stream);
 
   // Stand-ins for Home, Quran and Explore, which load assets and timers.
   const shell = BottomNavScreen(
@@ -71,6 +51,7 @@ void main() {
     await tester.tap(find.text('Settings'));
     await tester.pumpAndSettle();
     expect(find.byType(SettingsScreen), findsOneWidget);
+    await closeApp(tester);
   });
 
   testWidgets('offline banner follows the network', (tester) async {
@@ -84,6 +65,7 @@ void main() {
     network.add([ConnectivityResult.mobile]);
     await tester.pumpAndSettle();
     expect(find.text('You are offline'), findsNothing);
+    await closeApp(tester);
   });
 
   testWidgets('a link to a missing feature does not dead-end', (tester) async {
@@ -91,6 +73,7 @@ void main() {
     unawaited(Get.toNamed('/zakat'));
     await tester.pumpAndSettle();
     expect(find.byType(ComingSoonScreen), findsOneWidget);
+    await closeApp(tester);
   });
 
   test('item paths match the registered route patterns', () {

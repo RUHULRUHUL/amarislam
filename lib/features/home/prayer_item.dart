@@ -1,24 +1,18 @@
 import 'package:flutter/material.dart';
 
 class PrayerItem {
-  final String name;
+  /// Translation key: fajr, dhuhr, asr, maghrib or isha.
+  final String key;
   final DateTime time;
 
-  PrayerItem({required this.name, required this.time});
+  const PrayerItem({required this.key, required this.time});
 }
 
 class IslamicCategoryModel {
-  final int id;
-  final String title;
-  final String subtitle;
+  /// Translation key of the title; the subtitle is `<key>_sub`.
+  final String key;
   final IconData icon;
   final String route;
 
-  const IslamicCategoryModel({
-    required this.id,
-    required this.title,
-    required this.subtitle,
-    required this.icon,
-    required this.route,
-  });
+  const IslamicCategoryModel(this.key, this.icon, this.route);
 }

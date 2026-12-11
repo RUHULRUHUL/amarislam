@@ -1,360 +1,383 @@
 import 'dart:io';
-import 'package:amarislam/theme/app_color.dart';
+
+import 'package:amarislam/app/routes.dart';
+import 'package:amarislam/core/constants/app_info.dart';
+import 'package:amarislam/features/profile/profile_controller.dart';
 import 'package:amarislam/features/settings/settings_controller.dart';
+import 'package:amarislam/localization/app_language.dart';
+import 'package:amarislam/localization/locale_controller.dart';
+import 'package:amarislam/storage/preferences.dart';
+import 'package:amarislam/theme/app_fonts.dart';
+import 'package:amarislam/theme/app_palette.dart';
+import 'package:amarislam/theme/app_theme.dart';
+import 'package:amarislam/theme/theme_controller.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
-class SettingsScreen extends StatefulWidget {
+/// Shows the Arabic size. Deliberately not translated.
+const _arabicSample = 'بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ';
+
+class SettingsScreen extends StatelessWidget {
   const SettingsScreen({super.key});
 
   @override
-  State<SettingsScreen> createState() => _SettingsScreenState();
+  Widget build(BuildContext context) {
+    final settings = Get.find<SettingsController>();
+    final theme = Get.find<ThemeController>();
+
+    return Scaffold(
+      appBar: AppBar(title: Text('settings'.tr)),
+      body: ListView(
+        padding: const EdgeInsets.all(16),
+        children: [
+          const _ProfileCard(),
+          _Section('appearance'.tr, [
+            Obx(
+              () => _ChoiceTile<AppLanguage>(
+                icon: Icons.language_rounded,
+                title: 'language'.tr,
+                value: l10n.language.value,
+                options: AppLanguage.values,
+                label: (v) => v.nativeName,
+                onChanged: l10n.setLanguage,
+              ),
+            ),
+            Obx(
+              () => _ChoiceTile<ThemeMode>(
+                icon: Icons.dark_mode_outlined,
+                title: 'theme'.tr,
+                value: theme.mode.value,
+                options: ThemeMode.values,
+                label: (v) => 'theme_${v.name}'.tr,
+                onChanged: theme.setMode,
+              ),
+            ),
+            Obx(
+              () => _ChoiceTile<AccentPreset>(
+                icon: Icons.palette_outlined,
+                title: 'accent'.tr,
+                value: theme.accent.value,
+                options: AccentPreset.values,
+                label: (v) => 'accent_${v.name}'.tr,
+                swatch: (v) => v.seed,
+                onChanged: theme.setAccent,
+              ),
+            ),
+            Obx(
+              () => _ChoiceTile<DigitStyle>(
+                icon: Icons.pin_outlined,
+                title: 'digits'.tr,
+                value: l10n.digitStyle.value,
+                options: DigitStyle.values,
+                label: (v) => 'digits_${v.name}'.tr,
+                onChanged: l10n.setDigitStyle,
+              ),
+            ),
+            Obx(
+              () => _ScaleTile(
+                icon: Icons.format_size_rounded,
+                title: 'text_size'.tr,
+                value: settings.textScale.value,
+                onChanged: settings.setTextScale,
+              ),
+            ),
+          ]),
+          _Section('reading'.tr, [
+            Obx(
+              () => _ScaleTile(
+                icon: Icons.menu_book_rounded,
+                title: 'arabic_size'.tr,
+                value: settings.arabicScale.value,
+                onChanged: settings.setArabicScale,
+                preview: Text(
+                  _arabicSample,
+                  textDirection: TextDirection.rtl,
+                  textAlign: TextAlign.center,
+                  style: TextStyle(
+                    fontFamily: AppFonts.quran,
+                    fontSize: 22 * settings.arabicScale.value,
+                    height: 1.8,
+                  ),
+                ),
+              ),
+            ),
+            Obx(
+              () => SwitchListTile(
+                secondary: const Icon(Icons.translate_rounded),
+                title: Text('show_bangla'.tr),
+                value: settings.showBangla.value,
+                onChanged: settings.setShowBangla,
+              ),
+            ),
+            Obx(
+              () => SwitchListTile(
+                secondary: const Icon(Icons.translate_rounded),
+                title: Text('show_english'.tr),
+                value: settings.showEnglish.value,
+                onChanged: settings.setShowEnglish,
+              ),
+            ),
+          ]),
+          _Section('accessibility'.tr, [
+            Obx(
+              () => SwitchListTile(
+                secondary: const Icon(Icons.format_bold_rounded),
+                title: Text('bold_text'.tr),
+                value: settings.boldText.value,
+                onChanged: settings.setBoldText,
+              ),
+            ),
+            Obx(
+              () => SwitchListTile(
+                secondary: const Icon(Icons.animation_rounded),
+                title: Text('reduce_motion'.tr),
+                value: settings.reduceMotion.value,
+                onChanged: settings.setReduceMotion,
+              ),
+            ),
+          ]),
+          // Wired in Phase 10.
+          _Section('notifications'.tr, [
+            for (final key in const [
+              'notify_prayer',
+              'notify_daily',
+              'notify_zikr',
+              'notify_ramadan',
+              'notify_events',
+            ])
+              SwitchListTile(
+                secondary: const Icon(Icons.notifications_none_rounded),
+                title: Text(key.tr),
+                subtitle: Text('available_later'.tr),
+                value: false,
+                onChanged: null,
+              ),
+          ]),
+          // Wired in Phase 11.
+          _Section('local_data'.tr, [
+            ListTile(
+              enabled: false,
+              leading: const Icon(Icons.storage_rounded),
+              title: Text('manage_data'.tr),
+              subtitle: Text('available_later'.tr),
+            ),
+          ]),
+          _Section('about_section'.tr, [
+            _LinkTile(
+              Icons.info_outline_rounded,
+              'about'.tr,
+              () => _showAbout(context),
+            ),
+            _LinkTile(
+              Icons.policy_outlined,
+              'privacy_policy'.tr,
+              settings.openPrivacyPolicy,
+            ),
+            _LinkTile(
+              Icons.star_border_rounded,
+              'rate_app'.tr,
+              settings.rateApp,
+            ),
+            _LinkTile(
+              Icons.share_outlined,
+              'invite_friends'.tr,
+              settings.shareApp,
+            ),
+            ListTile(
+              leading: const Icon(Icons.tag_rounded),
+              title: Text('version'.tr),
+              subtitle: Obx(() => Text(l10n.number(AppInfo.version))),
+            ),
+          ]),
+          const SizedBox(height: 24),
+          Text(
+            'made_for_ummah'.tr,
+            textAlign: TextAlign.center,
+            style: TextStyle(
+              color: context.colors.onSurfaceVariant,
+              fontSize: 12,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  void _showAbout(BuildContext context) => showDialog<void>(
+    context: context,
+    builder: (context) => AlertDialog(
+      scrollable: true,
+      title: Text('about'.tr),
+      content: Text('about_text'.tr),
+      actions: [
+        TextButton(
+          onPressed: () => Navigator.pop(context),
+          child: Text('ok'.tr),
+        ),
+      ],
+    ),
+  );
 }
 
-class _SettingsScreenState extends State<SettingsScreen> {
-  String? imagePath;
+class _ProfileCard extends StatelessWidget {
+  const _ProfileCard();
 
   @override
   Widget build(BuildContext context) {
-    final SettingsController controller = Get.put(SettingsController());
-
-    return Scaffold(
-      backgroundColor: const Color(0xFFF8F9FA),
-      appBar: AppBar(
-        backgroundColor: Colors.white,
-        elevation: 0,
-        centerTitle: true,
-        leading: IconButton(
-          icon: const Icon(
-            Icons.arrow_back_ios_new_rounded,
-            color: Colors.black,
+    final profile = Get.find<ProfileController>();
+    return Card(
+      child: Obx(() {
+        final image = profile.imagePath.value;
+        final name = profile.name.value;
+        return ListTile(
+          contentPadding: const EdgeInsets.all(12),
+          leading: CircleAvatar(
+            radius: 28,
+            backgroundColor: context.colors.primaryContainer,
+            backgroundImage: image == null ? null : FileImage(File(image)),
+            child: image == null
+                ? Icon(Icons.person, color: context.colors.onPrimaryContainer)
+                : null,
           ),
-          onPressed: () => Get.back(),
-        ),
-        title: const Text(
-          "Settings",
+          title: Text(name.isEmpty ? 'your_profile'.tr : name),
+          subtitle: Text('edit_profile'.tr),
+          trailing: const Icon(Icons.chevron_right),
+          onTap: () => Get.toNamed(Routes.nameSetScreen),
+        );
+      }),
+    );
+  }
+}
+
+class _Section extends StatelessWidget {
+  const _Section(this.title, this.children);
+
+  final String title;
+  final List<Widget> children;
+
+  @override
+  Widget build(BuildContext context) => Column(
+    crossAxisAlignment: CrossAxisAlignment.stretch,
+    children: [
+      Padding(
+        padding: const EdgeInsetsDirectional.fromSTEB(8, 20, 8, 8),
+        child: Text(
+          title,
           style: TextStyle(
-            color: AppColor.textBlack,
-            fontWeight: FontWeight.bold,
+            fontWeight: FontWeight.w600,
+            color: context.colors.primary,
           ),
         ),
       ),
-      body: Obx(
-        () => ListView(
-          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 20),
+      Card(child: Column(children: children)),
+    ],
+  );
+}
+
+class _LinkTile extends StatelessWidget {
+  const _LinkTile(this.icon, this.title, this.onTap);
+
+  final IconData icon;
+  final String title;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) => ListTile(
+    leading: Icon(icon),
+    title: Text(title),
+    trailing: const Icon(Icons.chevron_right),
+    onTap: onTap,
+  );
+}
+
+class _ChoiceTile<T> extends StatelessWidget {
+  const _ChoiceTile({
+    required this.icon,
+    required this.title,
+    required this.value,
+    required this.options,
+    required this.label,
+    required this.onChanged,
+    this.swatch,
+  });
+
+  final IconData icon;
+  final String title;
+  final T value;
+  final List<T> options;
+  final String Function(T) label;
+  final ValueChanged<T> onChanged;
+  final Color Function(T)? swatch;
+
+  @override
+  Widget build(BuildContext context) => ListTile(
+    leading: Icon(icon),
+    title: Text(title),
+    subtitle: Text(label(value)),
+    trailing: const Icon(Icons.chevron_right),
+    onTap: () async {
+      final picked = await showDialog<T>(
+        context: context,
+        builder: (context) => SimpleDialog(
+          title: Text(title),
           children: [
-            // --- User Profile Section ---
-            _buildProfileCard(),
-            const SizedBox(height: 25),
-
-            // --- General Settings ---
-            _buildSectionHeader("General Settings"),
-            _buildSettingsCard([
-              _buildSettingsTile(
-                Icons.language_rounded,
-                "App Language",
-                subtitle: controller.selectedLanguage.value,
-                onTap: () => _showLanguageDialog(context, controller),
+            for (final option in options)
+              ListTile(
+                leading: swatch == null
+                    ? null
+                    : CircleAvatar(
+                        radius: 12,
+                        backgroundColor: swatch!(option),
+                      ),
+                title: Text(label(option)),
+                selected: option == value,
+                trailing: option == value ? const Icon(Icons.check) : null,
+                onTap: () => Navigator.pop(context, option),
               ),
-              _buildSettingsTile(
-                Icons.dark_mode_outlined,
-                "Dark Mode",
-                trailing: Switch(
-                  value: controller.isDarkMode.value,
-                  activeThumbColor: AppColor.primary,
-                  onChanged: (v) => controller.toggleTheme(v),
-                ),
-              ),
-              _buildSettingsTile(
-                Icons.notifications_active_outlined,
-                "Notifications",
-                trailing: Switch(
-                  value: controller.isNotificationOn.value,
-                  activeThumbColor: AppColor.primary,
-                  onChanged: (v) => controller.toggleNotification(v),
-                ),
-                onTap: () => controller.toggleNotification(
-                  !controller.isNotificationOn.value,
-                ),
-              ),
-            ]),
-
-            const SizedBox(height: 20),
-
-            // --- Islamic Features ---
-            _buildSectionHeader("Islamic Features"),
-            _buildSettingsCard([
-              _buildSettingsTile(
-                Icons.access_time_rounded,
-                "Prayer Times calculation",
-                onTap: () {
-                  Get.snackbar(
-                    "Info",
-                    "Prayer calculation settings coming soon!",
-                    snackPosition: SnackPosition.BOTTOM,
-                  );
-                },
-              ),
-              _buildSettingsTile(
-                Icons.menu_book_rounded,
-                "Quran Translation",
-                onTap: () {
-                  Get.snackbar(
-                    "Info",
-                    "Translation settings coming soon!",
-                    snackPosition: SnackPosition.BOTTOM,
-                  );
-                },
-              ),
-              _buildSettingsTile(
-                Icons.compass_calibration_rounded,
-                "Qibla Settings",
-                onTap: () {
-                  Get.snackbar(
-                    "Info",
-                    "Qibla calibration coming soon!",
-                    snackPosition: SnackPosition.BOTTOM,
-                  );
-                },
-              ),
-            ]),
-
-            const SizedBox(height: 20),
-
-            // --- App Support & About ---
-            _buildSectionHeader("Support & Others"),
-            _buildSettingsCard([
-              _buildSettingsTile(
-                Icons.star_border_rounded,
-                "Rate Our App",
-                onTap: () => controller.rateApp(),
-              ),
-              _buildSettingsTile(
-                Icons.share_outlined,
-                "Invite Friends",
-                onTap: () => controller.shareApp(),
-              ),
-              _buildSettingsTile(
-                Icons.policy_outlined,
-                "Privacy Policy",
-                onTap: () => controller.openPrivacyPolicy(),
-              ),
-              _buildSettingsTile(
-                Icons.info_outline_rounded,
-                "App Version",
-                subtitle: "1.0.1",
-                showArrow: false,
-              ),
-            ]),
-
-            const SizedBox(height: 30),
-
-            Text(
-              "Made with ❤️ for Ummah",
-              textAlign: TextAlign.center,
-              style: TextStyle(color: Colors.grey.shade500, fontSize: 12),
-            ),
-            const SizedBox(height: 20),
           ],
         ),
-      ),
-    );
-  }
+      );
+      if (picked != null) onChanged(picked);
+    },
+  );
+}
 
-  void _showLanguageDialog(
-    BuildContext context,
-    SettingsController controller,
-  ) {
-    showDialog(
-      context: context,
-      builder: (context) => AlertDialog(
-        title: const Text("Select Language"),
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
-        content: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            ListTile(
-              title: const Text("English"),
-              onTap: () {
-                controller.changeLanguage("English");
-                Get.back();
-              },
-            ),
-            ListTile(
-              title: const Text("Bangla"),
-              onTap: () {
-                controller.changeLanguage("Bangla");
-                Get.back();
-              },
-            ),
-          ],
+class _ScaleTile extends StatelessWidget {
+  const _ScaleTile({
+    required this.icon,
+    required this.title,
+    required this.value,
+    required this.onChanged,
+    this.preview,
+  });
+
+  final IconData icon;
+  final String title;
+  final double value;
+  final ValueChanged<double> onChanged;
+  final Widget? preview;
+
+  @override
+  Widget build(BuildContext context) {
+    final percent = '${l10n.number((value * 100).round())}%';
+    return Column(
+      children: [
+        ListTile(
+          leading: Icon(icon),
+          title: Text(title),
+          trailing: Text(percent),
         ),
-      ),
-    );
-  }
-
-  // Profile Header Card
-  Widget _buildProfileCard() {
-    return Container(
-      padding: const EdgeInsets.all(16),
-      decoration: BoxDecoration(
-        color: Colors.white,
-        borderRadius: BorderRadius.circular(24),
-        boxShadow: [
-          BoxShadow(
-            color: Colors.black.withValues(alpha: 0.03),
-            blurRadius: 10,
-            offset: const Offset(0, 5),
-          ),
-        ],
-      ),
-      child: Row(
-        children: [
-          Stack(
-            children: [
-              CircleAvatar(
-                radius: 35,
-                backgroundColor: AppColor.primary.withValues(alpha: 0.1),
-                backgroundImage: imagePath != null
-                    ? FileImage(File(imagePath!))
-                    : null,
-                child: imagePath == null
-                    ? const Icon(
-                        Icons.person,
-                        size: 40,
-                        color: AppColor.primary,
-                      )
-                    : null,
-              ),
-              Positioned(
-                bottom: 0,
-                right: 0,
-                child: InkWell(
-                  onTap: () {
-                    Get.snackbar(
-                      "Profile",
-                      "Profile editing coming soon!",
-                      snackPosition: SnackPosition.BOTTOM,
-                    );
-                  },
-                  child: Container(
-                    padding: const EdgeInsets.all(4),
-                    decoration: const BoxDecoration(
-                      color: AppColor.primary,
-                      shape: BoxShape.circle,
-                    ),
-                    child: const Icon(
-                      Icons.edit,
-                      size: 12,
-                      color: Colors.white,
-                    ),
-                  ),
-                ),
-              ),
-            ],
-          ),
-          const SizedBox(width: 16),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: const [
-                Text(
-                  "Ruhul Amin",
-                  style: TextStyle(
-                    fontSize: 18,
-                    fontWeight: FontWeight.bold,
-                    color: AppColor.textBlack,
-                  ),
-                ),
-                Text(
-                  "ruhul@example.com",
-                  style: TextStyle(fontSize: 14, color: Colors.grey),
-                ),
-              ],
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-
-  // Section Header Text
-  Widget _buildSectionHeader(String title) {
-    return Padding(
-      padding: const EdgeInsets.only(left: 8, bottom: 8),
-      child: Text(
-        title,
-        style: const TextStyle(
-          fontSize: 15,
-          fontWeight: FontWeight.w600,
-          color: AppColor.black33,
+        Slider(
+          min: Preferences.minScale,
+          max: Preferences.maxScale,
+          divisions: 15,
+          value: value,
+          label: percent,
+          onChanged: onChanged,
         ),
-      ),
-    );
-  }
-
-  // Settings Card Container
-  Widget _buildSettingsCard(List<Widget> children) {
-    return Container(
-      decoration: BoxDecoration(
-        color: Colors.white,
-        borderRadius: BorderRadius.circular(20),
-        boxShadow: [
-          BoxShadow(
-            color: Colors.black.withValues(alpha: 0.02),
-            blurRadius: 10,
-            offset: const Offset(0, 4),
-          ),
-        ],
-      ),
-      child: Column(children: children),
-    );
-  }
-
-  // Reusable Settings Tile
-  Widget _buildSettingsTile(
-    IconData icon,
-    String title, {
-    String? subtitle,
-    Widget? trailing,
-    VoidCallback? onTap,
-    bool showArrow = true,
-  }) {
-    return ListTile(
-      onTap: onTap,
-      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
-      contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 4),
-      leading: Container(
-        padding: const EdgeInsets.all(8),
-        decoration: BoxDecoration(
-          color: AppColor.primary.withValues(alpha: 0.1),
-          borderRadius: BorderRadius.circular(12),
-        ),
-        child: Icon(icon, color: AppColor.primary, size: 22),
-      ),
-      title: Text(
-        title,
-        style: const TextStyle(
-          fontSize: 15,
-          fontWeight: FontWeight.w500,
-          color: AppColor.textBlack,
-        ),
-      ),
-      subtitle: subtitle != null
-          ? Text(
-              subtitle,
-              style: const TextStyle(fontSize: 12, color: Colors.grey),
-            )
-          : null,
-      trailing:
-          trailing ??
-          (showArrow
-              ? const Icon(
-                  Icons.arrow_forward_ios_rounded,
-                  size: 14,
-                  color: Colors.grey,
-                )
-              : null),
+        if (preview != null)
+          Padding(padding: const EdgeInsets.all(12), child: preview),
+      ],
     );
   }
 }

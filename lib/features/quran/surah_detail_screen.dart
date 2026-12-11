@@ -1,4 +1,10 @@
-import 'package:amarislam/theme/app_color.dart';
+import 'package:amarislam/core/constants/app_image.dart';
+import 'package:amarislam/core/widgets/state_views.dart';
+import 'package:amarislam/features/settings/settings_controller.dart';
+import 'package:amarislam/localization/app_language.dart';
+import 'package:amarislam/localization/locale_controller.dart';
+import 'package:amarislam/theme/app_fonts.dart';
+import 'package:amarislam/theme/app_theme.dart';
 import 'package:amarislam/core/widgets/spacing.dart';
 import 'package:amarislam/features/quran/models/ayah_model.dart';
 import 'package:amarislam/features/quran/models/surah_model.dart';
@@ -6,7 +12,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
-import 'package:google_fonts/google_fonts.dart';
 import 'package:amarislam/features/quran/surah_detail_controller.dart';
 
 class SurahDetailScreen extends StatefulWidget {
@@ -19,6 +24,17 @@ class SurahDetailScreen extends StatefulWidget {
 
 class _SurahDetailScreenState extends State<SurahDetailScreen> {
   late final SurahDetailsController controller;
+  final SettingsController settings = Get.find<SettingsController>();
+
+  /// Grows with the text size so the header never clips.
+  double get _headerHeight =>
+      MediaQuery.textScalerOf(context).scale(250.h).clamp(220, 420).toDouble();
+
+  String get _surahName => switch (l10n.language.value) {
+    AppLanguage.bn => widget.surah.nameBangla,
+    AppLanguage.ar => widget.surah.nameArabic,
+    AppLanguage.en => widget.surah.nameEnglish,
+  };
   final ScrollController _scrollController = ScrollController();
   Worker? _worker;
   final Map<int, double> _itemHeights = {};
@@ -37,7 +53,7 @@ class _SurahDetailScreenState extends State<SurahDetailScreen> {
         if (index == 0) {
           targetOffset = 0;
         } else {
-          targetOffset = 250.h;
+          targetOffset = _headerHeight;
           for (int i = 0; i < index; i++) {
             targetOffset += _itemHeights[i] ?? 255.h;
           }
@@ -69,7 +85,6 @@ class _SurahDetailScreenState extends State<SurahDetailScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.white,
       body: Stack(
         alignment: Alignment.bottomCenter,
         children: [
@@ -79,22 +94,10 @@ class _SurahDetailScreenState extends State<SurahDetailScreen> {
               slivers: [
                 _buildAppBar(),
                 if (controller.isLoading.value && controller.ayahs.isEmpty)
-                  const SliverFillRemaining(
-                    child: Center(
-                      child: CircularProgressIndicator(color: AppColor.primary),
-                    ),
-                  )
+                  const SliverFillRemaining(child: LoadingView())
                 else if (controller.ayahs.isEmpty)
                   SliverFillRemaining(
-                    child: Center(
-                      child: Text(
-                        "Content not available yet for this Surah",
-                        style: GoogleFonts.poppins(
-                          fontSize: 18.sp,
-                          color: Colors.grey,
-                        ),
-                      ),
-                    ),
+                    child: EmptyView(message: 'surah_unavailable'.tr),
                   )
                 else
                   SliverPadding(
@@ -117,111 +120,79 @@ class _SurahDetailScreenState extends State<SurahDetailScreen> {
   }
 
   Widget _buildAppBar() {
+    final colors = context.colors;
+    final bold = TextStyle(
+      color: colors.onPrimary,
+      fontWeight: FontWeight.w600,
+    );
     return SliverAppBar(
-      expandedHeight: 250.h,
+      expandedHeight: _headerHeight,
       pinned: true,
-      backgroundColor: AppColor.primary,
-      leading: IconButton(
-        onPressed: () => Navigator.pop(context),
-        icon: const Icon(Icons.arrow_back_ios_new, color: Colors.white),
-      ),
+      backgroundColor: colors.primary,
+      leading: BackButton(color: colors.onPrimary),
       flexibleSpace: FlexibleSpaceBar(
-        background: Container(
-          decoration: BoxDecoration(
-            gradient: LinearGradient(
-              begin: Alignment.topLeft,
-              end: Alignment.bottomRight,
-              colors: [
-                AppColor.primary,
-                AppColor.primary.withValues(alpha: 0.8),
-              ],
-            ),
-          ),
+        background: ColoredBox(
+          color: colors.primary,
           child: Stack(
             alignment: Alignment.center,
             children: [
-              Opacity(
-                opacity: 0.1,
-                child: Image.asset(
-                  'assets/images/header_quran.png',
-                  fit: BoxFit.cover,
-                  width: double.infinity,
+              Positioned.fill(
+                child: Opacity(
+                  opacity: 0.1,
+                  child: Image.asset(AppImage.quranHeader, fit: BoxFit.cover),
                 ),
               ),
-              Column(
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  40.height,
-                  Text(
-                    widget.surah.nameEnglish,
-                    style: GoogleFonts.poppins(
-                      fontSize: 32.sp,
-                      fontWeight: FontWeight.bold,
-                      color: Colors.white,
-                    ),
-                  ),
-                  Text(
-                    widget.surah.nameBangla,
-                    style: GoogleFonts.hindSiliguri(
-                      fontSize: 20.sp,
-                      color: Colors.white.withValues(alpha: 0.9),
-                    ),
-                  ),
-                  10.height,
-                  const Divider(
-                    color: Colors.white,
-                    indent: 100,
-                    endIndent: 100,
-                    thickness: 0.5,
-                  ),
-                  10.height,
-                  Row(
-                    mainAxisAlignment: MainAxisAlignment.center,
+              Padding(
+                padding: const EdgeInsets.fromLTRB(16, 48, 16, 8),
+                child: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
                     children: [
                       Text(
-                        widget.surah.revelationType.toUpperCase(),
-                        style: GoogleFonts.poppins(
-                          color: Colors.white,
-                          fontWeight: FontWeight.w600,
+                        _surahName,
+                        style: TextStyle(
+                          fontSize: 32.sp,
+                          fontWeight: FontWeight.bold,
+                          color: colors.onPrimary,
                         ),
                       ),
-                      10.width,
-                      const CircleAvatar(
-                        radius: 2,
-                        backgroundColor: Colors.white,
+                      10.height,
+                      Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Text(
+                            widget.surah.revelationType.toLowerCase().tr,
+                            style: bold,
+                          ),
+                          10.width,
+                          CircleAvatar(
+                            radius: 2,
+                            backgroundColor: colors.onPrimary,
+                          ),
+                          10.width,
+                          Text(
+                            'verses'.trParams({
+                              'count': l10n.number(widget.surah.numberOfAyahs),
+                            }),
+                            style: bold,
+                          ),
+                        ],
                       ),
-                      10.width,
-                      Text(
-                        "${widget.surah.numberOfAyahs} VERSES",
-                        style: GoogleFonts.poppins(
-                          color: Colors.white,
-                          fontWeight: FontWeight.w600,
+                      20.height,
+                      FilledButton.icon(
+                        onPressed: () =>
+                            controller.playAyah(0, widget.surah.number),
+                        style: FilledButton.styleFrom(
+                          backgroundColor: colors.onPrimary,
+                          foregroundColor: colors.primary,
                         ),
+                        icon: const Icon(Icons.play_arrow_rounded),
+                        label: Text('play_surah'.tr),
                       ),
                     ],
                   ),
-                  20.height,
-                  ElevatedButton.icon(
-                    onPressed: () =>
-                        controller.playAyah(0, widget.surah.number),
-                    style: ElevatedButton.styleFrom(
-                      backgroundColor: Colors.white,
-                      foregroundColor: AppColor.primary,
-                      padding: EdgeInsets.symmetric(
-                        horizontal: 25.w,
-                        vertical: 10.h,
-                      ),
-                      shape: RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(30),
-                      ),
-                    ),
-                    icon: const Icon(Icons.play_arrow_rounded),
-                    label: Text(
-                      "PLAY SURAH",
-                      style: GoogleFonts.poppins(fontWeight: FontWeight.bold),
-                    ),
-                  ),
-                ],
+                ),
               ),
             ],
           ),
@@ -236,6 +207,7 @@ class _SurahDetailScreenState extends State<SurahDetailScreen> {
         _itemHeights[index] = size.height;
       },
       child: Obx(() {
+        final colors = context.colors;
         final int? playingIndex = controller.playingAyahIndex.value;
         final bool isCurrentAyah = playingIndex == index;
         // Used by the ayah actions that are commented out below (Phase 3).
@@ -253,23 +225,14 @@ class _SurahDetailScreenState extends State<SurahDetailScreen> {
           padding: EdgeInsets.symmetric(horizontal: 20.w, vertical: 20.h),
           decoration: BoxDecoration(
             color: isCurrentAyah
-                ? AppColor.primary.withValues(alpha: 0.15)
-                : Colors.white,
-            border: Border(
-              bottom: BorderSide(color: Colors.grey[100]!, width: 1),
-              left: isCurrentAyah
-                  ? const BorderSide(color: AppColor.primary, width: 6)
+                ? colors.primaryContainer.withValues(alpha: 0.4)
+                : colors.surface,
+            border: BorderDirectional(
+              bottom: BorderSide(color: colors.outlineVariant),
+              start: isCurrentAyah
+                  ? BorderSide(color: colors.primary, width: 6)
                   : BorderSide.none,
             ),
-            boxShadow: isCurrentAyah
-                ? [
-                    BoxShadow(
-                      color: AppColor.primary.withValues(alpha: 0.1),
-                      blurRadius: 10,
-                      offset: const Offset(0, 4),
-                    ),
-                  ]
-                : null,
           ),
           child: InkWell(
             onTap: () => controller.playAyah(index, widget.surah.number),
@@ -285,20 +248,22 @@ class _SurahDetailScreenState extends State<SurahDetailScreen> {
                         vertical: 6.h,
                       ),
                       decoration: BoxDecoration(
-                        color: AppColor.primary.withValues(alpha: 0.1),
+                        color: colors.primaryContainer,
                         borderRadius: BorderRadius.circular(30),
                       ),
                       child: Row(
                         children: [
                           CircleAvatar(
                             radius: 14.r,
-                            backgroundColor: AppColor.primary,
-                            child: Text(
-                              ayah.numberInSurah.toString(),
-                              style: GoogleFonts.poppins(
-                                fontSize: 11.sp,
-                                color: Colors.white,
-                                fontWeight: FontWeight.bold,
+                            backgroundColor: colors.primary,
+                            child: FittedBox(
+                              child: Text(
+                                l10n.number(ayah.numberInSurah),
+                                style: TextStyle(
+                                  fontSize: 11.sp,
+                                  color: colors.onPrimary,
+                                  fontWeight: FontWeight.bold,
+                                ),
                               ),
                             ),
                           ),
@@ -306,7 +271,7 @@ class _SurahDetailScreenState extends State<SurahDetailScreen> {
                             8.width,
                             MusicVisualizer(
                               isPlaying: controller.isPlaying.value,
-                              color: AppColor.primary,
+                              color: colors.primary,
                             ),
                           ],
                         ],
@@ -316,7 +281,6 @@ class _SurahDetailScreenState extends State<SurahDetailScreen> {
                     //   children: [
                     //     _buildAyahAction(
                     //       icon: isBookmarked ? Icons.bookmark_rounded : Icons.bookmark_border_rounded,
-                    //       color: isBookmarked ? AppColor.primary : Colors.grey,
                     //       onTap: () => controller.toggleBookmark(widget.surah.number, widget.surah.nameEnglish, ayah.numberInSurah),
                     //     ),
                     //     _buildAyahAction(
@@ -325,7 +289,6 @@ class _SurahDetailScreenState extends State<SurahDetailScreen> {
                     //     ),
                     //     _buildAyahAction(
                     //       icon: isCurrentlyPlayingThis ? Icons.pause_circle_filled_rounded : Icons.play_circle_filled_rounded,
-                    //       color: isCurrentAyah ? AppColor.primary : Colors.grey,
                     //       onTap: () => controller.playAyah(index, widget.surah.number),
                     //     ),
                     //   ],
@@ -333,35 +296,53 @@ class _SurahDetailScreenState extends State<SurahDetailScreen> {
                   ],
                 ),
                 20.height,
-                Text(
-                  ayah.textArabic,
-                  textAlign: TextAlign.right,
-                  style: GoogleFonts.amiri(
-                    fontSize: 28.sp,
-                    fontWeight: FontWeight.bold,
-                    color: isCurrentAyah
-                        ? AppColor.primary
-                        : AppColor.textBlack,
-                    height: 1.8,
+                // Quran text: shown exactly as stored, always right to left.
+                Obx(
+                  () => Text(
+                    ayah.textArabic,
+                    textDirection: TextDirection.rtl,
+                    textAlign: TextAlign.right,
+                    style: TextStyle(
+                      fontFamily: AppFonts.quran,
+                      fontSize: 28.sp * settings.arabicScale.value,
+                      fontWeight: FontWeight.bold,
+                      color: isCurrentAyah ? colors.primary : colors.onSurface,
+                      height: 1.8,
+                    ),
                   ),
                 ),
-                15.height,
-                Text(
-                  ayah.textBangla,
-                  style: GoogleFonts.hindSiliguri(
-                    fontSize: 17.sp,
-                    color: AppColor.textBlack,
-                    height: 1.5,
-                  ),
+                Obx(
+                  () => settings.showBangla.value
+                      ? Padding(
+                          padding: EdgeInsets.only(top: 15.h),
+                          child: Text(
+                            ayah.textBangla,
+                            textDirection: TextDirection.ltr,
+                            style: TextStyle(
+                              fontFamily: AppFonts.bangla,
+                              fontSize: 17.sp,
+                              height: 1.5,
+                            ),
+                          ),
+                        )
+                      : const SizedBox.shrink(),
                 ),
-                10.height,
-                Text(
-                  ayah.textEnglish,
-                  style: GoogleFonts.poppins(
-                    fontSize: 15.sp,
-                    color: Colors.grey[600],
-                    fontStyle: FontStyle.italic,
-                  ),
+                Obx(
+                  () => settings.showEnglish.value
+                      ? Padding(
+                          padding: EdgeInsets.only(top: 10.h),
+                          child: Text(
+                            ayah.textEnglish,
+                            textDirection: TextDirection.ltr,
+                            style: TextStyle(
+                              fontFamily: AppFonts.latin,
+                              fontSize: 15.sp,
+                              color: colors.onSurfaceVariant,
+                              fontStyle: FontStyle.italic,
+                            ),
+                          ),
+                        )
+                      : const SizedBox.shrink(),
                 ),
               ],
             ),
@@ -379,7 +360,7 @@ class _SurahDetailScreenState extends State<SurahDetailScreen> {
   }) {
     return IconButton(
       onPressed: onTap,
-      icon: Icon(icon, color: color ?? Colors.grey[600], size: 22.r),
+      icon: Icon(icon, color: color, size: 22.r),
       constraints: const BoxConstraints(),
       padding: EdgeInsets.symmetric(horizontal: 8.w),
     );
@@ -393,6 +374,8 @@ class _SurahDetailScreenState extends State<SurahDetailScreen> {
       }
 
       final ayah = controller.ayahs[playingIndex];
+      final colors = context.colors;
+      final onPlayer = colors.onPrimary;
 
       return TweenAnimationBuilder<double>(
         tween: Tween(begin: 1.0, end: 0.0),
@@ -410,165 +393,142 @@ class _SurahDetailScreenState extends State<SurahDetailScreen> {
         child: Container(
           margin: EdgeInsets.symmetric(horizontal: 15.w, vertical: 20.h),
           decoration: BoxDecoration(
-            gradient: LinearGradient(
-              colors: [
-                AppColor.primary,
-                AppColor.primary.withValues(alpha: 0.8),
-              ],
-              begin: Alignment.topLeft,
-              end: Alignment.bottomRight,
-            ),
+            color: colors.primary,
             borderRadius: BorderRadius.circular(24.r),
             boxShadow: [
               BoxShadow(
-                color: AppColor.primary.withValues(alpha: 0.3),
+                color: colors.shadow.withValues(alpha: 0.3),
                 blurRadius: 20,
-                spreadRadius: 2,
                 offset: const Offset(0, 10),
               ),
             ],
           ),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              StreamBuilder<Duration>(
-                stream: controller.audioPlayer.positionStream,
-                builder: (context, snapshot) {
-                  final position = snapshot.data ?? Duration.zero;
-                  final duration =
-                      controller.audioPlayer.duration ?? Duration.zero;
+          // Playback controls keep their order in right-to-left languages.
+          child: Directionality(
+            textDirection: TextDirection.ltr,
+            child: Material(
+              type: MaterialType.transparency,
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  StreamBuilder<Duration>(
+                    stream: controller.audioPlayer.positionStream,
+                    builder: (context, snapshot) {
+                      final position = (snapshot.data ?? Duration.zero)
+                          .inMilliseconds
+                          .toDouble();
+                      final duration =
+                          (controller.audioPlayer.duration ?? Duration.zero)
+                              .inMilliseconds
+                              .toDouble();
+                      final max = duration > 0 ? duration : position + 1;
 
-                  return Padding(
-                    padding: EdgeInsets.symmetric(horizontal: 10.w),
-                    child: SliderTheme(
-                      data: SliderTheme.of(context).copyWith(
-                        trackHeight: 3,
-                        thumbShape: const RoundSliderThumbShape(
-                          enabledThumbRadius: 6,
-                        ),
-                        overlayShape: const RoundSliderOverlayShape(
-                          overlayRadius: 12,
-                        ),
-                        activeTrackColor: Colors.white,
-                        inactiveTrackColor: Colors.white.withValues(alpha: 0.2),
-                        thumbColor: Colors.white,
-                        valueIndicatorColor: AppColor.primary,
-                      ),
-                      child: Slider(
-                        min: 0,
-                        max: duration.inMilliseconds.toDouble() > 0
-                            ? duration.inMilliseconds.toDouble()
-                            : position.inMilliseconds.toDouble() + 1,
-                        value: position.inMilliseconds.toDouble().clamp(
-                          0,
-                          duration.inMilliseconds.toDouble() > 0
-                              ? duration.inMilliseconds.toDouble()
-                              : position.inMilliseconds.toDouble() + 1,
-                        ),
-                        onChanged: (value) {
-                          controller.audioPlayer.seek(
-                            Duration(milliseconds: value.toInt()),
-                          );
-                        },
-                      ),
-                    ),
-                  );
-                },
-              ),
-              Padding(
-                padding: EdgeInsets.fromLTRB(20.w, 0, 15.w, 15.h),
-                child: Row(
-                  children: [
-                    Container(
-                      height: 45.r,
-                      width: 45.r,
-                      decoration: BoxDecoration(
-                        color: Colors.white.withValues(alpha: 0.15),
-                        shape: BoxShape.circle,
-                      ),
-                      child: Center(
-                        child: MusicVisualizer(
-                          isPlaying: controller.isPlaying.value,
-                        ),
-                      ),
-                    ),
-                    12.width,
-                    Expanded(
-                      child: Column(
-                        mainAxisSize: MainAxisSize.min,
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(
-                            "Ayah ${ayah.numberInSurah}",
-                            style: GoogleFonts.poppins(
-                              color: Colors.white,
-                              fontWeight: FontWeight.w700,
-                              fontSize: 15.sp,
+                      return Padding(
+                        padding: EdgeInsets.symmetric(horizontal: 10.w),
+                        child: SliderTheme(
+                          data: SliderTheme.of(context).copyWith(
+                            trackHeight: 3,
+                            thumbShape: const RoundSliderThumbShape(
+                              enabledThumbRadius: 6,
                             ),
-                          ),
-                          Text(
-                            widget.surah.nameEnglish,
-                            style: GoogleFonts.poppins(
-                              color: Colors.white.withValues(alpha: 0.8),
-                              fontSize: 12.sp,
+                            overlayShape: const RoundSliderOverlayShape(
+                              overlayRadius: 12,
                             ),
+                            activeTrackColor: onPlayer,
+                            inactiveTrackColor: onPlayer.withValues(alpha: 0.3),
+                            thumbColor: onPlayer,
                           ),
-                        ],
-                      ),
-                    ),
-                    Row(
+                          child: Slider(
+                            min: 0,
+                            max: max,
+                            value: position.clamp(0, max),
+                            onChanged: (value) {
+                              controller.audioPlayer.seek(
+                                Duration(milliseconds: value.toInt()),
+                              );
+                            },
+                          ),
+                        ),
+                      );
+                    },
+                  ),
+                  Padding(
+                    padding: EdgeInsets.fromLTRB(20.w, 0, 15.w, 15.h),
+                    child: Row(
                       children: [
+                        Expanded(
+                          child: Column(
+                            mainAxisSize: MainAxisSize.min,
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                'ayah_n'.trParams({
+                                  'n': l10n.number(ayah.numberInSurah),
+                                }),
+                                maxLines: 1,
+                                overflow: TextOverflow.ellipsis,
+                                style: TextStyle(
+                                  color: onPlayer,
+                                  fontWeight: FontWeight.w700,
+                                  fontSize: 15.sp,
+                                ),
+                              ),
+                              Text(
+                                _surahName,
+                                maxLines: 1,
+                                overflow: TextOverflow.ellipsis,
+                                style: TextStyle(
+                                  color: onPlayer,
+                                  fontSize: 12.sp,
+                                ),
+                              ),
+                            ],
+                          ),
+                        ),
                         IconButton(
+                          tooltip: 'previous'.tr,
                           onPressed: () =>
                               controller.audioPlayer.seekToPrevious(),
-                          icon: const Icon(
+                          icon: Icon(
                             Icons.skip_previous_rounded,
-                            color: Colors.white,
+                            color: onPlayer,
                           ),
                           iconSize: 28.r,
                         ),
                         IconButton(
+                          tooltip: controller.isPlaying.value
+                              ? 'pause'.tr
+                              : 'play'.tr,
                           onPressed: () => controller.togglePlayPause(),
                           icon: Icon(
                             controller.isPlaying.value
                                 ? Icons.pause_circle_filled_rounded
                                 : Icons.play_circle_filled_rounded,
-                            color: Colors.white,
+                            color: onPlayer,
                             size: 48.r,
                           ),
-                          padding: EdgeInsets.zero,
-                          constraints: const BoxConstraints(),
                         ),
                         IconButton(
+                          tooltip: 'next'.tr,
                           onPressed: () => controller.audioPlayer.seekToNext(),
-                          icon: const Icon(
-                            Icons.skip_next_rounded,
-                            color: Colors.white,
-                          ),
+                          icon: Icon(Icons.skip_next_rounded, color: onPlayer),
                           iconSize: 28.r,
                         ),
-                        8.width,
-                        GestureDetector(
-                          onTap: () => controller.stopAudio(),
-                          child: Container(
-                            padding: const EdgeInsets.all(6),
-                            decoration: BoxDecoration(
-                              color: Colors.white.withValues(alpha: 0.1),
-                              shape: BoxShape.circle,
-                            ),
-                            child: const Icon(
-                              Icons.close_rounded,
-                              color: Colors.white,
-                              size: 16,
-                            ),
+                        IconButton(
+                          tooltip: 'close'.tr,
+                          onPressed: () => controller.stopAudio(),
+                          icon: Icon(
+                            Icons.close_rounded,
+                            color: onPlayer,
+                            size: 18,
                           ),
                         ),
                       ],
                     ),
-                  ],
-                ),
+                  ),
+                ],
               ),
-            ],
+            ),
           ),
         ),
       );
@@ -635,7 +595,7 @@ class MusicVisualizer extends StatelessWidget {
   const MusicVisualizer({
     super.key,
     required this.isPlaying,
-    this.color = Colors.white,
+    required this.color,
   });
 
   @override
@@ -686,21 +646,27 @@ class _VisualizerBarState extends State<VisualizerBar>
       begin: 2,
       end: 18,
     ).animate(CurvedAnimation(parent: _controller, curve: Curves.easeInOut));
-    if (widget.isPlaying) {
-      _controller.repeat(reverse: true);
+  }
+
+  /// Animates only while playing and when motion is allowed.
+  void _sync() {
+    if (widget.isPlaying && !MediaQuery.disableAnimationsOf(context)) {
+      if (!_controller.isAnimating) _controller.repeat(reverse: true);
+    } else {
+      _controller.stop();
     }
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _sync();
   }
 
   @override
   void didUpdateWidget(VisualizerBar oldWidget) {
     super.didUpdateWidget(oldWidget);
-    if (widget.isPlaying) {
-      if (!_controller.isAnimating) {
-        _controller.repeat(reverse: true);
-      }
-    } else {
-      _controller.stop();
-    }
+    _sync();
   }
 
   @override

@@ -1,5 +1,8 @@
 import 'dart:math';
 import 'package:flutter/material.dart';
+import 'package:amarislam/core/widgets/state_views.dart';
+import 'package:amarislam/localization/locale_controller.dart';
+import 'package:amarislam/theme/app_theme.dart';
 import 'package:get/get.dart';
 import 'package:amarislam/features/qibla/qibla_controller.dart';
 
@@ -33,96 +36,34 @@ class _QiblaScreenState extends State<QiblaScreen>
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xFFF8F9FA),
-      extendBodyBehindAppBar: true,
-      appBar: AppBar(
-        backgroundColor: Colors.transparent,
-        elevation: 0,
-        leading: Container(
-          margin: const EdgeInsets.all(8),
-          decoration: BoxDecoration(
-            color: Colors.white.withValues(alpha: 0.9),
-            shape: BoxShape.circle,
-          ),
-          child: IconButton(
-            icon: const Icon(
-              Icons.arrow_back_ios_new_rounded,
-              color: Colors.black,
-              size: 20,
-            ),
-            onPressed: () => Get.back(),
-          ),
-        ),
-        title: const Text(
-          "Qibla Finder",
-          style: TextStyle(color: Colors.black, fontWeight: FontWeight.bold),
-        ),
-        centerTitle: true,
-      ),
+      appBar: AppBar(title: Text('qibla_finder'.tr)),
       body: Obx(() {
-        if (controller.isLoading.value) {
-          return const Center(
-            child: CircularProgressIndicator(color: Color(0xFF2E7D32)),
-          );
-        }
+        if (controller.isLoading.value) return const LoadingView();
 
         if (controller.locationError.isNotEmpty) {
-          return Center(
-            child: Padding(
-              padding: const EdgeInsets.all(20.0),
-              child: Column(
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  const Icon(
-                    Icons.location_off_rounded,
-                    size: 80,
-                    color: Colors.redAccent,
-                  ),
-                  const SizedBox(height: 20),
-                  Text(
-                    controller.locationError.value,
-                    textAlign: TextAlign.center,
-                    style: const TextStyle(fontSize: 16, color: Colors.grey),
-                  ),
-                  const SizedBox(height: 30),
-                  ElevatedButton(
-                    onPressed: () =>
-                        controller.checkPermissionsAndFetchLocation(),
-                    style: ElevatedButton.styleFrom(
-                      backgroundColor: const Color(0xFF2E7D32),
-                      shape: RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(12),
-                      ),
-                    ),
-                    child: const Text(
-                      "Retry",
-                      style: TextStyle(color: Colors.white),
-                    ),
-                  ),
-                ],
-              ),
-            ),
+          return ErrorStateView(
+            message: controller.locationError.value.tr,
+            onRetry: controller.checkPermissionsAndFetchLocation,
           );
         }
 
-        return Container(
-          decoration: BoxDecoration(
-            gradient: LinearGradient(
-              begin: Alignment.topCenter,
-              end: Alignment.bottomCenter,
-              colors: [Colors.green.shade50, Colors.white, Colors.white],
-            ),
-          ),
-          child: SafeArea(
+        return SafeArea(
+          child: SingleChildScrollView(
+            padding: const EdgeInsets.symmetric(vertical: 20),
             child: Column(
               children: [
-                const SizedBox(height: 20),
                 _buildInfoCards(),
-                const Spacer(),
-                _buildCompassView(),
-                const Spacer(),
-                _buildLocationDetailCard(),
                 const SizedBox(height: 30),
+                // A compass is physical: it is never mirrored.
+                Directionality(
+                  textDirection: TextDirection.ltr,
+                  child: FittedBox(
+                    fit: BoxFit.scaleDown,
+                    child: _buildCompassView(),
+                  ),
+                ),
+                const SizedBox(height: 30),
+                _buildLocationDetailCard(),
               ],
             ),
           ),
@@ -138,16 +79,19 @@ class _QiblaScreenState extends State<QiblaScreen>
         children: [
           _buildInfoItem(
             icon: Icons.explore_rounded,
-            label: "Qibla Angle",
-            value: "${controller.qiblaAngle.value.toStringAsFixed(1)}°",
-            color: Colors.blue,
+            label: 'qibla_angle'.tr,
+            value:
+                '${l10n.number(controller.qiblaAngle.value.toStringAsFixed(1))}°',
           ),
           const SizedBox(width: 15),
           _buildInfoItem(
             icon: Icons.straighten_rounded,
-            label: "Distance",
-            value: "${controller.distanceToKaaba.value.toStringAsFixed(0)} KM",
-            color: Colors.orange,
+            label: 'distance'.tr,
+            value: 'km'.trParams({
+              'value': l10n.number(
+                controller.distanceToKaaba.value.toStringAsFixed(0),
+              ),
+            }),
           ),
         ],
       ),
@@ -158,36 +102,34 @@ class _QiblaScreenState extends State<QiblaScreen>
     required IconData icon,
     required String label,
     required String value,
-    required Color color,
   }) {
     return Expanded(
-      child: Container(
-        padding: const EdgeInsets.all(15),
-        decoration: BoxDecoration(
-          color: Colors.white,
-          borderRadius: BorderRadius.circular(20),
-          boxShadow: [
-            BoxShadow(
-              color: Colors.black.withValues(alpha: 0.05),
-              blurRadius: 10,
-              offset: const Offset(0, 4),
-            ),
-          ],
-        ),
-        child: Column(
-          children: [
-            Icon(icon, color: color, size: 30),
-            const SizedBox(height: 10),
-            Text(
-              label,
-              style: TextStyle(color: Colors.grey.shade600, fontSize: 12),
-            ),
-            const SizedBox(height: 5),
-            Text(
-              value,
-              style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 18),
-            ),
-          ],
+      child: Card(
+        child: Padding(
+          padding: const EdgeInsets.all(15),
+          child: Column(
+            children: [
+              Icon(icon, color: context.colors.primary, size: 30),
+              const SizedBox(height: 10),
+              Text(
+                label,
+                textAlign: TextAlign.center,
+                style: TextStyle(
+                  color: context.colors.onSurfaceVariant,
+                  fontSize: 12,
+                ),
+              ),
+              const SizedBox(height: 5),
+              Text(
+                value,
+                textAlign: TextAlign.center,
+                style: const TextStyle(
+                  fontWeight: FontWeight.bold,
+                  fontSize: 18,
+                ),
+              ),
+            ],
+          ),
         ),
       ),
     );
@@ -202,6 +144,12 @@ class _QiblaScreenState extends State<QiblaScreen>
     // Usually we rotate the compass disc based on heading, and the needle points to Qibla relative to the disc.
     // Or rotate a single container.
 
+    final colors = context.colors;
+    final cardinal = TextStyle(
+      fontWeight: FontWeight.bold,
+      color: colors.onSurface,
+    );
+
     return Stack(
       alignment: Alignment.center,
       children: [
@@ -211,10 +159,10 @@ class _QiblaScreenState extends State<QiblaScreen>
           height: 300,
           decoration: BoxDecoration(
             shape: BoxShape.circle,
-            color: Colors.white,
+            color: colors.surfaceContainer,
             boxShadow: [
               BoxShadow(
-                color: Colors.green.withValues(alpha: 0.1),
+                color: colors.primary.withValues(alpha: 0.1),
                 blurRadius: 30,
                 spreadRadius: 10,
               ),
@@ -230,7 +178,7 @@ class _QiblaScreenState extends State<QiblaScreen>
             height: 260,
             decoration: BoxDecoration(
               shape: BoxShape.circle,
-              border: Border.all(color: Colors.grey.shade200, width: 2),
+              border: Border.all(color: colors.outlineVariant, width: 2),
             ),
             child: Stack(
               children: List.generate(72, (index) {
@@ -242,8 +190,8 @@ class _QiblaScreenState extends State<QiblaScreen>
                       height: index % 2 == 0 ? 15 : 8,
                       width: 2,
                       color: index % 18 == 0
-                          ? Colors.green
-                          : Colors.grey.shade300,
+                          ? colors.primary
+                          : colors.outlineVariant,
                     ),
                   ),
                 );
@@ -255,7 +203,7 @@ class _QiblaScreenState extends State<QiblaScreen>
         // Cardinal directions (Static or rotating? usually static relative to user, but here disc rotates)
         Transform.rotate(
           angle: (heading * (pi / 180) * -1),
-          child: const SizedBox(
+          child: SizedBox(
             width: 220,
             height: 220,
             child: Stack(
@@ -263,33 +211,21 @@ class _QiblaScreenState extends State<QiblaScreen>
                 Align(
                   alignment: Alignment.topCenter,
                   child: Text(
-                    "N",
-                    style: TextStyle(
-                      fontWeight: FontWeight.bold,
-                      color: Colors.red,
-                    ),
+                    'north'.tr,
+                    style: cardinal.copyWith(color: colors.error),
                   ),
                 ),
                 Align(
                   alignment: Alignment.bottomCenter,
-                  child: Text(
-                    "S",
-                    style: TextStyle(fontWeight: FontWeight.bold),
-                  ),
+                  child: Text('south'.tr, style: cardinal),
                 ),
                 Align(
                   alignment: Alignment.centerLeft,
-                  child: Text(
-                    "W",
-                    style: TextStyle(fontWeight: FontWeight.bold),
-                  ),
+                  child: Text('west'.tr, style: cardinal),
                 ),
                 Align(
                   alignment: Alignment.centerRight,
-                  child: Text(
-                    "E",
-                    style: TextStyle(fontWeight: FontWeight.bold),
-                  ),
+                  child: Text('east'.tr, style: cardinal),
                 ),
               ],
             ),
@@ -302,11 +238,7 @@ class _QiblaScreenState extends State<QiblaScreen>
           child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
-              const Icon(
-                Icons.location_on_rounded,
-                size: 50,
-                color: Color(0xFF2E7D32),
-              ),
+              Icon(Icons.location_on_rounded, size: 50, color: colors.primary),
               Container(
                 height: 120,
                 width: 4,
@@ -315,8 +247,8 @@ class _QiblaScreenState extends State<QiblaScreen>
                     begin: Alignment.topCenter,
                     end: Alignment.bottomCenter,
                     colors: [
-                      const Color(0xFF2E7D32),
-                      Colors.green.withValues(alpha: 0.1),
+                      colors.primary,
+                      colors.primary.withValues(alpha: 0.1),
                     ],
                   ),
                   borderRadius: BorderRadius.circular(2),
@@ -334,12 +266,12 @@ class _QiblaScreenState extends State<QiblaScreen>
           width: 20,
           height: 20,
           decoration: BoxDecoration(
-            color: Colors.white,
+            color: colors.surface,
             shape: BoxShape.circle,
-            border: Border.all(color: const Color(0xFF2E7D32), width: 3),
+            border: Border.all(color: colors.primary, width: 3),
             boxShadow: [
               BoxShadow(
-                color: Colors.black.withValues(alpha: 0.2),
+                color: colors.shadow.withValues(alpha: 0.2),
                 blurRadius: 5,
               ),
             ],
@@ -350,72 +282,70 @@ class _QiblaScreenState extends State<QiblaScreen>
   }
 
   Widget _buildLocationDetailCard() {
-    return Container(
+    final position = controller.currentPosition.value;
+    return Card(
       margin: const EdgeInsets.symmetric(horizontal: 20),
-      padding: const EdgeInsets.all(20),
-      decoration: BoxDecoration(
-        color: Colors.white,
-        borderRadius: BorderRadius.circular(24),
-        boxShadow: [
-          BoxShadow(
-            color: Colors.black.withValues(alpha: 0.04),
-            blurRadius: 20,
-            offset: const Offset(0, 10),
-          ),
-        ],
-      ),
-      child: Column(
-        children: [
-          Row(
-            children: [
-              Container(
-                padding: const EdgeInsets.all(10),
-                decoration: BoxDecoration(
-                  color: Colors.green.shade50,
-                  shape: BoxShape.circle,
+      child: Padding(
+        padding: const EdgeInsets.all(20),
+        child: Column(
+          children: [
+            Row(
+              children: [
+                CircleAvatar(
+                  backgroundColor: context.colors.primaryContainer,
+                  child: Icon(
+                    Icons.my_location_rounded,
+                    color: context.colors.onPrimaryContainer,
+                  ),
                 ),
-                child: const Icon(
-                  Icons.my_location_rounded,
-                  color: Color(0xFF2E7D32),
-                ),
-              ),
-              const SizedBox(width: 15),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    const Text(
-                      "Current Location",
-                      style: TextStyle(
-                        fontWeight: FontWeight.bold,
-                        fontSize: 16,
+                const SizedBox(width: 15),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        'current_location'.tr,
+                        style: const TextStyle(
+                          fontWeight: FontWeight.bold,
+                          fontSize: 16,
+                        ),
                       ),
-                    ),
-                    Text(
-                      "Lat: ${controller.currentPosition.value?.latitude.toStringAsFixed(4)}, Lng: ${controller.currentPosition.value?.longitude.toStringAsFixed(4)}",
-                      style: TextStyle(
-                        color: Colors.grey.shade600,
-                        fontSize: 13,
-                      ),
-                    ),
-                  ],
+                      if (position != null)
+                        Text(
+                          'lat_lng'.trParams({
+                            'lat': l10n.number(
+                              position.latitude.toStringAsFixed(4),
+                            ),
+                            'lng': l10n.number(
+                              position.longitude.toStringAsFixed(4),
+                            ),
+                          }),
+                          style: TextStyle(
+                            color: context.colors.onSurfaceVariant,
+                            fontSize: 13,
+                          ),
+                        ),
+                    ],
+                  ),
                 ),
-              ),
-            ],
-          ),
-          const Divider(height: 30),
-          const Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-            children: [
-              _HelperItem(icon: Icons.vibration, text: "Level device"),
-              _HelperItem(
-                icon: Icons.wifi_tethering_rounded,
-                text: "Calibrate",
-              ),
-              _HelperItem(icon: Icons.info_outline_rounded, text: "Accuracy"),
-            ],
-          ),
-        ],
+              ],
+            ),
+            const Divider(height: 30),
+            Row(
+              children: [
+                _HelperItem(icon: Icons.vibration, text: 'level_device'.tr),
+                _HelperItem(
+                  icon: Icons.wifi_tethering_rounded,
+                  text: 'calibrate'.tr,
+                ),
+                _HelperItem(
+                  icon: Icons.info_outline_rounded,
+                  text: 'accuracy'.tr,
+                ),
+              ],
+            ),
+          ],
+        ),
       ),
     );
   }
@@ -428,12 +358,19 @@ class _HelperItem extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Column(
-      children: [
-        Icon(icon, size: 20, color: Colors.grey),
-        const SizedBox(height: 5),
-        Text(text, style: const TextStyle(fontSize: 10, color: Colors.grey)),
-      ],
+    final color = context.colors.onSurfaceVariant;
+    return Expanded(
+      child: Column(
+        children: [
+          Icon(icon, size: 20, color: color),
+          const SizedBox(height: 5),
+          Text(
+            text,
+            textAlign: TextAlign.center,
+            style: TextStyle(fontSize: 10, color: color),
+          ),
+        ],
+      ),
     );
   }
 }

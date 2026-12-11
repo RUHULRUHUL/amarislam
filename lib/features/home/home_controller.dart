@@ -1,25 +1,24 @@
 import 'dart:async';
 
+import 'package:adhan/adhan.dart';
+import 'package:amarislam/features/home/prayer_item.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:intl/intl.dart';
-import 'package:shared_preferences/shared_preferences.dart';
-import 'package:adhan/adhan.dart';
-
-import 'package:amarislam/features/home/prayer_item.dart';
 
 class HomeController extends GetxController {
-  // User information
-  final userName = 'User Name'.obs;
-  final profileImage = RxnString();
-  var currentDate = ''.obs;
+  /// [clock] and [utcOffset] are for tests.
+  HomeController({DateTime Function()? clock, this.utcOffset})
+    : _clock = clock ?? DateTime.now;
+
+  final DateTime Function() _clock;
+  final Duration? utcOffset;
 
   // Demo location: Dhaka
   final Coordinates coordinates = Coordinates(23.8103, 90.4125);
   final prayerList = <PrayerItem>[].obs;
-  final nextPrayerName = ''.obs;
-  final nextPrayerTime = Rxn<DateTime>();
-  final countdown = 'Loading...'.obs;
+  final nextPrayer = Rxn<PrayerItem>();
+  final countdown = Rxn<Duration>();
+  late final today = _clock().obs;
 
   Timer? _timer;
   DateTime? _loadedDate;
@@ -27,17 +26,12 @@ class HomeController extends GetxController {
   @override
   void onInit() {
     super.onInit();
-    getUserName();
-    getCurrentDate();
     loadPrayerTimes();
     _timer = Timer.periodic(const Duration(seconds: 1), (_) {
       // Date change হলে prayer times আবার calculate করো
-      final now = DateTime.now();
+      final now = _clock();
 
-      if (_loadedDate == null ||
-          now.year != _loadedDate!.year ||
-          now.month != _loadedDate!.month ||
-          now.day != _loadedDate!.day) {
+      if (_loadedDate == null || !DateUtils.isSameDay(now, _loadedDate)) {
         loadPrayerTimes();
       } else {
         updateNextPrayer();
@@ -45,208 +39,82 @@ class HomeController extends GetxController {
     });
   }
 
-  Future<void> getUserName() async {
-    final prefs = await SharedPreferences.getInstance();
-
-    final name = prefs.getString('user_name') ?? 'User';
-    final profile = prefs.getString('profile_image_path');
-
-    userName.value = name;
-    profileImage.value = profile;
+  PrayerTimes _timesFor(DateTime day) {
+    final params = CalculationMethod.karachi.getParameters();
+    params.madhab = Madhab.hanafi;
+    return PrayerTimes(
+      coordinates,
+      DateComponents.from(day),
+      params,
+      utcOffset: utcOffset,
+    );
   }
 
   void loadPrayerTimes() {
-    final now = DateTime.now();
-
-    final params = CalculationMethod.karachi.getParameters();
-
-    params.madhab = Madhab.hanafi;
-
-    final todayTimes = PrayerTimes.today(coordinates, params);
+    final now = _clock();
+    final times = _timesFor(now);
 
     prayerList.assignAll([
-      PrayerItem(name: 'ফজর (Fajr)', time: todayTimes.fajr),
-      PrayerItem(name: 'যোহর (Dhuhr)', time: todayTimes.dhuhr),
-      PrayerItem(name: 'আসর (Asr)', time: todayTimes.asr),
-      PrayerItem(name: 'মাগরিব (Maghrib)', time: todayTimes.maghrib),
-      PrayerItem(name: 'এশা (Isha)', time: todayTimes.isha),
+      PrayerItem(key: 'fajr', time: times.fajr),
+      PrayerItem(key: 'dhuhr', time: times.dhuhr),
+      PrayerItem(key: 'asr', time: times.asr),
+      PrayerItem(key: 'maghrib', time: times.maghrib),
+      PrayerItem(key: 'isha', time: times.isha),
     ]);
 
-    _loadedDate = DateTime(now.year, now.month, now.day);
+    today.value = now;
+    _loadedDate = DateUtils.dateOnly(now);
 
     updateNextPrayer();
   }
 
   void updateNextPrayer() {
-    final now = DateTime.now();
+    final now = _clock();
 
-    // আজকের যে নামাজের সময় এখনো আসেনি, সেটি খুঁজবে
-    PrayerItem? next;
+    // আজকের যে নামাজের সময় এখনো আসেনি, সেটি খুঁজবে
+    // আজকের সব নামাজের সময় চলে গেলে আগামীকালের ফজর
+    final next =
+        prayerList.firstWhereOrNull((p) => p.time.isAfter(now)) ??
+        PrayerItem(
+          key: 'fajr',
+          time: _timesFor(now.add(const Duration(days: 1))).fajr,
+        );
 
-    for (final prayer in prayerList) {
-      if (prayer.time.isAfter(now)) {
-        next = prayer;
-        break;
-      }
-    }
-
-    // আজকের সব নামাজের সময় চলে গেলে আগামীকালের ফজর
-    if (next == null) {
-      final tomorrow = now.add(const Duration(days: 1));
-
-      final params = CalculationMethod.karachi.getParameters();
-
-      params.madhab = Madhab.hanafi;
-
-      final tomorrowTimes = PrayerTimes(
-        coordinates,
-        DateComponents.from(tomorrow),
-        params,
-      );
-
-      next = PrayerItem(name: 'ফজর (Fajr)', time: tomorrowTimes.fajr);
-    }
-
-    nextPrayerName.value = next.name;
-    nextPrayerTime.value = next.time;
-
-    final remaining = next.time.difference(now);
-
-    final hours = remaining.inHours;
-    final minutes = remaining.inMinutes % 60;
-    final seconds = remaining.inSeconds % 60;
-
-    countdown.value =
-        '${hours.toString().padLeft(2, '0')}:'
-        '${minutes.toString().padLeft(2, '0')}:'
-        '${seconds.toString().padLeft(2, '0')}';
-  }
-
-  String formatTime(DateTime time) {
-    return DateFormat('hh:mm a').format(time);
-  }
-
-  void getCurrentDate() {
-    DateTime now = DateTime.now();
-
-    currentDate.value = DateFormat('EEEE, dd MMMM yyyy').format(now);
+    nextPrayer.value = next;
+    countdown.value = next.time.difference(now);
   }
 
   //quick access items
-  final RxList<IslamicCategoryModel> categories = <IslamicCategoryModel>[
-    const IslamicCategoryModel(
-      id: 1,
-      title: 'Al-Quran',
-      subtitle: 'Read and listen Quran',
-      icon: Icons.menu_book_rounded,
-      route: '/quran',
+  static const categories = [
+    IslamicCategoryModel('cat_quran', Icons.menu_book_rounded, '/quran'),
+    IslamicCategoryModel('cat_dua', Icons.volunteer_activism_rounded, '/dua'),
+    IslamicCategoryModel('cat_namaz', Icons.mosque_rounded, '/namaz'),
+    IslamicCategoryModel('cat_qibla', Icons.explore_rounded, '/qiblaScreen'),
+    IslamicCategoryModel('cat_hadith', Icons.auto_stories_rounded, '/hadith'),
+    IslamicCategoryModel('cat_tasbih', Icons.radio_button_checked, '/tasbih'),
+    IslamicCategoryModel('cat_history', Icons.history_edu_rounded, '/history'),
+    IslamicCategoryModel('cat_dream', Icons.nightlight_round, '/dream'),
+    IslamicCategoryModel(
+      'cat_names',
+      Icons.auto_awesome_rounded,
+      '/names-of-allah',
     ),
-    const IslamicCategoryModel(
-      id: 2,
-      title: 'Dua & Azkar',
-      subtitle: 'Daily duas and zikr',
-      icon: Icons.volunteer_activism_rounded,
-      route: '/dua',
+    IslamicCategoryModel(
+      'cat_calendar',
+      Icons.calendar_month_rounded,
+      '/calendar',
     ),
-    const IslamicCategoryModel(
-      id: 3,
-      title: 'Namaz',
-      subtitle: 'Prayer time and guide',
-      icon: Icons.mosque_rounded,
-      route: '/namaz',
+    IslamicCategoryModel('cat_zakat', Icons.calculate_rounded, '/zakat'),
+    IslamicCategoryModel(
+      'cat_amal',
+      Icons.check_circle_outline_rounded,
+      '/daily-amal',
     ),
-    const IslamicCategoryModel(
-      id: 4,
-      title: 'Qibla',
-      subtitle: 'Find Qibla direction',
-      icon: Icons.explore_rounded,
-      route: '/qiblaScreen',
-    ),
-    const IslamicCategoryModel(
-      id: 5,
-      title: 'Hadith',
-      subtitle: 'Authentic Hadith',
-      icon: Icons.auto_stories_rounded,
-      route: '/hadith',
-    ),
-    const IslamicCategoryModel(
-      id: 6,
-      title: 'Digital Tasbih',
-      subtitle: 'Count your zikr',
-      icon: Icons.radio_button_checked,
-      route: '/tasbih',
-    ),
-    const IslamicCategoryModel(
-      id: 7,
-      title: 'Islamic History',
-      subtitle: 'Learn Islamic history',
-      icon: Icons.history_edu_rounded,
-      route: '/history',
-    ),
-    const IslamicCategoryModel(
-      id: 8,
-      title: 'Dream Interpretation',
-      subtitle: 'Islamic dreams',
-      icon: Icons.nightlight_round,
-      route: '/dream',
-    ),
-    const IslamicCategoryModel(
-      id: 9,
-      title: '99 Names of Allah',
-      subtitle: 'Asma ul Husna',
-      icon: Icons.auto_awesome_rounded,
-      route: '/names-of-allah',
-    ),
-    const IslamicCategoryModel(
-      id: 10,
-      title: 'Islamic Calendar',
-      subtitle: 'Hijri dates and events',
-      icon: Icons.calendar_month_rounded,
-      route: '/calendar',
-    ),
-    const IslamicCategoryModel(
-      id: 11,
-      title: 'Zakat Calculator',
-      subtitle: 'Calculate your Zakat',
-      icon: Icons.calculate_rounded,
-      route: '/zakat',
-    ),
-    const IslamicCategoryModel(
-      id: 12,
-      title: 'Daily Amal',
-      subtitle: 'Track daily worship',
-      icon: Icons.check_circle_outline_rounded,
-      route: '/daily-amal',
-    ),
-    const IslamicCategoryModel(
-      id: 13,
-      title: 'Islamic Quiz',
-      subtitle: 'Test Islamic knowledge',
-      icon: Icons.quiz_rounded,
-      route: '/quiz',
-    ),
-    const IslamicCategoryModel(
-      id: 14,
-      title: 'Hajj & Umrah',
-      subtitle: 'Pilgrimage guide',
-      icon: Icons.flight_rounded,
-      route: '/hajj-umrah',
-    ),
-    const IslamicCategoryModel(
-      id: 15,
-      title: 'Islamic Audio',
-      subtitle: 'Listen to Quran',
-      icon: Icons.headphones_rounded,
-      route: '/audio',
-    ),
-    const IslamicCategoryModel(
-      id: 16,
-      title: 'Islamic Quotes',
-      subtitle: 'Daily reminders',
-      icon: Icons.format_quote_rounded,
-      route: '/quotes',
-    ),
-  ].obs;
+    IslamicCategoryModel('cat_quiz', Icons.quiz_rounded, '/quiz'),
+    IslamicCategoryModel('cat_hajj', Icons.flight_rounded, '/hajj-umrah'),
+    IslamicCategoryModel('cat_audio', Icons.headphones_rounded, '/audio'),
+    IslamicCategoryModel('cat_quotes', Icons.format_quote_rounded, '/quotes'),
+  ];
 
   @override
   void onClose() {

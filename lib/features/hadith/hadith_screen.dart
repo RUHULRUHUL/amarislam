@@ -1,4 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:amarislam/core/widgets/state_views.dart';
+import 'package:amarislam/localization/locale_controller.dart';
+import 'package:amarislam/theme/app_palette.dart';
+import 'package:amarislam/theme/app_theme.dart';
 import 'package:get/get.dart';
 import 'package:amarislam/features/hadith/hadith_controller.dart';
 import 'package:amarislam/features/hadith/hadith_list_screen.dart';
@@ -18,31 +22,10 @@ class _HadithScreenState extends State<HadithScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xFFF8F9FA),
-      appBar: AppBar(
-        backgroundColor: Colors.white,
-        elevation: 0,
-        leading: IconButton(
-          icon: const Icon(
-            Icons.arrow_back_ios_new_rounded,
-            color: Colors.black,
-          ),
-          onPressed: () => Get.back(),
-        ),
-        title: const Text(
-          "হাদিস",
-          style: TextStyle(
-            color: Colors.black,
-            fontSize: 22,
-            fontWeight: FontWeight.bold,
-          ),
-        ),
-      ),
+      appBar: AppBar(title: Text('hadith'.tr)),
       body: Obx(() {
         if (controller.isLoading.value) {
-          return const Center(
-            child: CircularProgressIndicator(color: Color(0xFF2E7D32)),
-          );
+          return const LoadingView();
         }
 
         return SingleChildScrollView(
@@ -55,12 +38,9 @@ class _HadithScreenState extends State<HadithScreen> {
                 _buildSearchResults()
               else ...[
                 _buildDailyHadithCard(),
-                _buildSectionHeader(
-                  "প্রয়োজনীয় ক্যাটাগরি",
-                  "Daily Life Categories",
-                ),
+                _buildSectionHeader('hadith_categories'.tr),
                 _buildDailyLifeCategoriesGrid(),
-                _buildSectionHeader("হাদিস গ্রন্থসমূহ", "Authentic Books"),
+                _buildSectionHeader('hadith_books'.tr),
                 _buildBooksGrid(),
               ],
               const SizedBox(height: 30),
@@ -76,11 +56,11 @@ class _HadithScreenState extends State<HadithScreen> {
       padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
       child: Container(
         decoration: BoxDecoration(
-          color: Colors.white,
+          color: context.colors.surfaceContainer,
           borderRadius: BorderRadius.circular(15),
           boxShadow: [
             BoxShadow(
-              color: Colors.black.withValues(alpha: 0.04),
+              color: context.colors.shadow.withValues(alpha: 0.04),
               blurRadius: 10,
               offset: const Offset(0, 4),
             ),
@@ -89,11 +69,10 @@ class _HadithScreenState extends State<HadithScreen> {
         child: TextField(
           onChanged: (value) => controller.searchHadiths(value),
           decoration: InputDecoration(
-            hintText: "হাদিস বা বিষয় খুঁজুন...",
-            hintStyle: TextStyle(color: Colors.grey.shade400, fontSize: 14),
-            prefixIcon: const Icon(
+            hintText: 'hadith_search_hint'.tr,
+            prefixIcon: Icon(
               Icons.search_rounded,
-              color: Color(0xFF2E7D32),
+              color: context.colors.primary,
             ),
             suffixIcon: Obx(
               () => controller.isSearching.value
@@ -120,7 +99,9 @@ class _HadithScreenState extends State<HadithScreen> {
         Padding(
           padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
           child: Text(
-            "অনুসন্ধানের ফলাফল (${controller.searchResults.length})",
+            'search_results'.trParams({
+              'count': l10n.number(controller.searchResults.length),
+            }),
             style: const TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
           ),
         ),
@@ -153,38 +134,20 @@ class _HadithScreenState extends State<HadithScreen> {
           },
         ),
         if (controller.searchResults.isEmpty)
-          const Padding(
-            padding: EdgeInsets.all(32.0),
-            child: Center(child: Text("কোন ফলাফল পাওয়া যায়নি")),
+          Padding(
+            padding: const EdgeInsets.all(32),
+            child: Center(child: Text('no_results'.tr)),
           ),
       ],
     );
   }
 
-  Widget _buildSectionHeader(String title, String subtitle) {
+  Widget _buildSectionHeader(String title) {
     return Padding(
-      padding: const EdgeInsets.fromLTRB(16, 24, 16, 12),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Text(
-            title,
-            style: const TextStyle(
-              fontSize: 18,
-              fontWeight: FontWeight.bold,
-              color: Colors.black87,
-            ),
-          ),
-          const SizedBox(height: 2),
-          Text(
-            subtitle,
-            style: TextStyle(
-              fontSize: 12,
-              color: Colors.grey.shade50,
-              letterSpacing: 0.5,
-            ),
-          ),
-        ],
+      padding: const EdgeInsetsDirectional.fromSTEB(16, 24, 16, 12),
+      child: Text(
+        title,
+        style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
       ),
     );
   }
@@ -203,19 +166,8 @@ class _HadithScreenState extends State<HadithScreen> {
           margin: const EdgeInsets.all(16),
           padding: const EdgeInsets.all(22),
           decoration: BoxDecoration(
-            gradient: const LinearGradient(
-              colors: [Color(0xFF1B5E20), Color(0xFF2E7D32), Color(0xFF388E3C)],
-              begin: Alignment.topLeft,
-              end: Alignment.bottomRight,
-            ),
+            color: context.colors.primary,
             borderRadius: BorderRadius.circular(24),
-            boxShadow: [
-              BoxShadow(
-                color: Colors.green.withValues(alpha: 0.25),
-                blurRadius: 15,
-                offset: const Offset(0, 8),
-              ),
-            ],
           ),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
@@ -225,28 +177,29 @@ class _HadithScreenState extends State<HadithScreen> {
                   Container(
                     padding: const EdgeInsets.all(6),
                     decoration: BoxDecoration(
-                      color: Colors.white.withValues(alpha: 0.2),
+                      color: context.colors.onPrimary.withValues(alpha: 0.2),
                       shape: BoxShape.circle,
                     ),
-                    child: const Icon(
+                    child: Icon(
                       Icons.star_rounded,
-                      color: Colors.white,
+                      color: context.colors.onPrimary,
                       size: 18,
                     ),
                   ),
                   const SizedBox(width: 10),
-                  const Text(
-                    "আজকের হাদিস",
-                    style: TextStyle(
-                      color: Colors.white,
-                      fontSize: 14,
-                      fontWeight: FontWeight.bold,
+                  Expanded(
+                    child: Text(
+                      'todays_hadith'.tr,
+                      style: TextStyle(
+                        color: context.colors.onPrimary,
+                        fontSize: 14,
+                        fontWeight: FontWeight.bold,
+                      ),
                     ),
                   ),
-                  const Spacer(),
-                  const Icon(
+                  Icon(
                     Icons.arrow_forward_ios_rounded,
-                    color: Colors.white70,
+                    color: context.colors.onPrimary,
                     size: 14,
                   ),
                 ],
@@ -256,8 +209,9 @@ class _HadithScreenState extends State<HadithScreen> {
                 "“${hadith.bangla}”",
                 maxLines: 3,
                 overflow: TextOverflow.ellipsis,
-                style: const TextStyle(
-                  color: Colors.white,
+                textDirection: TextDirection.ltr,
+                style: TextStyle(
+                  color: context.colors.onPrimary,
                   fontSize: 17,
                   fontWeight: FontWeight.w600,
                   height: 1.6,
@@ -267,12 +221,14 @@ class _HadithScreenState extends State<HadithScreen> {
               Row(
                 mainAxisAlignment: MainAxisAlignment.end,
                 children: [
-                  Text(
-                    "— ${hadith.reference}",
-                    style: const TextStyle(
-                      color: Colors.white70,
-                      fontSize: 13,
-                      fontStyle: FontStyle.italic,
+                  Flexible(
+                    child: Text(
+                      '— ${hadith.reference}',
+                      style: TextStyle(
+                        color: context.colors.onPrimary,
+                        fontSize: 13,
+                        fontStyle: FontStyle.italic,
+                      ),
                     ),
                   ),
                 ],
@@ -289,16 +245,16 @@ class _HadithScreenState extends State<HadithScreen> {
       shrinkWrap: true,
       physics: const NeverScrollableScrollPhysics(),
       padding: const EdgeInsets.symmetric(horizontal: 16),
-      gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-        crossAxisCount: 3,
+      gridDelegate: SliverGridDelegateWithMaxCrossAxisExtent(
+        maxCrossAxisExtent: MediaQuery.textScalerOf(context).scale(130),
         crossAxisSpacing: 10,
         mainAxisSpacing: 10,
-        childAspectRatio: 0.88,
+        mainAxisExtent: 76 + MediaQuery.textScalerOf(context).scale(48),
       ),
       itemCount: controller.dailyLifeCategories.length,
       itemBuilder: (context, index) {
         final cat = controller.dailyLifeCategories[index];
-        final color = Color(int.parse(cat.color.replaceAll('#', '0xFF')));
+        final color = AppPalette.fromContent(cat.color, context.colors);
         return InkWell(
           onTap: () {
             Get.to(
@@ -307,12 +263,12 @@ class _HadithScreenState extends State<HadithScreen> {
           },
           child: Container(
             decoration: BoxDecoration(
-              color: Colors.white,
+              color: context.colors.surfaceContainer,
               borderRadius: BorderRadius.circular(20),
-              border: Border.all(color: Colors.grey.shade50),
+              border: Border.all(color: context.colors.outlineVariant),
               boxShadow: [
                 BoxShadow(
-                  color: Colors.black.withValues(alpha: 0.02),
+                  color: context.colors.shadow.withValues(alpha: 0.02),
                   blurRadius: 10,
                   offset: const Offset(0, 4),
                 ),
@@ -324,19 +280,22 @@ class _HadithScreenState extends State<HadithScreen> {
                 Container(
                   padding: const EdgeInsets.all(12),
                   decoration: BoxDecoration(
-                    color: color.withValues(alpha: 0.08),
+                    color: color.withValues(alpha: 0.12),
                     shape: BoxShape.circle,
                   ),
                   child: Icon(_getIconData(cat.icon), color: color, size: 26),
                 ),
                 const SizedBox(height: 8),
-                Text(
-                  cat.title,
-                  textAlign: TextAlign.center,
-                  style: const TextStyle(
-                    fontSize: 12,
-                    fontWeight: FontWeight.bold,
-                    color: Colors.black87,
+                Flexible(
+                  child: Text(
+                    cat.title,
+                    textAlign: TextAlign.center,
+                    maxLines: 2,
+                    overflow: TextOverflow.ellipsis,
+                    style: const TextStyle(
+                      fontSize: 12,
+                      fontWeight: FontWeight.bold,
+                    ),
                   ),
                 ),
               ],
@@ -352,11 +311,11 @@ class _HadithScreenState extends State<HadithScreen> {
       shrinkWrap: true,
       physics: const NeverScrollableScrollPhysics(),
       padding: const EdgeInsets.symmetric(horizontal: 16),
-      gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-        crossAxisCount: 2,
+      gridDelegate: SliverGridDelegateWithMaxCrossAxisExtent(
+        maxCrossAxisExtent: MediaQuery.textScalerOf(context).scale(190),
         crossAxisSpacing: 16,
         mainAxisSpacing: 16,
-        childAspectRatio: 0.9,
+        mainAxisExtent: 100 + MediaQuery.textScalerOf(context).scale(88),
       ),
       itemCount: controller.hadithBooks.length,
       itemBuilder: (context, index) {
@@ -367,6 +326,7 @@ class _HadithScreenState extends State<HadithScreen> {
   }
 
   Widget _buildBookCard(HadithBook book) {
+    final color = AppPalette.fromContent(book.color, context.colors);
     return InkWell(
       onTap: () {
         Get.to(() => HadithListScreen(categoryId: book.id, title: book.title));
@@ -374,12 +334,12 @@ class _HadithScreenState extends State<HadithScreen> {
       child: Container(
         padding: const EdgeInsets.all(16),
         decoration: BoxDecoration(
-          color: Colors.white,
+          color: context.colors.surfaceContainer,
           borderRadius: BorderRadius.circular(24),
-          border: Border.all(color: Colors.grey.shade100),
+          border: Border.all(color: context.colors.outlineVariant),
           boxShadow: [
             BoxShadow(
-              color: book.bgColor.withValues(alpha: 0.05),
+              color: color.withValues(alpha: 0.05),
               blurRadius: 15,
               offset: const Offset(0, 5),
             ),
@@ -391,40 +351,45 @@ class _HadithScreenState extends State<HadithScreen> {
             Container(
               padding: const EdgeInsets.all(12),
               decoration: BoxDecoration(
-                color: book.bgColor.withValues(alpha: 0.1),
+                color: color.withValues(alpha: 0.1),
                 borderRadius: BorderRadius.circular(15),
               ),
-              child: Icon(
-                Icons.menu_book_rounded,
-                color: book.bgColor,
-                size: 24,
-              ),
+              child: Icon(Icons.menu_book_rounded, color: color, size: 24),
             ),
             const Spacer(),
             Text(
               book.title,
-              style: const TextStyle(
-                fontSize: 15,
-                fontWeight: FontWeight.bold,
-                color: Colors.black87,
-              ),
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: const TextStyle(fontSize: 15, fontWeight: FontWeight.bold),
             ),
             const SizedBox(height: 4),
             Text(
               book.subtitle,
-              style: TextStyle(fontSize: 11, color: Colors.grey.shade500),
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: TextStyle(
+                fontSize: 11,
+                color: context.colors.onSurfaceVariant,
+              ),
             ),
             const SizedBox(height: 8),
             Row(
               children: [
-                Icon(Icons.list_alt_rounded, size: 14, color: book.bgColor),
+                Icon(Icons.list_alt_rounded, size: 14, color: color),
                 const SizedBox(width: 4),
-                Text(
-                  "${book.totalHadith} টি হাদিস",
-                  style: TextStyle(
-                    fontSize: 10,
-                    fontWeight: FontWeight.bold,
-                    color: book.bgColor,
+                Flexible(
+                  child: Text(
+                    'hadith_count'.trParams({
+                      'count': l10n.number(book.totalHadith),
+                    }),
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: TextStyle(
+                      fontSize: 10,
+                      fontWeight: FontWeight.bold,
+                      color: color,
+                    ),
                   ),
                 ),
               ],

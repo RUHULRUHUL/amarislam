@@ -1,102 +1,76 @@
-import 'package:flutter/material.dart';
+import 'package:amarislam/core/constants/app_info.dart';
+import 'package:amarislam/storage/preferences.dart';
 import 'package:get/get.dart';
-import 'package:shared_preferences/shared_preferences.dart';
 import 'package:share_plus/share_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+/// Text size, reading and accessibility options, persisted in Hive.
 class SettingsController extends GetxController {
-  var isDarkMode = false.obs;
-  var isNotificationOn = true.obs;
-  var selectedLanguage = 'English'.obs;
+  SettingsController(this._prefs);
 
-  @override
-  void onInit() {
-    super.onInit();
-    loadSettings();
+  final Preferences _prefs;
+
+  late final textScale = _prefs.textScale.obs;
+  late final arabicScale = _prefs.arabicScale.obs;
+  late final showBangla = _prefs.showBangla.obs;
+  late final showEnglish = _prefs.showEnglish.obs;
+  late final boldText = _prefs.boldText.obs;
+  late final reduceMotion = _prefs.reduceMotion.obs;
+
+  Future<void> setTextScale(double v) async {
+    textScale.value = v;
+    await _prefs.setTextScale(v);
   }
 
-  // থিম পরিবর্তন
-  void toggleTheme(bool value) {
-    isDarkMode.value = value;
-    Get.changeThemeMode(value ? ThemeMode.dark : ThemeMode.light);
-    saveSettings();
+  Future<void> setArabicScale(double v) async {
+    arabicScale.value = v;
+    await _prefs.setArabicScale(v);
   }
 
-  // নোটিফিকেশন টগল
-  void toggleNotification(bool value) {
-    isNotificationOn.value = value;
-    saveSettings();
+  Future<void> setShowBangla(bool v) async {
+    showBangla.value = v;
+    await _prefs.setShowBangla(v);
   }
 
-  // ভাষা পরিবর্তন
-  void changeLanguage(String lang) {
-    selectedLanguage.value = lang;
-    saveSettings();
+  Future<void> setShowEnglish(bool v) async {
+    showEnglish.value = v;
+    await _prefs.setShowEnglish(v);
   }
 
-  // অ্যাপ শেয়ার ফাংশন
-  void shareApp() {
-    SharePlus.instance.share(
-      ShareParams(
-        text:
-            'Download Amar Islam App for Prayer Times, Quran and more: https://play.google.com/store/apps/details?id=com.your.package',
-      ),
-    );
+  Future<void> setBoldText(bool v) async {
+    boldText.value = v;
+    await _prefs.setBoldText(v);
   }
 
-  // রেট অ্যাপ (Play Store এ নিয়ে যাবে)
-  void rateApp() async {
-    final Uri url = Uri.parse(
-      'https://play.google.com/store/apps/details?id=com.your.package',
-    );
+  Future<void> setReduceMotion(bool v) async {
+    reduceMotion.value = v;
+    await _prefs.setReduceMotion(v);
+  }
+
+  Future<void> shareApp() => SharePlus.instance.share(
+    ShareParams(text: 'share_app_text'.trParams({'url': AppInfo.storeUrl})),
+  );
+
+  Future<void> rateApp() => _open(AppInfo.storeUrl);
+
+  Future<void> openPrivacyPolicy() => _open(AppInfo.privacyPolicyUrl);
+
+  Future<void> _open(String url) async {
+    var opened = false;
     try {
-      if (!await launchUrl(url, mode: LaunchMode.externalApplication)) {
-        Get.snackbar(
-          "Error",
-          "Could not launch Play Store",
-          snackPosition: SnackPosition.BOTTOM,
-        );
-      }
-    } catch (e) {
+      opened = await launchUrl(
+        Uri.parse(url),
+        mode: LaunchMode.externalApplication,
+      );
+    } catch (_) {
+      // Reported to the user below.
+    }
+    if (!opened) {
       Get.snackbar(
-        "Error",
-        "Something went wrong",
+        'error'.tr,
+        'cannot_open_link'.tr,
         snackPosition: SnackPosition.BOTTOM,
       );
     }
-  }
-
-  // Privacy Policy লিঙ্কে নিয়ে যাবে
-  void openPrivacyPolicy() async {
-    final Uri url = Uri.parse('https://yourwebsite.com/privacy-policy');
-    try {
-      if (!await launchUrl(url, mode: LaunchMode.externalApplication)) {
-        Get.snackbar(
-          "Error",
-          "Could not open Privacy Policy",
-          snackPosition: SnackPosition.BOTTOM,
-        );
-      }
-    } catch (e) {
-      Get.snackbar(
-        "Error",
-        "Something went wrong",
-        snackPosition: SnackPosition.BOTTOM,
-      );
-    }
-  }
-
-  Future<void> saveSettings() async {
-    final prefs = await SharedPreferences.getInstance();
-    await prefs.setBool('isDarkMode', isDarkMode.value);
-    await prefs.setBool('isNotificationOn', isNotificationOn.value);
-    await prefs.setString('language', selectedLanguage.value);
-  }
-
-  Future<void> loadSettings() async {
-    final prefs = await SharedPreferences.getInstance();
-    isDarkMode.value = prefs.getBool('isDarkMode') ?? false;
-    isNotificationOn.value = prefs.getBool('isNotificationOn') ?? true;
-    selectedLanguage.value = prefs.getString('language') ?? 'English';
   }
 }

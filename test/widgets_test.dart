@@ -1,9 +1,16 @@
 import 'package:amarislam/core/widgets/state_views.dart';
+import 'package:amarislam/localization/app_translations.dart';
+import 'package:get/get.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-Future<void> _show(WidgetTester tester, Widget child) =>
-    tester.pumpWidget(MaterialApp(home: Scaffold(body: child)));
+Future<void> _show(WidgetTester tester, Widget child) => tester.pumpWidget(
+  GetMaterialApp(
+    translations: AppTranslations(),
+    locale: const Locale('en'),
+    home: Scaffold(body: child),
+  ),
+);
 
 void main() {
   testWidgets('loading shows a spinner', (tester) async {

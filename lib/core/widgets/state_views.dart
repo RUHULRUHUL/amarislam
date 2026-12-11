@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
 
 /// Shared loading, empty, error, offline and stale-content widgets.
-/// Their strings move to translation files in Phase 2.
 class LoadingView extends StatelessWidget {
   const LoadingView({super.key});
 
@@ -11,31 +11,28 @@ class LoadingView extends StatelessWidget {
 }
 
 class EmptyView extends StatelessWidget {
-  const EmptyView({super.key, this.message = 'Nothing here yet'});
+  const EmptyView({super.key, this.message});
 
-  final String message;
+  final String? message;
 
   @override
-  Widget build(BuildContext context) => _Message(Icons.inbox_outlined, message);
+  Widget build(BuildContext context) =>
+      _Message(Icons.inbox_outlined, message ?? 'nothing_here'.tr);
 }
 
 class ErrorStateView extends StatelessWidget {
-  const ErrorStateView({
-    super.key,
-    this.message = 'Something went wrong',
-    this.onRetry,
-  });
+  const ErrorStateView({super.key, this.message, this.onRetry});
 
-  final String message;
+  final String? message;
   final VoidCallback? onRetry;
 
   @override
   Widget build(BuildContext context) => _Message(
     Icons.error_outline,
-    message,
+    message ?? 'something_wrong'.tr,
     action: onRetry == null
         ? null
-        : FilledButton(onPressed: onRetry, child: const Text('Retry')),
+        : FilledButton(onPressed: onRetry, child: Text('retry'.tr)),
   );
 }
 
@@ -57,7 +54,7 @@ class OfflineBanner extends StatelessWidget {
               const SizedBox(width: 8),
               Expanded(
                 child: Text(
-                  'You are offline',
+                  'offline'.tr,
                   style: TextStyle(color: colors.onErrorContainer),
                 ),
               ),
@@ -74,9 +71,9 @@ class StaleContentBadge extends StatelessWidget {
   const StaleContentBadge({super.key});
 
   @override
-  Widget build(BuildContext context) => const Chip(
-    avatar: Icon(Icons.history, size: 18),
-    label: Text('May be out of date'),
+  Widget build(BuildContext context) => Chip(
+    avatar: const Icon(Icons.history, size: 18),
+    label: Text('stale'.tr),
   );
 }
 

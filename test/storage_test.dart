@@ -5,11 +5,15 @@ import 'package:amarislam/storage/hive_helper.dart';
 import 'package:amarislam/storage/migration_runner.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hive/hive.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
   late Directory dir;
 
-  setUp(() => dir = Directory.systemTemp.createTempSync('amarislam_hive'));
+  setUp(() {
+    SharedPreferences.setMockInitialValues({});
+    dir = Directory.systemTemp.createTempSync('amarislam_hive');
+  });
 
   tearDown(() async {
     await Hive.close();
@@ -46,7 +50,7 @@ void main() {
 
     await HiveHelper().init(path: dir.path);
     expect(HiveHelper().getLastRead(), {'surah': 2, 'ayah': 3});
-    expect(HiveHelper().schemaVersion, 1);
+    expect(HiveHelper().schemaVersion, HiveHelper.migrations.last.version);
   });
 
   group('migration runner', () {

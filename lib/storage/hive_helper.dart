@@ -3,6 +3,10 @@ import 'dart:math';
 import 'package:amarislam/features/quran/models/bookmark_model.dart';
 import 'package:amarislam/features/hadith/models/hadith_bookmark_model.dart';
 import 'package:hive_flutter/hive_flutter.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+import 'package:amarislam/localization/app_language.dart';
+import 'package:amarislam/storage/preferences.dart';
+import 'package:flutter/material.dart' show ThemeMode;
 import 'package:amarislam/storage/migration_runner.dart';
 
 import 'package:amarislam/storage/models/app_settings.dart';
@@ -24,11 +28,30 @@ class HiveHelper {
   late Box<dynamic> progressBox;
   late Box<dynamic> syncMetaBox;
 
+  /// The user's settings (language, theme, reading and accessibility).
+  late Preferences preferences;
+
   /// Schema changes go here, newest last. Never edit or remove a shipped step.
   static final List<Migration> migrations = [
     // 1: baseline. Data written before versioning is already in this shape.
     Migration(1, () async {}),
+    // 2: settings move from SharedPreferences into Hive.
+    Migration(2, _importLegacySettings),
   ];
+
+  static Future<void> _importLegacySettings() async {
+    final legacy = await SharedPreferences.getInstance();
+    final prefs = Preferences(Hive.box(Preferences.boxName));
+    final language = switch (legacy.getString('language')) {
+      'English' => AppLanguage.en,
+      'Bangla' => AppLanguage.bn,
+      _ => null,
+    };
+    if (language != null) await prefs.setLanguage(language);
+    if (legacy.getBool('isDarkMode') ?? false) {
+      await prefs.setThemeMode(ThemeMode.dark);
+    }
+  }
 
   /// [path] is for tests; the app uses the platform documents directory.
   Future<void> init({String? path}) async {
@@ -49,6 +72,7 @@ class HiveHelper {
     cacheBox = await Hive.openBox('cacheBox');
     progressBox = await Hive.openBox('progressBox');
     syncMetaBox = await Hive.openBox('syncMetaBox');
+    preferences = Preferences(await Hive.openBox(Preferences.boxName));
 
     await MigrationRunner(meta: _miscBox, migrations: migrations).run();
 

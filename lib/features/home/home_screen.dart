@@ -1,8 +1,10 @@
 import 'package:amarislam/core/constants/app_image.dart';
-import 'package:flutter/material.dart';
 import 'package:amarislam/features/home/home_controller.dart';
+import 'package:amarislam/features/profile/profile_controller.dart';
+import 'package:amarislam/localization/locale_controller.dart';
+import 'package:amarislam/theme/app_theme.dart';
+import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:intl/intl.dart';
 
 class DashboardScreen extends StatefulWidget {
   const DashboardScreen({super.key});
@@ -13,38 +15,24 @@ class DashboardScreen extends StatefulWidget {
 
 class _DashboardScreenState extends State<DashboardScreen> {
   final HomeController controller = Get.find<HomeController>();
+  final ProfileController profile = Get.find<ProfileController>();
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xFFF8F9FA),
       appBar: AppBar(
-        backgroundColor: Colors.white,
-        elevation: 0,
         centerTitle: false,
-        title: const Text(
-          "Amar Islam",
-          style: TextStyle(
-            color: Colors.black,
-            fontSize: 22,
-            fontWeight: FontWeight.bold,
-          ),
+        title: Text(
+          'app_name'.tr,
+          style: const TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
         ),
         actions: [
-          Container(
-            margin: const EdgeInsets.only(right: 16),
-            decoration: BoxDecoration(
-              color: Colors.grey.shade100,
-              shape: BoxShape.circle,
-            ),
-            child: IconButton(
-              onPressed: () {},
-              icon: const Icon(
-                Icons.notifications_none_rounded,
-                color: Colors.black,
-              ),
-            ),
+          IconButton.filledTonal(
+            tooltip: 'notifications'.tr,
+            onPressed: () {},
+            icon: const Icon(Icons.notifications_none_rounded),
           ),
+          const SizedBox(width: 12),
         ],
       ),
       body: SingleChildScrollView(
@@ -54,12 +42,11 @@ class _DashboardScreenState extends State<DashboardScreen> {
           children: [
             _buildGreetingSection(),
             _buildNextPrayerCard(),
-            _buildPrayerListHeader(),
+            _buildHeader('todays_schedule'.tr),
             _buildHorizontalPrayerList(),
             const SizedBox(height: 5),
-            _buildQuickAccessListHeader(),
-            const SizedBox(height: 5),
-            _buildQuickAccessCategoryList(),
+            _buildHeader('quick_access'.tr),
+            _buildQuickAccessGrid(),
           ],
         ),
       ),
@@ -72,25 +59,24 @@ class _DashboardScreenState extends State<DashboardScreen> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Obx(
-            () => Text(
-              "Assalamu Alaikum, ${controller.userName.value}",
+          Obx(() {
+            final name = profile.name.value;
+            return Text(
+              'greeting'.trParams({
+                'name': name.isEmpty ? 'default_user'.tr : name,
+              }),
               style: TextStyle(
                 fontSize: 16,
-                color: Colors.grey.shade600,
+                color: context.colors.onSurfaceVariant,
                 fontWeight: FontWeight.w500,
               ),
-            ),
-          ),
+            );
+          }),
           const SizedBox(height: 4),
           Obx(
             () => Text(
-              controller.currentDate.value,
-              style: const TextStyle(
-                fontSize: 18,
-                fontWeight: FontWeight.bold,
-                color: Colors.black87,
-              ),
+              l10n.longDate(controller.today.value),
+              style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
             ),
           ),
         ],
@@ -99,30 +85,21 @@ class _DashboardScreenState extends State<DashboardScreen> {
   }
 
   Widget _buildNextPrayerCard() {
+    final colors = context.colors;
+    final onCard = TextStyle(color: colors.onPrimary);
     return Container(
       width: double.infinity,
       margin: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
       decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(20),
-        gradient: const LinearGradient(
-          begin: Alignment.topLeft,
-          end: Alignment.bottomRight,
-          colors: [Color(0xFF2E7D32), Color(0xFF4CAF50)],
-        ),
-        boxShadow: [
-          BoxShadow(
-            color: Colors.green.withValues(alpha: 0.3),
-            blurRadius: 15,
-            offset: const Offset(0, 8),
-          ),
-        ],
+        color: colors.primary,
+        borderRadius: BorderRadius.circular(24),
       ),
       child: ClipRRect(
         borderRadius: BorderRadius.circular(24),
         child: Stack(
           children: [
-            Positioned(
-              right: -30,
+            PositionedDirectional(
+              end: -30,
               bottom: -20,
               child: Opacity(
                 opacity: 0.15,
@@ -134,79 +111,73 @@ class _DashboardScreenState extends State<DashboardScreen> {
               ),
             ),
             Padding(
-              padding: const EdgeInsets.all(24.0),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  const Text(
-                    "Next Prayer",
-                    style: TextStyle(
-                      color: Colors.white,
-                      fontSize: 16,
-                      fontWeight: FontWeight.w500,
+              padding: const EdgeInsets.all(24),
+              child: Obx(() {
+                final next = controller.nextPrayer.value;
+                final remaining = controller.countdown.value;
+                return Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      'next_prayer'.tr,
+                      style: onCard.copyWith(
+                        fontSize: 16,
+                        fontWeight: FontWeight.w500,
+                      ),
                     ),
-                  ),
-                  const SizedBox(height: 8),
-                  Obx(
-                    () => Text(
-                      controller.nextPrayerName.value,
-                      style: const TextStyle(
-                        color: Colors.white,
+                    const SizedBox(height: 8),
+                    Text(
+                      next?.key.tr ?? '',
+                      style: onCard.copyWith(
                         fontSize: 32,
                         fontWeight: FontWeight.bold,
                       ),
                     ),
-                  ),
-                  const SizedBox(height: 8),
-                  Row(
-                    children: [
-                      const Icon(
-                        Icons.access_time_filled,
-                        color: Colors.white70,
-                        size: 20,
-                      ),
-                      const SizedBox(width: 8),
-                      Obx(() {
-                        final time = controller.nextPrayerTime.value;
-                        return Text(
-                          time != null
-                              ? DateFormat('hh:mm a').format(time)
-                              : '--:--',
-                          style: const TextStyle(
-                            color: Colors.white,
-                            fontSize: 20,
-                            fontWeight: FontWeight.w600,
+                    const SizedBox(height: 8),
+                    Row(
+                      children: [
+                        Icon(
+                          Icons.access_time_filled,
+                          color: colors.onPrimary,
+                          size: 20,
+                        ),
+                        const SizedBox(width: 8),
+                        Flexible(
+                          child: Text(
+                            next == null ? '' : l10n.time(next.time),
+                            style: onCard.copyWith(
+                              fontSize: 20,
+                              fontWeight: FontWeight.w600,
+                            ),
                           ),
-                        );
-                      }),
-                    ],
-                  ),
-                  const SizedBox(height: 8),
-                  Container(
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: 16,
-                      vertical: 5,
+                        ),
+                      ],
                     ),
-                    decoration: BoxDecoration(
-                      color: Colors.white.withValues(alpha: 0.2),
-                      borderRadius: BorderRadius.circular(15),
-                      border: Border.all(
-                        color: Colors.white.withValues(alpha: 0.1),
+                    const SizedBox(height: 8),
+                    Container(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 16,
+                        vertical: 5,
                       ),
-                    ),
-                    child: Obx(
-                      () => Text(
-                        "Remaining: ${controller.countdown.value}",
-                        style: const TextStyle(
-                          color: Colors.white,
+                      decoration: BoxDecoration(
+                        color: colors.onPrimary.withValues(alpha: 0.2),
+                        borderRadius: BorderRadius.circular(15),
+                      ),
+                      child: Text(
+                        remaining == null
+                            ? ''
+                            : 'remaining'.trParams({
+                                'time': l10n.countdown(remaining),
+                              }),
+                        style: onCard.copyWith(
                           fontWeight: FontWeight.bold,
                           fontSize: 15,
                         ),
                       ),
                     ),
-                  ),
-                ],
-              ),
+                  ],
+                );
+              }),
             ),
           ],
         ),
@@ -214,203 +185,145 @@ class _DashboardScreenState extends State<DashboardScreen> {
     );
   }
 
-  Widget _buildPrayerListHeader() {
-    return const Padding(
-      padding: EdgeInsets.only(left: 22, top: 25, bottom: 15),
-      child: Text(
-        "Today's Schedule",
-        style: TextStyle(
-          fontSize: 20,
-          fontWeight: FontWeight.bold,
-          color: Colors.black87,
-        ),
+  Widget _buildHeader(String title) {
+    return Padding(
+      padding: const EdgeInsetsDirectional.only(
+        start: 22,
+        end: 22,
+        top: 25,
+        bottom: 12,
       ),
-    );
-  }
-
-  Widget _buildQuickAccessListHeader() {
-    return const Padding(
-      padding: EdgeInsets.only(left: 22, top: 25, bottom: 15),
       child: Text(
-        "Quick Access day's",
-        style: TextStyle(
-          fontSize: 20,
-          fontWeight: FontWeight.bold,
-          color: Colors.black87,
-        ),
+        title,
+        style: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
       ),
     );
   }
 
   Widget _buildHorizontalPrayerList() {
-    return SizedBox(
-      height: 140,
-      child: Obx(
-        () => ListView.builder(
-          scrollDirection: Axis.horizontal,
-          padding: const EdgeInsets.symmetric(horizontal: 15),
-          physics: const BouncingScrollPhysics(),
-          itemCount: controller.prayerList.length,
-          itemBuilder: (context, index) {
-            final prayer = controller.prayerList[index];
-            final bool isNext = controller.nextPrayerName.value == prayer.name;
-
-            return AnimatedContainer(
-              duration: const Duration(milliseconds: 300),
-              width: 110,
-              margin: const EdgeInsets.symmetric(horizontal: 6, vertical: 5),
-              padding: const EdgeInsets.all(16),
-              decoration: BoxDecoration(
-                color: isNext ? Colors.green.shade50 : Colors.white,
-                borderRadius: BorderRadius.circular(24),
-                border: Border.all(
-                  color: isNext ? Colors.green.shade300 : Colors.transparent,
-                  width: 1.5,
+    return SingleChildScrollView(
+      scrollDirection: Axis.horizontal,
+      padding: const EdgeInsets.symmetric(horizontal: 15),
+      physics: const BouncingScrollPhysics(),
+      child: Obx(() {
+        final nextKey = controller.nextPrayer.value?.key;
+        final colors = context.colors;
+        return Row(
+          children: [
+            for (final prayer in controller.prayerList)
+              Container(
+                constraints: const BoxConstraints(minWidth: 110),
+                margin: const EdgeInsets.symmetric(horizontal: 6, vertical: 5),
+                padding: const EdgeInsets.all(16),
+                decoration: BoxDecoration(
+                  color: prayer.key == nextKey
+                      ? colors.primaryContainer
+                      : colors.surfaceContainer,
+                  borderRadius: BorderRadius.circular(24),
+                  border: Border.all(
+                    color: prayer.key == nextKey
+                        ? colors.primary
+                        : Colors.transparent,
+                    width: 1.5,
+                  ),
                 ),
-                boxShadow: [
-                  BoxShadow(
-                    color: Colors.black.withValues(alpha: 0.04),
-                    blurRadius: 10,
-                    offset: const Offset(0, 4),
+                child: DefaultTextStyle.merge(
+                  style: TextStyle(
+                    color: prayer.key == nextKey
+                        ? colors.onPrimaryContainer
+                        : colors.onSurface,
                   ),
-                ],
+                  child: Column(
+                    children: [
+                      Text(
+                        prayer.key.tr,
+                        style: const TextStyle(
+                          fontSize: 16,
+                          fontWeight: FontWeight.bold,
+                        ),
+                      ),
+                      const SizedBox(height: 12),
+                      Text(
+                        l10n.time(prayer.time),
+                        style: const TextStyle(fontSize: 14),
+                      ),
+                    ],
+                  ),
+                ),
               ),
-              child: Column(
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  Text(
-                    prayer.name.split(
-                      ' ',
-                    )[0], // Extracts Bengali name if present
-                    textAlign: TextAlign.center,
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: TextStyle(
-                      fontSize: 16,
-                      fontWeight: FontWeight.bold,
-                      color: isNext ? Colors.green.shade800 : Colors.black87,
-                    ),
-                  ),
-                  const SizedBox(height: 4),
-                  Text(
-                    prayer.name.contains('(')
-                        ? prayer.name.split('(')[1].replaceAll(')', '')
-                        : '',
-                    style: TextStyle(
-                      fontSize: 12,
-                      color: isNext ? Colors.green.shade600 : Colors.grey,
-                    ),
-                  ),
-                  const SizedBox(height: 12),
-                  Text(
-                    DateFormat('hh:mm').format(prayer.time),
-                    style: TextStyle(
-                      fontSize: 15,
-                      fontWeight: FontWeight.bold,
-                      color: isNext ? Colors.green.shade900 : Colors.black54,
-                    ),
-                  ),
-                  Text(
-                    DateFormat('a').format(prayer.time),
-                    style: TextStyle(
-                      fontSize: 10,
-                      fontWeight: FontWeight.w500,
-                      color: isNext ? Colors.green.shade700 : Colors.grey,
-                    ),
-                  ),
-                ],
-              ),
-            );
-          },
-        ),
-      ),
+          ],
+        );
+      }),
     );
   }
 
-  Widget _buildQuickAccessCategoryList() {
-    return Obx(() {
-      final categories = controller.categories;
+  Widget _buildQuickAccessGrid() {
+    final colors = context.colors;
+    final scaler = MediaQuery.textScalerOf(context);
 
-      if (categories.isEmpty) {
-        return const Center(child: Text('No categories available'));
-      }
+    return GridView.builder(
+      shrinkWrap: true,
+      physics: const NeverScrollableScrollPhysics(),
+      padding: const EdgeInsets.symmetric(horizontal: 15, vertical: 8),
+      itemCount: HomeController.categories.length,
+      gridDelegate: SliverGridDelegateWithMaxCrossAxisExtent(
+        maxCrossAxisExtent: scaler.scale(130),
+        crossAxisSpacing: 12,
+        mainAxisSpacing: 12,
+        // Icon area plus the text lines at the current scale.
+        mainAxisExtent: 68 + scaler.scale(76),
+      ),
+      itemBuilder: (context, index) {
+        final category = HomeController.categories[index];
 
-      return GridView.builder(
-        shrinkWrap: true,
-        physics: const NeverScrollableScrollPhysics(),
-        padding: const EdgeInsets.symmetric(horizontal: 15, vertical: 8),
-        itemCount: categories.length,
-        gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-          crossAxisCount: 3,
-          crossAxisSpacing: 12,
-          mainAxisSpacing: 12,
-          childAspectRatio: 0.82,
-        ),
-        itemBuilder: (context, index) {
-          final category = categories[index];
-
-          return InkWell(
-            borderRadius: BorderRadius.circular(20),
-            onTap: () {
-              if (category.route.isNotEmpty) {
-                Get.toNamed(category.route);
-              }
-            },
-            child: Container(
+        return Card(
+          child: InkWell(
+            onTap: () => Get.toNamed(category.route),
+            child: Padding(
               padding: const EdgeInsets.all(8),
-              decoration: BoxDecoration(
-                color: Colors.white,
-                borderRadius: BorderRadius.circular(20),
-                border: Border.all(color: Colors.grey.shade100),
-                boxShadow: [
-                  BoxShadow(
-                    color: Colors.black.withValues(alpha: 0.04),
-                    blurRadius: 10,
-                    offset: const Offset(0, 4),
-                  ),
-                ],
-              ),
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  Container(
-                    padding: const EdgeInsets.all(5),
-                    decoration: BoxDecoration(
-                      color: const Color(0xFFE8F3EC),
-                      shape: BoxShape.circle,
-                    ),
+                  CircleAvatar(
+                    radius: 20,
+                    backgroundColor: colors.primaryContainer,
                     child: Icon(
                       category.icon,
-                      size: 28,
-                      color: const Color(0xFF216747),
+                      size: 24,
+                      color: colors.onPrimaryContainer,
                     ),
                   ),
-                  const SizedBox(height: 10),
-                  Text(
-                    category.title,
-                    textAlign: TextAlign.center,
-                    maxLines: 2,
-                    overflow: TextOverflow.ellipsis,
-                    style: const TextStyle(
-                      fontSize: 12,
-                      fontWeight: FontWeight.bold,
-                      color: Colors.black87,
+                  const SizedBox(height: 8),
+                  Flexible(
+                    child: Text(
+                      category.key.tr,
+                      textAlign: TextAlign.center,
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
+                      style: const TextStyle(
+                        fontSize: 12,
+                        fontWeight: FontWeight.bold,
+                      ),
                     ),
                   ),
-                  const SizedBox(height: 4),
-                  Text(
-                    category.subtitle,
-                    textAlign: TextAlign.center,
-                    maxLines: 2,
-                    overflow: TextOverflow.ellipsis,
-                    style: TextStyle(fontSize: 10, color: Colors.grey.shade600),
+                  Flexible(
+                    child: Text(
+                      '${category.key}_sub'.tr,
+                      textAlign: TextAlign.center,
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
+                      style: TextStyle(
+                        fontSize: 10,
+                        color: colors.onSurfaceVariant,
+                      ),
+                    ),
                   ),
                 ],
               ),
             ),
-          );
-        },
-      );
-    });
+          ),
+        );
+      },
+    );
   }
 }

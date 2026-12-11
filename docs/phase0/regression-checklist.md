@@ -35,3 +35,21 @@ Baseline column: result on 2026-12-11 (Infinix X6885, Android 16).
 - Step 7: missing features now open "coming soon" instead of doing nothing.
 - Step 20: Settings is now under More.
 - Not re-run: 2–5, 12, 13, 15–18, 21.
+
+## After Phase 2 (2026-12-11, phone)
+
+Steps 2–5 changed: first launch is now one screen (language and theme, "Get started"). Name and photo are under More → Settings → profile card.
+
+- Pass: 1, 2 (fresh dev install), 6, 8, 9, 11, 14, 16, 17 (count kept across upgrade), 21 (language, theme, accent; share not run), 22.
+- Step 15: category list opens; detail and bookmark not run.
+- Step 20: placeholder profile data removed; the saved name and photo are shown.
+- Not run: 7, 10, 12, 13, 18, 19.
+
+Phase 2 steps:
+
+| # | Step | Expected | Result |
+|---|---|---|---|
+| 23 | Settings → Language → العربية | Changes at once, right to left | Pass |
+| 24 | Settings → Theme / Accent | Changes at once | Pass |
+| 25 | Force stop, reopen | Same language, theme and accent | Pass |
+| 26 | Upgrade over the old app | Name, photo, dark theme and last read kept | Pass |

@@ -1,4 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:amarislam/core/constants/app_info.dart';
+import 'package:amarislam/core/widgets/state_views.dart';
+import 'package:amarislam/localization/locale_controller.dart';
+import 'package:amarislam/theme/app_fonts.dart';
+import 'package:amarislam/theme/app_theme.dart';
 import 'package:flutter/services.dart';
 import 'package:get/get.dart';
 import 'package:share_plus/share_plus.dart';
@@ -6,57 +11,55 @@ import 'package:amarislam/features/hadith/hadith_controller.dart';
 import 'package:amarislam/features/hadith/hadith_detail_screen.dart';
 import 'package:amarislam/features/hadith/models/hadith_model.dart';
 
-class HadithListScreen extends StatelessWidget {
+class HadithListScreen extends StatefulWidget {
   final String categoryId;
   final String title;
 
-  HadithListScreen({super.key, required this.categoryId, required this.title});
+  const HadithListScreen({
+    super.key,
+    required this.categoryId,
+    required this.title,
+  });
 
+  @override
+  State<HadithListScreen> createState() => _HadithListScreenState();
+}
+
+class _HadithListScreenState extends State<HadithListScreen> {
   final HadithController controller = Get.find<HadithController>();
 
+  String get categoryId => widget.categoryId;
+
+  @override
+  void initState() {
+    super.initState();
+    // After the frame: loading changes state that is already being watched.
+    WidgetsBinding.instance.addPostFrameCallback(
+      (_) => controller.loadHadithsByCategory(categoryId),
+    );
+  }
+
   void _shareHadith(HadithModel hadith) {
-    String shareText =
-        "${hadith.arabic}\n\n"
-        "${hadith.bangla}\n\n"
-        "রেফারেন্স: ${hadith.reference}\n\n"
-        "ডাউনলোড করুন আমার ইসলাম অ্যাপ: https://play.google.com/store/apps/details?id=com.amarislam";
-    SharePlus.instance.share(ShareParams(text: shareText));
+    SharePlus.instance.share(
+      ShareParams(
+        text:
+            '${hadith.arabic}\n\n'
+            '${hadith.bangla}\n\n'
+            '${'reference'.tr}: ${hadith.reference}\n\n'
+            '${'get_app'.trParams({'url': AppInfo.storeUrl})}',
+      ),
+    );
   }
 
   @override
   Widget build(BuildContext context) {
-    controller.loadHadithsByCategory(categoryId);
-
     return Scaffold(
-      backgroundColor: const Color(0xFFF8F9FA),
-      appBar: AppBar(
-        backgroundColor: Colors.white,
-        elevation: 0,
-        leading: IconButton(
-          icon: const Icon(
-            Icons.arrow_back_ios_new_rounded,
-            color: Colors.black,
-          ),
-          onPressed: () => Get.back(),
-        ),
-        title: Text(
-          title,
-          style: const TextStyle(
-            color: Colors.black,
-            fontSize: 20,
-            fontWeight: FontWeight.bold,
-          ),
-        ),
-      ),
+      appBar: AppBar(title: Text(widget.title)),
       body: Obx(() {
-        if (controller.isLoading.value) {
-          return const Center(
-            child: CircularProgressIndicator(color: Color(0xFF2E7D32)),
-          );
-        }
+        if (controller.isLoading.value) return const LoadingView();
 
         if (controller.categoryHadiths.isEmpty) {
-          return const Center(child: Text("কোন হাদিস পাওয়া যায়নি।"));
+          return EmptyView(message: 'no_hadith'.tr);
         }
 
         return ListView.builder(
@@ -81,11 +84,11 @@ class HadithListScreen extends StatelessWidget {
     return Container(
       margin: const EdgeInsets.only(bottom: 16),
       decoration: BoxDecoration(
-        color: Colors.white,
+        color: context.colors.surfaceContainer,
         borderRadius: BorderRadius.circular(20),
         boxShadow: [
           BoxShadow(
-            color: Colors.black.withValues(alpha: 0.05),
+            color: context.colors.shadow.withValues(alpha: 0.05),
             blurRadius: 10,
             offset: const Offset(0, 4),
           ),
@@ -101,35 +104,37 @@ class HadithListScreen extends StatelessWidget {
               children: [
                 CircleAvatar(
                   radius: 14,
-                  backgroundColor: const Color(0xFFE8F5E9),
+                  backgroundColor: context.colors.primaryContainer,
                   child: Text(
-                    index.toString(),
-                    style: const TextStyle(
-                      color: Color(0xFF2E7D32),
+                    l10n.number(index),
+                    style: TextStyle(
+                      color: context.colors.onPrimaryContainer,
                       fontSize: 12,
                       fontWeight: FontWeight.bold,
                     ),
                   ),
                 ),
                 const SizedBox(width: 10),
-                Text(
-                  hadith.narrator,
-                  style: TextStyle(
-                    color: Colors.grey.shade600,
-                    fontSize: 13,
-                    fontWeight: FontWeight.w500,
+                Expanded(
+                  child: Text(
+                    hadith.narrator,
+                    style: TextStyle(
+                      color: context.colors.onSurfaceVariant,
+                      fontSize: 13,
+                      fontWeight: FontWeight.w500,
+                    ),
                   ),
                 ),
-                const Spacer(),
                 Obx(
                   () => IconButton(
+                    tooltip: 'bookmark'.tr,
                     icon: Icon(
                       controller.isBookmarked(hadith.id)
                           ? Icons.bookmark_rounded
                           : Icons.bookmark_border_rounded,
                       color: controller.isBookmarked(hadith.id)
-                          ? const Color(0xFF2E7D32)
-                          : Colors.grey,
+                          ? context.colors.primary
+                          : context.colors.onSurfaceVariant,
                       size: 22,
                     ),
                     onPressed: () =>
@@ -143,16 +148,16 @@ class HadithListScreen extends StatelessWidget {
           // Arabic Text
           Container(
             padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 15),
-            color: const Color(0xFFF1F8E9).withValues(alpha: 0.5),
+            color: context.colors.surfaceContainerHigh,
             child: Text(
               hadith.arabic,
+              textDirection: TextDirection.rtl,
               textAlign: TextAlign.right,
-              style: const TextStyle(
+              style: TextStyle(
                 fontSize: 22,
-                fontFamily:
-                    'Amiri', // Assuming you might add this font or a similar Arabic one
+                fontFamily: AppFonts.quran,
                 height: 1.8,
-                color: Color(0xFF1B5E20),
+                color: context.colors.primary,
               ),
             ),
           ),
@@ -162,11 +167,8 @@ class HadithListScreen extends StatelessWidget {
             padding: const EdgeInsets.all(20),
             child: Text(
               hadith.bangla,
-              style: const TextStyle(
-                fontSize: 16,
-                color: Colors.black87,
-                height: 1.5,
-              ),
+              textDirection: TextDirection.ltr,
+              style: const TextStyle(fontSize: 16, height: 1.5),
             ),
           ),
 
@@ -174,47 +176,33 @@ class HadithListScreen extends StatelessWidget {
           Padding(
             padding: const EdgeInsets.fromLTRB(20, 0, 20, 15),
             child: Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
-                Container(
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: 10,
-                    vertical: 5,
-                  ),
-                  decoration: BoxDecoration(
-                    color: Colors.grey.shade100,
-                    borderRadius: BorderRadius.circular(8),
-                  ),
+                Expanded(
                   child: Text(
                     hadith.reference,
                     style: TextStyle(
-                      color: Colors.grey.shade700,
+                      color: context.colors.onSurfaceVariant,
                       fontSize: 12,
                       fontWeight: FontWeight.bold,
                     ),
                   ),
                 ),
-                Row(
-                  children: [
-                    _buildActionButton(Icons.copy_rounded, () {
-                      Clipboard.setData(
-                        ClipboardData(
-                          text:
-                              "${hadith.bangla}\n\nরেফারেন্স: ${hadith.reference}",
-                        ),
-                      );
-                      Get.snackbar(
-                        "সফল",
-                        "হাদিস কপি করা হয়েছে",
-                        snackPosition: SnackPosition.BOTTOM,
-                      );
-                    }),
-                    const SizedBox(width: 10),
-                    _buildActionButton(Icons.share_rounded, () {
-                      _shareHadith(hadith);
-                    }),
-                  ],
-                ),
+                _buildActionButton(Icons.copy_rounded, 'copy'.tr, () {
+                  Clipboard.setData(
+                    ClipboardData(
+                      text:
+                          '${hadith.bangla}\n\n${'reference'.tr}: ${hadith.reference}',
+                    ),
+                  );
+                  Get.snackbar(
+                    'success'.tr,
+                    'hadith_copied'.tr,
+                    snackPosition: SnackPosition.BOTTOM,
+                  );
+                }),
+                _buildActionButton(Icons.share_rounded, 'share'.tr, () {
+                  _shareHadith(hadith);
+                }),
               ],
             ),
           ),
@@ -223,17 +211,11 @@ class HadithListScreen extends StatelessWidget {
     );
   }
 
-  Widget _buildActionButton(IconData icon, VoidCallback onTap) {
-    return InkWell(
-      onTap: onTap,
-      child: Container(
-        padding: const EdgeInsets.all(8),
-        decoration: BoxDecoration(
-          color: const Color(0xFF2E7D32).withValues(alpha: 0.05),
-          shape: BoxShape.circle,
-        ),
-        child: Icon(icon, color: const Color(0xFF2E7D32), size: 18),
-      ),
+  Widget _buildActionButton(IconData icon, String label, VoidCallback onTap) {
+    return IconButton(
+      tooltip: label,
+      onPressed: onTap,
+      icon: Icon(icon, color: context.colors.primary, size: 18),
     );
   }
 }

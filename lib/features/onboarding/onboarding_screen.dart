@@ -1,102 +1,136 @@
 import 'package:amarislam/app/routes.dart';
+import 'package:amarislam/localization/app_language.dart';
+import 'package:amarislam/localization/locale_controller.dart';
+import 'package:amarislam/storage/preferences.dart';
+import 'package:amarislam/theme/app_theme.dart';
+import 'package:amarislam/theme/theme_controller.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
-import 'package:amarislam/features/onboarding/onboarding_model.dart';
-import 'package:amarislam/features/onboarding/onboarding_page.dart';
+/// First launch: language and theme only. Permissions are asked later, by the
+/// feature that needs them.
+class OnboardingScreen extends StatelessWidget {
+  const OnboardingScreen({super.key});
 
-class Onboardscreen extends StatefulWidget {
-  const Onboardscreen({super.key});
+  static const _themeIcons = {
+    ThemeMode.system: Icons.brightness_auto_rounded,
+    ThemeMode.light: Icons.light_mode_rounded,
+    ThemeMode.dark: Icons.dark_mode_rounded,
+  };
 
-  @override
-  State<Onboardscreen> createState() => _OnboardscreenState();
-}
-
-class _OnboardscreenState extends State<Onboardscreen> {
-  final PageController _pageController = PageController();
-
-  int _currentPage = 0;
-
-  final List<OnboardingModel> _pages = const [
-    OnboardingModel(
-      image: 'assets/images/splash_screen.png',
-      title: 'Scan Anything',
-      description:
-          'Quickly scan QR codes and barcodes with our fast and simple scanner.',
-    ),
-    OnboardingModel(
-      image: 'assets/images/mosjid.jpg',
-      title: 'Easy & Fast',
-      description:
-          'Scan codes easily using your camera or select an image from your gallery.',
-    ),
-    OnboardingModel(
-      image: 'assets/images/splash_screen.png',
-      title: 'Everything in One Place',
-      description:
-          'Keep your scan history organized and access your scanned information anytime.',
-    ),
-  ];
+  Future<void> _finish() async {
+    final prefs = Get.find<Preferences>();
+    // Keep the shown language even if the user did not tap it.
+    await prefs.setLanguage(l10n.language.value);
+    await prefs.setOnboardingDone();
+    Get.offAllNamed(Routes.bottomNavScreen);
+  }
 
   @override
   Widget build(BuildContext context) {
+    final theme = Get.find<ThemeController>();
     return Scaffold(
-      body: Column(
-        children: [
-          Expanded(
-            child: PageView.builder(
-              controller: _pageController,
-              itemCount: _pages.length,
-              onPageChanged: (index) {
-                setState(() {
-                  _currentPage = index;
-                });
-              },
-              itemBuilder: (context, index) {
-                final page = _pages[index];
-
-                return OnboardingPage(
-                  image: page.image,
-                  title: page.title,
-                  description: page.description,
-                );
-              },
+      body: SafeArea(
+        child: Column(
+          children: [
+            Expanded(
+              child: ListView(
+                padding: const EdgeInsets.all(24),
+                children: [
+                  Icon(
+                    Icons.mosque_rounded,
+                    size: 72,
+                    color: context.colors.primary,
+                  ),
+                  const SizedBox(height: 16),
+                  Text(
+                    'onboarding_title'.tr,
+                    textAlign: TextAlign.center,
+                    style: const TextStyle(
+                      fontSize: 24,
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
+                  const SizedBox(height: 8),
+                  Text(
+                    'onboarding_subtitle'.tr,
+                    textAlign: TextAlign.center,
+                    style: TextStyle(color: context.colors.onSurfaceVariant),
+                  ),
+                  const SizedBox(height: 24),
+                  _Heading('language'.tr),
+                  Obx(
+                    () => Column(
+                      children: [
+                        for (final language in AppLanguage.values)
+                          Padding(
+                            padding: const EdgeInsets.only(bottom: 8),
+                            child: Card(
+                              child: ListTile(
+                                title: Text(
+                                  language.nativeName,
+                                  // Arabic strokes are too thin at 16.
+                                  style: const TextStyle(fontSize: 20),
+                                ),
+                                selected: l10n.language.value == language,
+                                trailing: Icon(
+                                  l10n.language.value == language
+                                      ? Icons.radio_button_checked
+                                      : Icons.radio_button_off,
+                                ),
+                                onTap: () => l10n.setLanguage(language),
+                              ),
+                            ),
+                          ),
+                      ],
+                    ),
+                  ),
+                  const SizedBox(height: 16),
+                  _Heading('theme'.tr),
+                  Obx(
+                    () => Wrap(
+                      spacing: 8,
+                      runSpacing: 8,
+                      children: [
+                        for (final entry in _themeIcons.entries)
+                          ChoiceChip(
+                            avatar: Icon(entry.value, size: 18),
+                            showCheckmark: false,
+                            label: Text('theme_${entry.key.name}'.tr),
+                            selected: theme.mode.value == entry.key,
+                            onSelected: (_) => theme.setMode(entry.key),
+                          ),
+                      ],
+                    ),
+                  ),
+                ],
+              ),
             ),
-          ),
-          //dot indicator
-          Row(
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: List.generate(_pages.length, (index) {
-              return Container(
-                margin: const EdgeInsets.symmetric(horizontal: 4),
-                width: _currentPage == index ? 24 : 8,
-                height: 8,
-                decoration: BoxDecoration(
-                  color: _currentPage == index ? Colors.blue : Colors.grey,
-                  borderRadius: BorderRadius.circular(4),
-                ),
-              );
-            }),
-          ),
-          const SizedBox(height: 20),
-          // Next Button
-          Padding(
-            padding: const EdgeInsets.all(30.0),
-            child: SizedBox(
-              width: double.infinity,
-              height: 40,
-              child: ElevatedButton(
-                onPressed: () {
-                  Get.offNamed(Routes.nameSetScreen);
-                },
-                child: Text(
-                  _currentPage == _pages.length - 1 ? "Get Started" : "Next",
+            Padding(
+              padding: const EdgeInsets.all(24),
+              child: SizedBox(
+                width: double.infinity,
+                child: FilledButton(
+                  onPressed: _finish,
+                  child: Text('get_started'.tr),
                 ),
               ),
             ),
-          ),
-        ],
+          ],
+        ),
       ),
     );
   }
+}
+
+class _Heading extends StatelessWidget {
+  const _Heading(this.text);
+
+  final String text;
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.only(bottom: 8),
+    child: Text(text, style: const TextStyle(fontWeight: FontWeight.w600)),
+  );
 }

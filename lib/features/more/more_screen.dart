@@ -7,18 +7,18 @@ class MoreScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(title: const Text('More'), centerTitle: true),
+    appBar: AppBar(title: Text('tab_more'.tr)),
     body: ListView(
       children: [
         ListTile(
           leading: const Icon(Icons.explore_rounded),
-          title: const Text('Qibla'),
+          title: Text('cat_qibla'.tr),
           trailing: const Icon(Icons.chevron_right),
           onTap: () => Get.toNamed(Routes.qiblaScreen),
         ),
         ListTile(
           leading: const Icon(Icons.settings),
-          title: const Text('Settings'),
+          title: Text('settings'.tr),
           trailing: const Icon(Icons.chevron_right),
           onTap: () => Get.toNamed(Routes.settingScreen),
         ),

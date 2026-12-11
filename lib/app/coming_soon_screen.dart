@@ -1,5 +1,6 @@
 import 'package:amarislam/core/widgets/state_views.dart';
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
 
 /// Shown for features that are not built yet and for unknown links.
 class ComingSoonScreen extends StatelessWidget {
@@ -8,6 +9,6 @@ class ComingSoonScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(),
-    body: const EmptyView(message: 'This feature is coming soon'),
+    body: EmptyView(message: 'coming_soon'.tr),
   );
 }

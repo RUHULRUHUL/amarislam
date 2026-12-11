@@ -19,7 +19,7 @@ Newest entry goes at the top of the log. Read this file before starting any work
 |---|---|---|
 | 0 | Existing project audit | Done 2026-12-11, committed `ff6b3e3` |
 | 1 | App foundation | Built and tested on phone 2026-12-11. Open: commit, first CI run, tab names (D1) |
-| 2 | Localization, theme, settings shell (Gate G2) | Not started |
+| 2 | Localization, theme, settings shell (Gate G2) | Built and tested on phone 2026-12-11. Open: emulator run, CI, privacy policy URL |
 | 3 | Quran reader and audio | Not started |
 | 4 | Local learning content | Not started |
 | 5 | Prayer times, Qibla, Hijri, Ramadan | Not started |
@@ -50,9 +50,26 @@ Newest entry goes at the top of the log. Read this file before starting any work
 - Most Home quick-access items point to routes that do not exist; Explore tab is a placeholder.
 - (fixed, Phase 1) Default `widget_test.dart` replaced; `flutter analyze` went from 104 issues to 0.
 - (fixed, Phase 1) Unused `go_router`, `flutter_riverpod`, `easy_localization` removed; `path_provider` declared.
-- (open) Leftover QR-app storage models; two colour files and two image-constant files.
+- (fixed, Phase 2) Two colour files and two image-constant files merged away.
+- (open) Leftover QR-app storage models.
+- (open) Privacy policy link is a placeholder (`lib/core/constants/app_info.dart`).
+- (open) Bangla and Arabic interface text needs review by a native speaker.
+- (open) `cached_network_image`, `flutter_svg` and `shimmer` look unused in `pubspec.yaml`.
 
 ## Log
+
+### 2026-12-11 — Phase 2: localization, theme, settings shell (approved by owner)
+- Interface in Bangla, English and Arabic (right to left). Language, theme and accent change without restart and are saved in Hive (`preferencesBox`).
+- Theme: Light, Dark, System; five accent colours; all colours from theme tokens. Fonts Amiri, Hind Siliguri and Poppins are bundled; `google_fonts` removed.
+- Settings rebuilt: language, theme, accent, number style, text size, Arabic text size, translation toggles, bold text, reduce motion, notification and local-data placeholders, about, privacy policy.
+- First launch is now one screen: language and theme. Name and photo moved to Settings.
+- Digits and dates follow the language; digit style can be overridden.
+- Old language and dark-mode settings are imported once (storage schema version 2).
+- Also fixed: fake "Ruhul Amin" profile in Settings removed; wrong store link; Hadith list loaded data inside `build`; a phone language change overrode the chosen language; white status bar icons on the light Quran header in dark theme; too-small text on the Quran search label and onboarding language names.
+- Docs: `docs/theme-tokens.md`, `docs/traceability.md`, architecture, regression checklist, content register.
+- Checks: `dart format`, `flutter analyze` (0 issues), 188 tests pass (screenshots, large-text overflow, accessibility, settings restore, Quran text integrity); prod release and dev debug builds pass.
+- Phone (Infinix X6885): upgrade kept name, photo, theme and last read; fresh install (dev flavor) onboarding; Arabic RTL; language, theme, accent switch and restore after force stop; surah audio; offline Hadith; Hadith list, Tasbih, Qibla. Screenshots in `docs/phase2/screenshots/`.
+- Not done: emulator run (owner asked for phone only), TalkBack by hand, large text by hand, CI.
 
 ### 2026-12-11 — Phase 1: app foundation (approved by owner)
 - Feature-first folders (`app`, `core`, `domain`, `data`, `storage`, `theme`, `features/*`). Class names unchanged. Four never-imported files deleted.

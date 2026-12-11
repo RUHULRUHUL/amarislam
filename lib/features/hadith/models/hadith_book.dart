@@ -1,5 +1,3 @@
-import 'dart:ui';
-
 class HadithBook {
   final String id;
   final String title;
@@ -27,6 +25,4 @@ class HadithBook {
       icon: json['icon'] ?? 'menu_book',
     );
   }
-
-  Color get bgColor => Color(int.parse(color.replaceAll('#', '0xFF')));
 }

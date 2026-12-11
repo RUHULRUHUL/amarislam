@@ -40,7 +40,7 @@ class Routes {
 
   static final List<GetPage<dynamic>> pages = [
     GetPage(name: splashScreen, page: () => const SplashScreen()),
-    GetPage(name: onbordingScreen, page: () => const Onboardscreen()),
+    GetPage(name: onbordingScreen, page: () => const OnboardingScreen()),
     GetPage(name: bottomNavScreen, page: () => const BottomNavScreen()),
     GetPage(name: nameSetScreen, page: () => const EnterNameScreen()),
     GetPage(name: profileSetScreen, page: () => const ProfileScreen()),

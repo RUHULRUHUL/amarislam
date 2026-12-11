@@ -1,4 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:amarislam/core/constants/app_info.dart';
+import 'package:amarislam/theme/app_fonts.dart';
+import 'package:amarislam/theme/app_theme.dart';
 import 'package:flutter/services.dart';
 import 'package:get/get.dart';
 import 'package:share_plus/share_plus.dart';
@@ -18,43 +21,37 @@ class HadithDetailScreen extends StatelessWidget {
   final HadithController controller = Get.find<HadithController>();
 
   void _shareHadith() {
-    String shareText =
-        "আজকের হাদিস:\n\n"
-        "${hadith.arabic}\n\n"
-        "${hadith.bangla}\n\n"
-        "রেফারেন্স: ${hadith.reference}\n\n"
-        "ডাউনলোড করুন আমার ইসলাম অ্যাপ: https://play.google.com/store/apps/details?id=com.amarislam";
-    SharePlus.instance.share(ShareParams(text: shareText));
+    SharePlus.instance.share(
+      ShareParams(
+        text:
+            '${hadith.arabic}\n\n'
+            '${hadith.bangla}\n\n'
+            '${'reference'.tr}: ${hadith.reference}\n\n'
+            '${'get_app'.trParams({'url': AppInfo.storeUrl})}',
+      ),
+    );
   }
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.white,
       appBar: AppBar(
-        backgroundColor: Colors.white,
-        elevation: 0,
-        leading: IconButton(
-          icon: const Icon(
-            Icons.arrow_back_ios_new_rounded,
-            color: Colors.black,
-          ),
-          onPressed: () => Get.back(),
-        ),
         actions: [
           IconButton(
-            icon: const Icon(Icons.share_rounded, color: Colors.black),
+            tooltip: 'share'.tr,
+            icon: const Icon(Icons.share_rounded),
             onPressed: _shareHadith,
           ),
           Obx(
             () => IconButton(
+              tooltip: 'bookmark'.tr,
               icon: Icon(
                 controller.isBookmarked(hadith.id)
                     ? Icons.bookmark_rounded
                     : Icons.bookmark_border_rounded,
                 color: controller.isBookmarked(hadith.id)
-                    ? const Color(0xFF2E7D32)
-                    : Colors.black,
+                    ? context.colors.primary
+                    : context.colors.onSurface,
               ),
               onPressed: () => controller.toggleBookmark(hadith, categoryId),
             ),
@@ -74,13 +71,13 @@ class HadithDetailScreen extends StatelessWidget {
                   vertical: 8,
                 ),
                 decoration: BoxDecoration(
-                  color: const Color(0xFFE8F5E9),
+                  color: context.colors.primaryContainer,
                   borderRadius: BorderRadius.circular(30),
                 ),
                 child: Text(
                   hadith.narrator,
-                  style: const TextStyle(
-                    color: Color(0xFF2E7D32),
+                  style: TextStyle(
+                    color: context.colors.onPrimaryContainer,
                     fontWeight: FontWeight.bold,
                     fontSize: 14,
                   ),
@@ -92,14 +89,13 @@ class HadithDetailScreen extends StatelessWidget {
             // Arabic Text
             Text(
               hadith.arabic,
+              textDirection: TextDirection.rtl,
               textAlign: TextAlign.center,
-              style: const TextStyle(
+              style: TextStyle(
                 fontSize: 28,
                 height: 1.8,
-                fontFamily:
-                    'Amiri', // Adjust if you have a specific Arabic font
-                color: Color(0xFF1B5E20),
-                fontWeight: FontWeight.w500,
+                fontFamily: AppFonts.quran,
+                color: context.colors.primary,
               ),
             ),
             const SizedBox(height: 40),
@@ -111,17 +107,16 @@ class HadithDetailScreen extends StatelessWidget {
                   width: 4,
                   height: 20,
                   decoration: BoxDecoration(
-                    color: const Color(0xFF2E7D32),
+                    color: context.colors.primary,
                     borderRadius: BorderRadius.circular(2),
                   ),
                 ),
                 const SizedBox(width: 10),
-                const Text(
-                  "অনুবাদ",
-                  style: TextStyle(
+                Text(
+                  'translation'.tr,
+                  style: const TextStyle(
                     fontSize: 18,
                     fontWeight: FontWeight.bold,
-                    color: Colors.black87,
                   ),
                 ),
               ],
@@ -131,38 +126,34 @@ class HadithDetailScreen extends StatelessWidget {
             // Bangla Translation
             Text(
               hadith.bangla,
-              style: const TextStyle(
-                fontSize: 18,
-                height: 1.6,
-                color: Colors.black,
-              ),
+              textDirection: TextDirection.ltr,
+              style: const TextStyle(fontSize: 18, height: 1.6),
             ),
             const SizedBox(height: 40),
 
             // Explanation (if available)
             if (hadith.explanation != null) ...[
-              const Text(
-                "সংক্ষিপ্ত ব্যাখ্যা",
-                style: TextStyle(
+              Text(
+                'explanation'.tr,
+                style: const TextStyle(
                   fontSize: 18,
                   fontWeight: FontWeight.bold,
-                  color: Colors.black87,
                 ),
               ),
               const SizedBox(height: 15),
               Container(
                 padding: const EdgeInsets.all(20),
                 decoration: BoxDecoration(
-                  color: Colors.grey.shade50,
+                  color: context.colors.surfaceContainer,
                   borderRadius: BorderRadius.circular(20),
-                  border: Border.all(color: Colors.grey.shade100),
                 ),
                 child: Text(
                   hadith.explanation!,
+                  textDirection: TextDirection.ltr,
                   style: TextStyle(
                     fontSize: 15,
                     height: 1.6,
-                    color: Colors.grey.shade700,
+                    color: context.colors.onSurfaceVariant,
                     fontStyle: FontStyle.italic,
                   ),
                 ),
@@ -174,40 +165,37 @@ class HadithDetailScreen extends StatelessWidget {
             Container(
               padding: const EdgeInsets.all(20),
               decoration: BoxDecoration(
-                gradient: LinearGradient(
-                  colors: [Colors.grey.shade100, Colors.white],
-                  begin: Alignment.topCenter,
-                  end: Alignment.bottomCenter,
-                ),
+                color: context.colors.surfaceContainer,
                 borderRadius: BorderRadius.circular(20),
               ),
               child: Row(
                 children: [
-                  const Icon(
+                  Icon(
                     Icons.info_outline_rounded,
-                    color: Color(0xFF2E7D32),
+                    color: context.colors.primary,
                   ),
                   const SizedBox(width: 15),
-                  Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      const Text(
-                        "রেফারেন্স",
-                        style: TextStyle(
-                          fontSize: 12,
-                          color: Colors.grey,
-                          fontWeight: FontWeight.bold,
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          'reference'.tr,
+                          style: TextStyle(
+                            fontSize: 12,
+                            color: context.colors.onSurfaceVariant,
+                            fontWeight: FontWeight.bold,
+                          ),
                         ),
-                      ),
-                      Text(
-                        hadith.reference,
-                        style: const TextStyle(
-                          fontSize: 16,
-                          fontWeight: FontWeight.bold,
-                          color: Colors.black87,
+                        Text(
+                          hadith.reference,
+                          style: const TextStyle(
+                            fontSize: 16,
+                            fontWeight: FontWeight.bold,
+                          ),
                         ),
-                      ),
-                    ],
+                      ],
+                    ),
                   ),
                 ],
               ),
@@ -215,31 +203,22 @@ class HadithDetailScreen extends StatelessWidget {
             const SizedBox(height: 40),
 
             // Bottom Actions
-            ElevatedButton.icon(
+            FilledButton.icon(
               onPressed: () {
                 Clipboard.setData(
                   ClipboardData(
                     text:
-                        "${hadith.arabic}\n\n${hadith.bangla}\n\nরেফারেন্স: ${hadith.reference}",
+                        '${hadith.arabic}\n\n${hadith.bangla}\n\n${'reference'.tr}: ${hadith.reference}',
                   ),
                 );
                 Get.snackbar(
-                  "সফল",
-                  "হাদিস কপি করা হয়েছে",
+                  'success'.tr,
+                  'hadith_copied'.tr,
                   snackPosition: SnackPosition.BOTTOM,
-                  backgroundColor: Colors.white,
-                  colorText: Colors.black,
-                  icon: const Icon(Icons.check_circle, color: Colors.green),
                 );
               },
               icon: const Icon(Icons.copy_all_rounded),
-              label: const Text("পুরো হাদিস কপি করুন"),
-              style: ElevatedButton.styleFrom(
-                backgroundColor: const Color(0xFF2E7D32),
-                foregroundColor: Colors.white,
-                padding: const EdgeInsets.symmetric(vertical: 16),
-                elevation: 0,
-              ),
+              label: Text('copy_hadith'.tr),
             ),
           ],
         ),

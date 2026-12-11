@@ -34,7 +34,6 @@ class _BottomNavScreenState extends State<BottomNavScreen> {
     final connectivity = Get.find<ConnectivityService>();
     final page = widget.pages[currentIndex];
     return Scaffold(
-      backgroundColor: const Color(0xFFF2F2F2),
       body: Obx(
         () => connectivity.isOnline.value
             ? page
@@ -53,20 +52,29 @@ class _BottomNavScreenState extends State<BottomNavScreen> {
               ),
       ),
       bottomNavigationBar: NavigationBar(
-        backgroundColor: Colors.white,
-        elevation: 10,
-        shadowColor: const Color(0xFFDDDDDD),
         selectedIndex: currentIndex,
         onDestinationSelected: (index) => setState(() => currentIndex = index),
-        destinations: const [
-          NavigationDestination(icon: Icon(Icons.home_rounded), label: 'Home'),
+        destinations: [
           NavigationDestination(
-            icon: Icon(Icons.menu_book_rounded),
-            label: 'Quran',
+            icon: const Icon(Icons.home_rounded),
+            label: 'tab_home'.tr,
           ),
-          NavigationDestination(icon: Icon(Icons.explore), label: 'Explore'),
-          NavigationDestination(icon: Icon(Icons.school), label: 'Learn'),
-          NavigationDestination(icon: Icon(Icons.more_horiz), label: 'More'),
+          NavigationDestination(
+            icon: const Icon(Icons.menu_book_rounded),
+            label: 'tab_quran'.tr,
+          ),
+          NavigationDestination(
+            icon: const Icon(Icons.explore),
+            label: 'tab_explore'.tr,
+          ),
+          NavigationDestination(
+            icon: const Icon(Icons.school),
+            label: 'tab_learn'.tr,
+          ),
+          NavigationDestination(
+            icon: const Icon(Icons.more_horiz),
+            label: 'tab_more'.tr,
+          ),
         ],
       ),
     );

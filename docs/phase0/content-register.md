@@ -11,7 +11,7 @@
 | Hadith texts (22) | `assets/json/useful_hadiths.json` | References given per item | Translation licence unknown; no grade field | Scholar review |
 | Hadith book list | `assets/json/hadith_books.json` | Unknown | – | Counts do not match bundled content |
 | Recitation (Alafasy) | streamed from `cdn.islamic.network` | Islamic Network CDN | Not checked | Check terms, including offline caching |
-| Fonts: Amiri, Poppins, Hind Siliguri, Figtree | `google_fonts` (downloaded at runtime) | Google Fonts | Open font licences (confirm) | Bundle them for offline use |
+| Fonts: Amiri, Poppins, Hind Siliguri | `assets/fonts/` (bundled since Phase 2) | Google Fonts repository | SIL Open Font License, texts in `assets/fonts/` | None |
 | `splash_screen.png` | `assets/images/` | Shows a "WALLSNAPY" watermark | **No evidence of rights** | **Replace** |
 | `mosjid.jpg`, `header_quran.png` | `assets/images/` | Unknown | Unknown | Confirm or replace |
 | `logo.png`, `noImage.png`, icons | `assets/images/`, `assets/icons/` | Unknown (copied from a QR app) | Unknown | Confirm or replace |

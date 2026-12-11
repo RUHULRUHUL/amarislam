@@ -1,8 +1,7 @@
-import 'package:flutter/material.dart';
-import 'package:shared_preferences/shared_preferences.dart';
-import 'package:get/get.dart';
-
 import 'package:amarislam/app/routes.dart';
+import 'package:amarislam/features/profile/profile_controller.dart';
+import 'package:flutter/material.dart';
+import 'package:get/get.dart';
 
 class EnterNameScreen extends StatefulWidget {
   const EnterNameScreen({super.key});
@@ -12,71 +11,59 @@ class EnterNameScreen extends StatefulWidget {
 }
 
 class _EnterNameScreenState extends State<EnterNameScreen> {
-  final TextEditingController nameController = TextEditingController();
-  bool isSaving = false;
+  final ProfileController profile = Get.find<ProfileController>();
+  late final nameController = TextEditingController(text: profile.name.value);
 
   Future<void> saveName() async {
     final name = nameController.text.trim();
+    final messenger = ScaffoldMessenger.of(context);
     if (name.isEmpty) {
-      ScaffoldMessenger.of(
-        context,
-      ).showSnackBar(const SnackBar(content: Text('Please enter your name')));
+      messenger.showSnackBar(SnackBar(content: Text('name_required'.tr)));
       return;
     }
-    setState(() => isSaving = true);
-
-    final prefs = await SharedPreferences.getInstance();
-    await prefs.setString('user_name', name);
+    await profile.saveName(name);
     if (!mounted) return;
-
-    ScaffoldMessenger.of(
-      context,
-    ).showSnackBar(const SnackBar(content: Text("successfully save the name")));
-
+    messenger.showSnackBar(SnackBar(content: Text('name_saved'.tr)));
     Get.offNamed(Routes.profileSetScreen);
   }
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: Padding(
-        padding: const EdgeInsets.all(8.0),
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            const Text(
-              'What is your name?',
-              style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
-            ),
-            const SizedBox(height: 20),
-            TextField(
-              controller: nameController,
-              textCapitalization: TextCapitalization.words,
-              decoration: const InputDecoration(
-                labelText: 'Your name',
-                hintText: 'Enter your name',
-                border: OutlineInputBorder(),
-                prefixIcon: Icon(Icons.person_outline),
+      appBar: AppBar(),
+      body: Center(
+        child: SingleChildScrollView(
+          padding: const EdgeInsets.all(16),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Text(
+                'name_question'.tr,
+                textAlign: TextAlign.center,
+                style: const TextStyle(
+                  fontSize: 24,
+                  fontWeight: FontWeight.bold,
+                ),
               ),
-            ),
-            const SizedBox(height: 20),
-            SizedBox(
-              width: double.infinity,
-              child: ElevatedButton(
-                onPressed: isSaving ? null : saveName,
-                child: isSaving
-                    ? const CircularProgressIndicator()
-                    : const Text('Continue'),
+              const SizedBox(height: 20),
+              TextField(
+                controller: nameController,
+                textCapitalization: TextCapitalization.words,
+                decoration: InputDecoration(
+                  labelText: 'name_label'.tr,
+                  hintText: 'name_hint'.tr,
+                  border: const OutlineInputBorder(),
+                  prefixIcon: const Icon(Icons.person_outline),
+                ),
               ),
-            ),
-            SizedBox(
-              width: double.infinity,
-              child: ElevatedButton(
-                onPressed: () => {Get.offNamed(Routes.profileSetScreen)},
-                child: const Text('skip'),
+              const SizedBox(height: 20),
+              FilledButton(onPressed: saveName, child: Text('continue'.tr)),
+              TextButton(
+                onPressed: () => Get.offNamed(Routes.profileSetScreen),
+                child: Text('skip'.tr),
               ),
-            ),
-          ],
+            ],
+          ),
         ),
       ),
     );

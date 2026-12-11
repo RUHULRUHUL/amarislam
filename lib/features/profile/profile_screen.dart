@@ -1,93 +1,73 @@
 import 'dart:io';
 
+import 'package:amarislam/features/profile/profile_controller.dart';
+import 'package:amarislam/theme/app_theme.dart';
 import 'package:flutter/material.dart';
-import 'package:path_provider/path_provider.dart';
-import 'package:shared_preferences/shared_preferences.dart';
-import 'package:image_picker/image_picker.dart';
 import 'package:get/get.dart';
+import 'package:image_picker/image_picker.dart';
+import 'package:path_provider/path_provider.dart';
 
-import 'package:amarislam/app/routes.dart';
-
-class ProfileScreen extends StatefulWidget {
+class ProfileScreen extends StatelessWidget {
   const ProfileScreen({super.key});
 
-  @override
-  State<ProfileScreen> createState() => _ProfileScreenState();
-}
-
-class _ProfileScreenState extends State<ProfileScreen> {
-  String? imagePath;
-
-  Future<void> pickProfileImage() async {
-    final XFile? pickedFile = await ImagePicker().pickImage(
+  Future<void> _pickImage(BuildContext context) async {
+    final picked = await ImagePicker().pickImage(
       source: ImageSource.gallery,
       imageQuality: 85,
     );
-
-    if (pickedFile == null) return;
+    if (picked == null) return;
 
     final directory = await getApplicationDocumentsDirectory();
+    // A new name each time, so the old picture is not served from cache.
+    final saved = await File(picked.path).copy(
+      '${directory.path}/profile_image_${DateTime.now().millisecondsSinceEpoch}.jpg',
+    );
+    await Get.find<ProfileController>().saveImage(saved.path);
+    if (!context.mounted) return;
 
-    final savedImage = await File(
-      pickedFile.path,
-    ).copy('${directory.path}/profile_image.jpg');
-
-    final prefs = await SharedPreferences.getInstance();
-
-    await prefs.setString('profile_image_path', savedImage.path);
-
-    if (!mounted) return;
-
-    setState(() {
-      imagePath = savedImage.path;
-    });
-
-    if (savedImage.path.isEmpty) {
-      ScaffoldMessenger.of(
-        context,
-      ).showSnackBar(const SnackBar(content: Text('Image file empty')));
-    } else {
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Profile image saved successfully')),
-      );
-    }
-    Get.offNamed(Routes.bottomNavScreen);
+    ScaffoldMessenger.of(
+      context,
+    ).showSnackBar(SnackBar(content: Text('image_saved'.tr)));
+    Get.back();
   }
 
   @override
   Widget build(BuildContext context) {
+    final profile = Get.find<ProfileController>();
     return Scaffold(
-      body: Padding(
-        padding: const EdgeInsets.all(8.0),
-        child: Center(
+      appBar: AppBar(),
+      body: Center(
+        child: SingleChildScrollView(
+          padding: const EdgeInsets.all(16),
           child: Column(
-            mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              const Text(
-                'Set Profile Image',
-                style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
+              Text(
+                'profile_image_title'.tr,
+                textAlign: TextAlign.center,
+                style: const TextStyle(
+                  fontSize: 24,
+                  fontWeight: FontWeight.bold,
+                ),
               ),
               const SizedBox(height: 20),
-              CircleAvatar(
-                radius: 65,
-                backgroundColor: Colors.grey.shade300,
-                backgroundImage: imagePath != null
-                    ? FileImage(File(imagePath!))
-                    : null,
-                child: imagePath == null
-                    ? const Icon(Icons.person_2_rounded, size: 70)
-                    : null,
-              ),
-              SizedBox(height: 20),
-              ElevatedButton.icon(
-                onPressed: pickProfileImage,
+              Obx(() {
+                final path = profile.imagePath.value;
+                return CircleAvatar(
+                  radius: 65,
+                  backgroundColor: context.colors.surfaceContainerHighest,
+                  backgroundImage: path == null ? null : FileImage(File(path)),
+                  child: path == null
+                      ? const Icon(Icons.person_2_rounded, size: 70)
+                      : null,
+                );
+              }),
+              const SizedBox(height: 20),
+              FilledButton.icon(
+                onPressed: () => _pickImage(context),
                 icon: const Icon(Icons.photo_library),
-                label: const Text('Choose Image'),
+                label: Text('choose_image'.tr),
               ),
-              TextButton(
-                onPressed: () => Get.offNamed(Routes.bottomNavScreen),
-                child: const Text('Skip'),
-              ),
+              TextButton(onPressed: Get.back, child: Text('skip'.tr)),
             ],
           ),
         ),

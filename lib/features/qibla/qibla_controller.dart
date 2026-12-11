@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'package:amarislam/core/app_log.dart';
 import 'package:flutter_compass/flutter_compass.dart';
 import 'package:geolocator/geolocator.dart';
 import 'package:get/get.dart';
@@ -10,6 +11,8 @@ class QiblaController extends GetxController {
   final Rx<Position?> currentPosition = Rxn<Position>();
   final RxDouble qiblaAngle = 0.0.obs;
   final RxDouble distanceToKaaba = 0.0.obs;
+
+  /// Translation key of the current problem, empty when there is none.
   final RxString locationError = ''.obs;
   final RxBool isLoading = true.obs;
 
@@ -23,6 +26,7 @@ class QiblaController extends GetxController {
 
   Future<void> checkPermissionsAndFetchLocation() async {
     isLoading.value = true;
+    locationError.value = '';
     try {
       var permission = await Permission.location.status;
       if (permission.isDenied) {
@@ -39,11 +43,11 @@ class QiblaController extends GetxController {
         calculateQibla(position.latitude, position.longitude);
         startCompass();
       } else {
-        locationError.value =
-            "Location permission is required for Qibla direction.";
+        locationError.value = 'qibla_permission';
       }
     } catch (e) {
-      locationError.value = "Error fetching location: $e";
+      AppLog.error('qibla_controller', e);
+      locationError.value = 'location_error';
     } finally {
       isLoading.value = false;
     }
