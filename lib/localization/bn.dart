@@ -259,5 +259,5 @@ const Map<String, String> bn = {
   'module_hajj': 'হজ ও উমরাহ',
   'module_manners': 'ইসলামি আদব',
   'module_quotes': 'দৈনিক বাণী',
-  'quote_of_the_day': 'আজকের বাণী',
+  'module_zikir': 'যিকির',
 };

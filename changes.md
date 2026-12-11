@@ -21,7 +21,7 @@ Newest entry goes at the top of the log. Read this file before starting any work
 | 1 | App foundation | Built and tested on phone 2026-12-11. Open: commit, first CI run, tab names (D1) |
 | 2 | Localization, theme, settings shell (Gate G2) | Built and tested on phone 2026-12-11. Open: emulator run, CI, privacy policy URL |
 | 3 | Quran reader and audio | Built and tested on phone 2026-12-11. Open: emulator run, CI result, phone-call interruption and headphone unplug |
-| 4 | Local learning content | In progress: framework, Duas, Kalimas, 99 Names, Salah, Wudu, Ghusl, Hajj, Umrah, Manners and Daily Quotes built and tested on phone (all content pending review). Open: emulator run, CI result, reviewer, remaining modules |
+| 4 | Local learning content | In progress: framework, Duas, Kalimas, 99 Names, Salah, Wudu, Ghusl, Hajj, Umrah, Manners, Daily Quotes and Zikir built and tested on phone (all content pending review). Open: emulator run, CI result, reviewer, remaining modules |
 | 5 | Prayer times, Qibla, Hijri, Ramadan | Not started |
 | 6 | Tools and learning games | Not started |
 | 7 | Firebase project and security | Not started |
@@ -58,6 +58,14 @@ Newest entry goes at the top of the log. Read this file before starting any work
 - (open) `cached_network_image`, `flutter_svg` and `shimmer` look unused in `pubspec.yaml`.
 
 ## Log
+
+### 2026-12-12 — Phase 4, part 5: Zikir library; Home saying card removed (requested by owner)
+- **Removed** the "Saying of the day" card from Home to keep the screen short. Daily Quotes stay in the Learn tab. Home goldens restored to the earlier version.
+- **Zikir** (simple): 9 pages, each a short phrase or prayer with Arabic, pronunciation, meaning and references: SubhanAllah, Alhamdulillah, La ilaha illallah, Allahu Akbar, the four together, SubhanAllahi wa bihamdihi, La hawla wa la quwwata illa billah, Sayyidul Istighfar, Salawat. The Arabic is copied from the cited hadith by the build tool. Pending review.
+- Pronunciation and meaning text was written for this app from the hadith; it needs scholar review.
+- No counts or targets are shown: the sources give none for these phrases. The Digital Tasbih in the Learn tab is the counter.
+- Checks: `dart format`, `flutter analyze` (0 issues), 304 tests pass.
+- Phone (phone-only build with drafts, Bangla): Home without the card, Learn list, Zikir list, two item pages; no errors in logcat.
 
 ### 2026-12-12 — Phase 4, part 4: Manners and Daily Quotes (requested by owner)
 - **Islamic Manners**: 16 sound hadiths in 7 sections (greeting, speech, eating, parents, the sick, sleep, dress and road).

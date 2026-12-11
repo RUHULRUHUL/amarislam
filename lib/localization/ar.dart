@@ -258,5 +258,5 @@ const Map<String, String> ar = {
   'module_hajj': 'الحج والعمرة',
   'module_manners': 'الآداب الإسلامية',
   'module_quotes': 'أقوال يومية',
-  'quote_of_the_day': 'حديث اليوم',
+  'module_zikir': 'الأذكار',
 };

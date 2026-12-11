@@ -145,6 +145,7 @@ class ContentRepository {
     'hajj',
     'manners',
     'quotes',
+    'zikir',
     'duas',
     'kalimas',
     'names',

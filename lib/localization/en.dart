@@ -261,5 +261,5 @@ const Map<String, String> en = {
   'module_hajj': 'Hajj and Umrah',
   'module_manners': 'Islamic Manners',
   'module_quotes': 'Daily Quotes',
-  'quote_of_the_day': 'Saying of the day',
+  'module_zikir': 'Zikir (Dhikr)',
 };

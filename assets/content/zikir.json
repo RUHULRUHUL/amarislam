@@ -1,0 +1,32 @@
+{
+ "module": "zikir",
+ "schema": 1,
+ "method": {},
+ "categories": [
+  {
+   "id": "core",
+   "title": {
+    "en": "Core phrases",
+    "bn": "মূল যিকির",
+    "ar": "الأذكار الأساسية"
+   }
+  },
+  {
+   "id": "more",
+   "title": {
+    "en": "Forgiveness and blessings",
+    "bn": "ক্ষমা ও দরূদ",
+    "ar": "الاستغفار والصلاة على النبي"
+   }
+  }
+ ],
+ "sources": {
+  "guide": {
+   "name": "Summary written for Amar Islam from the references above",
+   "url": "https://hadeethenc.com",
+   "license": "HadeethEnc.com; Wikipedia (CC BY-SA 4.0)",
+   "retrieved": "2026-12-12"
+  }
+ },
+ "items": []
+}

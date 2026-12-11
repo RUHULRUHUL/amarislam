@@ -505,7 +505,9 @@ def build(downloads, repo):
     guides = json.loads((repo / 'tool/guides.json').read_text(encoding='utf-8'))
     for name, spec in guides.items():
         modules[name] = {
-            'method': title(*spec['method']) if 'method' in spec else HANAFI,
+            # `"method": null` makes a plain collection instead of a guide.
+            'method': ({} if 'method' in spec and spec['method'] is None
+                       else title(*spec['method']) if 'method' in spec else HANAFI),
             'categories': [{'id': c, 'title': title(*t)} for c, *t in spec['categories']],
             'sources': {'guide': {
                 'name': 'Summary written for Amar Islam from the references above',
