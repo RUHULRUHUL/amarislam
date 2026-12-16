@@ -64,6 +64,11 @@ Boxes: `settingsBox`, `bookmarkBox`, `hadithBookmarkBox`, `miscBox`, `cacheBox`,
 - Fasts, notes and the daily checklist are in `progressBox` (`fast_<date>`, `check_<date>`).
 - Ramadan reading is the `ramadan` content module: `build_content.py --ramadan <download folder> .`.
 
+## Tools (Phase 6)
+
+- Tasbih: `TasbihStore` keeps the counter, laps, target, chosen phrase, daily goal and per-day lap history in `progressBox` (keys `tasbih_*`); an unfinished session is restored on launch. `TasbihController` is registered in bindings (lazy, fenix). Phrases come from the `zikir` content module; no sound.
+- Arabic letters: `GamesStore` keeps a Leitner box per letter (`letter_box_<id>`, 0..5), points and the daily-challenge date in `progressBox`. `LettersController` (bindings, lazy fenix) generates tap-only multiple-choice questions, drawing the lowest boxes first. Letters are `assets/json/arabic_letters.json`. Reached from the Learn tab; no Zakat module (removed by the owner).
+
 ## Learning content
 
 - `content/<module>.json` holds every item with `reviewStatus`, `reviewer`, `contentVersion` and `references`. Bundled in dev and staging only.

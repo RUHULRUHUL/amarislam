@@ -70,7 +70,7 @@ void main() {
 
   testWidgets('a link to a missing feature does not dead-end', (tester) async {
     await start(tester, shell);
-    unawaited(Get.toNamed('/zakat'));
+    unawaited(Get.toNamed('/not-a-real-feature'));
     await tester.pumpAndSettle();
     expect(find.byType(ComingSoonScreen), findsOneWidget);
     await closeApp(tester);

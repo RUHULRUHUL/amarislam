@@ -84,7 +84,6 @@ class HomeController extends GetxController {
       '/calendar',
     ),
     IslamicCategoryModel('cat_ramadan', Icons.dark_mode_rounded, '/ramadan'),
-    IslamicCategoryModel('cat_zakat', Icons.calculate_rounded, '/zakat'),
     IslamicCategoryModel(
       'cat_amal',
       Icons.check_circle_outline_rounded,

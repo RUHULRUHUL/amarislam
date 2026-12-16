@@ -2,6 +2,8 @@ import 'package:amarislam/app/coming_soon_screen.dart';
 import 'package:amarislam/app/route_screens.dart';
 import 'package:amarislam/app/shell_screen.dart';
 import 'package:amarislam/features/calendar/calendar_screen.dart';
+import 'package:amarislam/features/games/letters_screen.dart';
+import 'package:amarislam/features/games/letter_quiz_screen.dart';
 import 'package:amarislam/features/hadith/hadith_controller.dart';
 import 'package:amarislam/features/hadith/hadith_screen.dart';
 import 'package:amarislam/features/onboarding/onboarding_screen.dart';
@@ -41,6 +43,8 @@ class Routes {
   static const String prayerSettings = '/prayer/settings';
   static const String timetable = '/prayer/timetable';
   static const String calendar = '/calendar';
+  static const String letters = '/learn/letters';
+  static const String lettersQuiz = '/learn/letters/quiz';
   static const String ramadan = '/ramadan';
   static const String content = '/content/:module';
   static const String contentItem = '/content/:module/:item';
@@ -72,6 +76,8 @@ class Routes {
     GetPage(name: prayerSettings, page: () => const PrayerSettingsScreen()),
     GetPage(name: timetable, page: () => const TimetableScreen()),
     GetPage(name: calendar, page: () => const CalendarScreen()),
+    GetPage(name: letters, page: () => const LettersScreen()),
+    GetPage(name: lettersQuiz, page: () => const LetterQuizScreen()),
     GetPage(name: ramadan, page: () => const RamadanScreen()),
     GetPage(name: surah, page: () => const SurahRouteScreen()),
     GetPage(name: content, page: () => const ContentRouteScreen()),

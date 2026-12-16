@@ -1,54 +1,88 @@
+import 'package:amarislam/features/tasbih/tasbih_store.dart';
 import 'package:flutter/services.dart';
 import 'package:get/get.dart';
-import 'package:shared_preferences/shared_preferences.dart';
 
+/// The digital tasbih. State lives in [TasbihStore] (Hive), so an unfinished
+/// session is restored after the app is closed.
 class TasbihController extends GetxController {
-  final RxInt count = 0.obs;
-  final RxInt lapCount = 0.obs;
-  final RxInt targetCount = 33.obs;
+  TasbihController(this._store, {this.haptics = true});
+
+  final TasbihStore _store;
+
+  /// Off in tests, where the platform channel is not available.
+  final bool haptics;
+
+  final count = 0.obs;
+  final laps = 0.obs;
+  final target = 33.obs;
+  final zikirId = RxnString();
+  final dailyGoal = 0.obs;
+  final todayLaps = 0.obs;
 
   @override
   void onInit() {
     super.onInit();
-    loadCount();
+    count.value = _store.count;
+    laps.value = _store.laps;
+    target.value = _store.target;
+    zikirId.value = _store.zikirId;
+    dailyGoal.value = _store.dailyGoal;
+    todayLaps.value = _store.todayLaps;
   }
 
   void increment() {
     count.value++;
-    HapticFeedback.mediumImpact();
-
-    if (count.value >= targetCount.value) {
-      lapCount.value++;
+    _tap();
+    if (count.value >= target.value) {
       count.value = 0;
-      HapticFeedback.heavyImpact();
+      laps.value++;
+      _store.addLapToHistory();
+      todayLaps.value = _store.todayLaps;
+      if (haptics) HapticFeedback.heavyImpact();
     }
-    saveCount();
+    _store.saveSession(count.value, laps.value);
+  }
+
+  /// Steps back one bead, crossing a completed lap if need be.
+  void undo() {
+    if (count.value == 0 && laps.value == 0) return;
+    if (count.value == 0) {
+      laps.value--;
+      count.value = target.value - 1;
+      _store.removeLapFromHistory();
+      todayLaps.value = _store.todayLaps;
+    } else {
+      count.value--;
+    }
+    _tap();
+    _store.saveSession(count.value, laps.value);
   }
 
   void reset() {
     count.value = 0;
-    lapCount.value = 0;
-    saveCount();
-    HapticFeedback.vibrate();
+    laps.value = 0;
+    _store.saveSession(0, 0);
+    if (haptics) HapticFeedback.vibrate();
   }
 
   void setTarget(int value) {
-    targetCount.value = value;
+    target.value = value.clamp(1, TasbihStore.maxTarget);
     count.value = 0;
-    saveCount();
+    _store.setTarget(target.value);
+    _store.saveSession(0, laps.value);
   }
 
-  Future<void> saveCount() async {
-    final prefs = await SharedPreferences.getInstance();
-    await prefs.setInt('tasbih_count', count.value);
-    await prefs.setInt('tasbih_lap', lapCount.value);
-    await prefs.setInt('tasbih_target', targetCount.value);
+  void setZikir(String? id) {
+    zikirId.value = id;
+    _store.setZikir(id);
   }
 
-  Future<void> loadCount() async {
-    final prefs = await SharedPreferences.getInstance();
-    count.value = prefs.getInt('tasbih_count') ?? 0;
-    lapCount.value = prefs.getInt('tasbih_lap') ?? 0;
-    targetCount.value = prefs.getInt('tasbih_target') ?? 33;
+  void setDailyGoal(int value) {
+    dailyGoal.value = value.clamp(0, TasbihStore.maxTarget);
+    _store.setDailyGoal(dailyGoal.value);
+  }
+
+  void _tap() {
+    if (haptics) HapticFeedback.mediumImpact();
   }
 }

@@ -13,6 +13,9 @@ import 'package:amarislam/features/hadith/hadith_detail_screen.dart';
 import 'package:amarislam/features/hadith/hadith_list_screen.dart';
 import 'package:amarislam/features/hadith/hadith_screen.dart';
 import 'package:amarislam/features/hadith/models/hadith_model.dart';
+import 'package:amarislam/features/games/letters_controller.dart';
+import 'package:amarislam/features/games/letters_screen.dart';
+import 'package:amarislam/features/games/letter_quiz_screen.dart';
 import 'package:amarislam/features/learn/learn_screen.dart';
 import 'package:amarislam/features/more/more_screen.dart';
 import 'package:amarislam/features/onboarding/onboarding_screen.dart';
@@ -73,6 +76,13 @@ final Map<String, Widget Function()> _screens = {
   'more': () => const MoreScreen(),
   'settings': () => const SettingsScreen(),
   'tasbih': () => const TasbihScreen(),
+  'letters': () => const LettersScreen(),
+  'letter quiz': () => Builder(
+    builder: (_) {
+      Get.find<LettersController>().startPractice();
+      return const LetterQuizScreen();
+    },
+  ),
   'qibla': () => const QiblaScreen(),
   'prayer': () => const PrayerScreen(),
   'prayer settings': () => const PrayerSettingsScreen(),

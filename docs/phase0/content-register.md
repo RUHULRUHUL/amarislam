@@ -27,3 +27,5 @@
 | `logo.png`, `noImage.png`, icons | `assets/images/`, `assets/icons/` | Unknown (copied from a QR app) | Unknown | Confirm or replace |
 
 Bangladesh district names and coordinates in `assets/json/cities.json`: github.com/nuhil/bangladesh-geocode, MIT License, Copyright (c) 2014 Nuhil Mehdy. Arabic names were written for this app.
+
+Arabic alphabet in `assets/json/arabic_letters.json`: the 28 letters and their transliterations are standard reference; the Bangla names were written for this app. Not revealed text, so no scholar review.

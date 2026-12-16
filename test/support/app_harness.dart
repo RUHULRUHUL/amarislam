@@ -13,6 +13,10 @@ import 'package:amarislam/features/prayer/prayer_controller.dart';
 import 'package:amarislam/features/qibla/compass_gateway.dart';
 import 'package:amarislam/features/qibla/qibla_screen.dart';
 import 'package:amarislam/features/ramadan/fasting_store.dart';
+import 'package:amarislam/features/tasbih/tasbih_controller.dart';
+import 'package:amarislam/features/tasbih/tasbih_store.dart';
+import 'package:amarislam/features/games/games_store.dart';
+import 'package:amarislam/features/games/letters_controller.dart';
 import 'package:amarislam/features/profile/profile_controller.dart';
 import 'package:amarislam/features/quran/audio/audio_cache.dart';
 import 'package:amarislam/features/quran/models/bookmark_model.dart';
@@ -212,6 +216,16 @@ Future<Preferences> pumpScreen(
   );
   Get.put(ProfileController());
   Get.put(fasting);
+  final tasbihStore = TasbihStore(
+    await Hive.openBox('tasbih${_boxCount++}', bytes: Uint8List(0)),
+  );
+  Get.put(tasbihStore);
+  Get.put(TasbihController(tasbihStore, haptics: false));
+  final gamesStore = GamesStore(
+    await Hive.openBox('games${_boxCount++}', bytes: Uint8List(0)),
+  );
+  Get.put(gamesStore);
+  Get.put(LettersController(gamesStore));
   // Fixed time, so screenshots do not change from run to run.
   // 10:30 in Dhaka, wherever the tests run.
   Get.put(

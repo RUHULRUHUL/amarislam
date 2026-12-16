@@ -40,6 +40,13 @@ class LearnScreen extends StatelessWidget {
           trailing: const Icon(Icons.chevron_right),
           onTap: () => Get.toNamed(Routes.tasbihScreen),
         ),
+        ListTile(
+          leading: const Icon(Icons.abc_rounded),
+          title: Text('letters_title'.tr),
+          subtitle: Text('letters_sub'.tr),
+          trailing: const Icon(Icons.chevron_right),
+          onTap: () => Get.toNamed(Routes.letters),
+        ),
       ],
     ),
   );

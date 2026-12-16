@@ -23,7 +23,7 @@ Newest entry goes at the top of the log. Read this file before starting any work
 | 3 | Quran reader and audio | Built and tested on phone 2026-12-11. Open: emulator run, CI result, phone-call interruption and headphone unplug |
 | 4 | Local learning content | **Done** (owner decision 2026-12-12): Duas, Kalimas, 99 Names, Salah, Wudu, Ghusl, Hajj and Umrah, Manners, Daily Quotes, Zikir. Stories and food skipped by the owner. Published on cited references without scholar review (see log). Open: emulator run, CI result |
 | 5 | Prayer times, Qibla, Hijri, Ramadan | Built and tested on phone 2026-12-16. Open: official timetable check, emulator run, CI, location matrix by hand |
-| 6 | Tools and learning games | Not started |
+| 6 | Tools and learning games | Done (incremental, owner narrowed scope). Module 1 Tasbih and Module 3 Arabic-letter game: built and tested on phone 2026-12-16. Module 2 Zakat: removed at owner's request |
 | 7 | Firebase project and security | Not started |
 | 8 | Cache and sync engine | Not started |
 | 9 | Dynamic content and admin publishing | Not started |
@@ -122,6 +122,21 @@ Newest entry goes at the top of the log. Read this file before starting any work
 - Phone (main app, phone-only build with drafts): Salah list, steps with next/previous, four positions, new references, learned tick kept after restart, Wudu and Ghusl, no errors in logcat.
 - Gaps: no audio (no licensed source found); the nafl rak'ahs are not listed (the source table omits them); no Bangla reference label for HadeethEnc 10032 and 10874.
 - The owner asked to see drafts in the main app on their phone. That is a temporary local build (drafts switched on, then reverted); the repository still hides drafts in release builds.
+
+### 2026-12-16 — Phase 6, Module 2 removed and Module 3: Arabic-letter game (owner's instructions)
+- Owner decided to drop the Zakat calculator: removed the Home tile and its strings; a dormant `/zakat` link is gone (the missing-route test now points at a generic path). No Zakat screen was ever built.
+- Module 3 (narrowed to the alphabet by the owner): a 28-letter learning screen and a tap-only multiple-choice quiz (letter -> name and name -> letter). Points, a per-letter Leitner box (weak letters return first), a mastered count, and a once-a-day challenge; all in `progressBox` via `GamesStore`. Reached from the Learn tab.
+- Letter glyphs and transliterations are the Arabic alphabet (fact, not revealed text); Bangla names written for this app. Source noted in the content register.
+- No drag or trace is required anywhere; every answer is a tap (accessibility).
+- Checks: `dart format`, `flutter analyze` (0 issues), 396 tests pass (+21); release installed, verified on the phone (grid, practice quiz, scoring, Next).
+
+### 2026-12-16 — Phase 6, Module 1: Digital Tasbih (approved by owner, incremental plan)
+- Reworked Tasbih from `SharedPreferences` to Hive (`progressBox`) via a new `TasbihStore`, keeping the project's storage rules; `TasbihController` registered in bindings (lazy, fenix).
+- Added: 33/99/100/custom targets, a progress ring, undo (crosses a finished lap), reset confirmation, a daily goal, today's lap history, and an unfinished session restored after restart.
+- Zikir phrases are chosen from the Phase 4 `zikir` content (Arabic + translation); no new content, no sound (owner decision).
+- Fixed: the ring's centre overflowed by 43 px at 2× text — wrapped in `FittedBox`.
+- Checks: `dart format`, `flutter analyze` (0 issues), 375 tests pass (+14 Tasbih); release installed, verified on the phone (count, ring, phrase picker, undo, presets, goal).
+- Scope held: only the Tasbih feature changed; Zakat and Quran games are the next modules.
 
 ### 2026-12-11 — Phase 4, part 1: phone test before commit (owner asked to test, commit and push)
 - Fixed: in Arabic, the 99 Names list showed each name twice.
