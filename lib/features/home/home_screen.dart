@@ -1,3 +1,4 @@
+import 'package:amarislam/app/routes.dart';
 import 'package:amarislam/core/constants/app_image.dart';
 import 'package:amarislam/features/home/home_controller.dart';
 import 'package:amarislam/features/profile/profile_controller.dart';
@@ -94,92 +95,96 @@ class _DashboardScreenState extends State<DashboardScreen> {
         color: colors.primary,
         borderRadius: BorderRadius.circular(24),
       ),
-      child: ClipRRect(
+      child: InkWell(
         borderRadius: BorderRadius.circular(24),
-        child: Stack(
-          children: [
-            PositionedDirectional(
-              end: -30,
-              bottom: -20,
-              child: Opacity(
-                opacity: 0.15,
-                child: Image.asset(
-                  AppImage.mosjid,
-                  width: 180,
-                  fit: BoxFit.contain,
+        onTap: () => Get.toNamed(Routes.prayer),
+        child: ClipRRect(
+          borderRadius: BorderRadius.circular(24),
+          child: Stack(
+            children: [
+              PositionedDirectional(
+                end: -30,
+                bottom: -20,
+                child: Opacity(
+                  opacity: 0.15,
+                  child: Image.asset(
+                    AppImage.mosjid,
+                    width: 180,
+                    fit: BoxFit.contain,
+                  ),
                 ),
               ),
-            ),
-            Padding(
-              padding: const EdgeInsets.all(24),
-              child: Obx(() {
-                final next = controller.nextPrayer.value;
-                final remaining = controller.countdown.value;
-                return Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      'next_prayer'.tr,
-                      style: onCard.copyWith(
-                        fontSize: 16,
-                        fontWeight: FontWeight.w500,
-                      ),
-                    ),
-                    const SizedBox(height: 8),
-                    Text(
-                      next?.key.tr ?? '',
-                      style: onCard.copyWith(
-                        fontSize: 32,
-                        fontWeight: FontWeight.bold,
-                      ),
-                    ),
-                    const SizedBox(height: 8),
-                    Row(
-                      children: [
-                        Icon(
-                          Icons.access_time_filled,
-                          color: colors.onPrimary,
-                          size: 20,
+              Padding(
+                padding: const EdgeInsets.all(24),
+                child: Obx(() {
+                  final next = controller.nextPrayer.value;
+                  final remaining = controller.countdown.value;
+                  return Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        'next_prayer'.tr,
+                        style: onCard.copyWith(
+                          fontSize: 16,
+                          fontWeight: FontWeight.w500,
                         ),
-                        const SizedBox(width: 8),
-                        Flexible(
-                          child: Text(
-                            next == null ? '' : l10n.time(next.time),
-                            style: onCard.copyWith(
-                              fontSize: 20,
-                              fontWeight: FontWeight.w600,
+                      ),
+                      const SizedBox(height: 8),
+                      Text(
+                        next?.key.tr ?? '',
+                        style: onCard.copyWith(
+                          fontSize: 32,
+                          fontWeight: FontWeight.bold,
+                        ),
+                      ),
+                      const SizedBox(height: 8),
+                      Row(
+                        children: [
+                          Icon(
+                            Icons.access_time_filled,
+                            color: colors.onPrimary,
+                            size: 20,
+                          ),
+                          const SizedBox(width: 8),
+                          Flexible(
+                            child: Text(
+                              next == null ? '' : l10n.time(next.time),
+                              style: onCard.copyWith(
+                                fontSize: 20,
+                                fontWeight: FontWeight.w600,
+                              ),
                             ),
                           ),
+                        ],
+                      ),
+                      const SizedBox(height: 8),
+                      Container(
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 16,
+                          vertical: 5,
                         ),
-                      ],
-                    ),
-                    const SizedBox(height: 8),
-                    Container(
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: 16,
-                        vertical: 5,
-                      ),
-                      decoration: BoxDecoration(
-                        color: colors.onPrimary.withValues(alpha: 0.2),
-                        borderRadius: BorderRadius.circular(15),
-                      ),
-                      child: Text(
-                        remaining == null
-                            ? ''
-                            : 'remaining'.trParams({
-                                'time': l10n.countdown(remaining),
-                              }),
-                        style: onCard.copyWith(
-                          fontWeight: FontWeight.bold,
-                          fontSize: 15,
+                        decoration: BoxDecoration(
+                          color: colors.onPrimary.withValues(alpha: 0.2),
+                          borderRadius: BorderRadius.circular(15),
+                        ),
+                        child: Text(
+                          remaining == null
+                              ? ''
+                              : 'remaining'.trParams({
+                                  'time': l10n.countdown(remaining),
+                                }),
+                          style: onCard.copyWith(
+                            fontWeight: FontWeight.bold,
+                            fontSize: 15,
+                          ),
                         ),
                       ),
-                    ),
-                  ],
-                );
-              }),
-            ),
-          ],
+                    ],
+                  );
+                }),
+              ),
+            ],
+          ),
         ),
       ),
     );

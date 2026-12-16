@@ -149,6 +149,7 @@ class ContentRepository {
     'duas',
     'kalimas',
     'names',
+    'ramadan',
   ];
 
   /// Dev and staging builds carry unreviewed drafts. Release (prod) builds do

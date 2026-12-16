@@ -1,87 +1,62 @@
 import 'dart:async';
 
-import 'package:adhan/adhan.dart';
 import 'package:amarislam/features/home/prayer_item.dart';
+import 'package:amarislam/features/prayer/prayer_controller.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
 class HomeController extends GetxController {
-  /// [clock] and [utcOffset] are for tests.
-  HomeController({DateTime Function()? clock, this.utcOffset})
-    : _clock = clock ?? DateTime.now;
+  final PrayerController prayer = Get.find<PrayerController>();
 
-  final DateTime Function() _clock;
-  final Duration? utcOffset;
-
-  // Demo location: Dhaka
-  final Coordinates coordinates = Coordinates(23.8103, 90.4125);
   final prayerList = <PrayerItem>[].obs;
   final nextPrayer = Rxn<PrayerItem>();
   final countdown = Rxn<Duration>();
-  late final today = _clock().obs;
+
+  /// The date at the place the times are for.
+  late final today = prayer.schedule.wallClock(prayer.clock()).obs;
 
   Timer? _timer;
-  DateTime? _loadedDate;
+  final _workers = <Worker>[];
 
   @override
   void onInit() {
     super.onInit();
-    loadPrayerTimes();
-    _timer = Timer.periodic(const Duration(seconds: 1), (_) {
-      // Date change হলে prayer times আবার calculate করো
-      final now = _clock();
-
-      if (_loadedDate == null || !DateUtils.isSameDay(now, _loadedDate)) {
-        loadPrayerTimes();
-      } else {
-        updateNextPrayer();
-      }
-    });
+    update();
+    _timer = Timer.periodic(const Duration(seconds: 1), (_) => update());
+    for (final setting in <RxInterface<dynamic>>[
+      prayer.place,
+      prayer.methodChoice,
+      prayer.asrChoice,
+      prayer.phoneZone,
+      prayer.cityAdjustments,
+      prayer.cities,
+    ]) {
+      _workers.add(ever<dynamic>(setting, (_) => update()));
+    }
   }
 
-  PrayerTimes _timesFor(DateTime day) {
-    final params = CalculationMethod.karachi.getParameters();
-    params.madhab = Madhab.hanafi;
-    return PrayerTimes(
-      coordinates,
-      DateComponents.from(day),
-      params,
-      utcOffset: utcOffset,
-    );
-  }
+  /// Recalculated each time, so a new date, place, time zone or method shows
+  /// at once.
+  @override
+  void update([List<Object>? ids, bool condition = true]) {
+    final schedule = prayer.schedule;
+    final now = prayer.clock();
+    final here = schedule.wallClock(now);
+    final times = schedule.forDay(here);
+    final items = [
+      for (final entry in times.prayers.entries)
+        PrayerItem(key: entry.key, time: entry.value),
+    ];
+    final changed =
+        items.length != prayerList.length ||
+        items.indexed.any((e) => e.$2.time != prayerList[e.$1].time);
+    if (changed) prayerList.assignAll(items);
+    if (!DateUtils.isSameDay(today.value, here)) today.value = here;
 
-  void loadPrayerTimes() {
-    final now = _clock();
-    final times = _timesFor(now);
-
-    prayerList.assignAll([
-      PrayerItem(key: 'fajr', time: times.fajr),
-      PrayerItem(key: 'dhuhr', time: times.dhuhr),
-      PrayerItem(key: 'asr', time: times.asr),
-      PrayerItem(key: 'maghrib', time: times.maghrib),
-      PrayerItem(key: 'isha', time: times.isha),
-    ]);
-
-    today.value = now;
-    _loadedDate = DateUtils.dateOnly(now);
-
-    updateNextPrayer();
-  }
-
-  void updateNextPrayer() {
-    final now = _clock();
-
-    // আজকের যে নামাজের সময় এখনো আসেনি, সেটি খুঁজবে
-    // আজকের সব নামাজের সময় চলে গেলে আগামীকালের ফজর
-    final next =
-        prayerList.firstWhereOrNull((p) => p.time.isAfter(now)) ??
-        PrayerItem(
-          key: 'fajr',
-          time: _timesFor(now.add(const Duration(days: 1))).fajr,
-        );
-
-    nextPrayer.value = next;
-    countdown.value = next.time.difference(now);
+    final next = schedule.next(now);
+    nextPrayer.value = PrayerItem(key: next.key, time: next.time);
+    countdown.value = next.remaining;
+    super.update(ids, condition);
   }
 
   //quick access items
@@ -108,6 +83,7 @@ class HomeController extends GetxController {
       Icons.calendar_month_rounded,
       '/calendar',
     ),
+    IslamicCategoryModel('cat_ramadan', Icons.dark_mode_rounded, '/ramadan'),
     IslamicCategoryModel('cat_zakat', Icons.calculate_rounded, '/zakat'),
     IslamicCategoryModel(
       'cat_amal',
@@ -126,6 +102,9 @@ class HomeController extends GetxController {
 
   @override
   void onClose() {
+    for (final worker in _workers) {
+      worker.dispose();
+    }
     _timer?.cancel();
     super.onClose();
   }

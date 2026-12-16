@@ -11,6 +11,7 @@ class SettingsController extends GetxController {
   final Preferences _prefs;
 
   late final textScale = _prefs.textScale.obs;
+  late final hijriOffset = _prefs.hijriOffset.obs;
   late final arabicScale = _prefs.arabicScale.obs;
   late final showBangla = _prefs.showBangla.obs;
   late final showEnglish = _prefs.showEnglish.obs;
@@ -39,6 +40,11 @@ class SettingsController extends GetxController {
   Future<void> setTextScale(double v) async {
     textScale.value = v;
     await _prefs.setTextScale(v);
+  }
+
+  Future<void> setHijriOffset(int v) async {
+    hijriOffset.value = v;
+    await _prefs.setHijriOffset(v);
   }
 
   Future<void> setArabicScale(double v) async {

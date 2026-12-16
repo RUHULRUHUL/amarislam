@@ -8,6 +8,11 @@ import 'package:amarislam/app/bindings.dart';
 import 'package:amarislam/core/connectivity_service.dart';
 import 'package:amarislam/features/content/content_repository.dart';
 import 'package:amarislam/features/home/home_controller.dart';
+import 'package:amarislam/features/prayer/location_gateway.dart';
+import 'package:amarislam/features/prayer/prayer_controller.dart';
+import 'package:amarislam/features/qibla/compass_gateway.dart';
+import 'package:amarislam/features/qibla/qibla_screen.dart';
+import 'package:amarislam/features/ramadan/fasting_store.dart';
 import 'package:amarislam/features/profile/profile_controller.dart';
 import 'package:amarislam/features/quran/audio/audio_cache.dart';
 import 'package:amarislam/features/quran/models/bookmark_model.dart';
@@ -20,7 +25,6 @@ import 'package:connectivity_plus/connectivity_plus.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:geolocator/geolocator.dart';
 import 'package:get/get.dart';
 import 'package:hive/hive.dart';
 import 'package:intl/date_symbol_data_local.dart';
@@ -33,6 +37,8 @@ const _assets = [
   'assets/quran/2.json',
   'assets/json/hadith_books.json',
   'assets/json/useful_hadiths.json',
+  'assets/json/cities.json',
+  'assets/json/islamic_events.json',
 ];
 
 late Directory _dir;
@@ -81,26 +87,45 @@ Future<void> _loadFonts() async {
   )..addFont(rootBundle.load('fonts/MaterialIcons-Regular.otf'))).load();
 }
 
-/// A fixed location so the Qibla screen can be shown without sensors.
-class _FakeQibla extends QiblaController {
+/// Answers without touching the phone.
+class FakeLocation extends LocationGateway {
+  FakeLocation([this.status = LocationStatus.ok, this.zone]);
+
+  final String? zone;
+
   @override
-  Future<void> checkPermissionsAndFetchLocation() async {
-    currentPosition.value = Position(
-      latitude: 23.8103,
-      longitude: 90.4125,
-      timestamp: DateTime(2026),
-      accuracy: 1,
-      altitude: 0,
-      altitudeAccuracy: 1,
-      heading: 0,
-      headingAccuracy: 1,
-      speed: 0,
-      speedAccuracy: 0,
+  Future<String?> timeZone() async => zone;
+
+  LocationStatus status;
+  int asked = 0;
+
+  @override
+  Future<LocationResult> current({bool ask = true}) async {
+    if (ask) asked++;
+    final ok = status == LocationStatus.ok;
+    return (
+      status: status,
+      latitude: ok ? 23.8103 : null,
+      longitude: ok ? 90.4125 : null,
     );
-    calculateQibla(23.8103, 90.4125);
-    direction.value = 0;
-    isLoading.value = false;
   }
+
+  @override
+  Future<void> openSettings(LocationStatus status) async {}
+}
+
+/// Points north; [available] false is a phone without a compass.
+class FakeCompass extends CompassGateway {
+  const FakeCompass({this.available = true});
+
+  final bool available;
+
+  @override
+  Stream<Heading>? get headings =>
+      available ? Stream.value((degrees: 0.0, accuracy: 15.0)) : null;
+
+  @override
+  Future<double> declination(double latitude, double longitude) async => 0;
 }
 
 /// The content files as they were before review: every item pending.
@@ -126,6 +151,7 @@ Future<Preferences> pumpScreen(
   Stream<List<ConnectivityResult>>? network,
   bool showPending = true,
   Future<String> Function(String path)? loadContent,
+  LocationGateway? location,
 }) async {
   tester.view.physicalSize = size;
   tester.view.devicePixelRatio = 1;
@@ -136,6 +162,7 @@ Future<Preferences> pumpScreen(
   late Preferences prefs;
   late ReadingStore store;
   late ContentFavourites favourites;
+  late FastingStore fasting;
   await tester.runAsync(() async {
     // In memory, so writes made by the widgets finish inside the test.
     prefs = Preferences(
@@ -156,6 +183,7 @@ Future<Preferences> pumpScreen(
     favourites = ContentFavourites(
       await Hive.openBox('content$n', bytes: Uint8List(0)),
     );
+    fasting = FastingStore(await Hive.openBox('fast$n', bytes: Uint8List(0)));
     for (final asset in _assets) {
       await rootBundle.loadString(asset);
     }
@@ -183,14 +211,22 @@ Future<Preferences> pumpScreen(
     ),
   );
   Get.put(ProfileController());
+  Get.put(fasting);
   // Fixed time, so screenshots do not change from run to run.
+  // 10:30 in Dhaka, wherever the tests run.
   Get.put(
-    HomeController(
-      clock: () => DateTime(2026, 12, 11, 10, 30),
+    PrayerController(
+      prefs,
+      gateway: location ?? FakeLocation(),
+      clock: () => DateTime.utc(2026, 12, 11, 4, 30),
       utcOffset: const Duration(hours: 6),
     ),
   );
-  Get.put<QiblaController>(_FakeQibla());
+  Get.put(HomeController());
+  // It asks for the location when created, as opening the screen does.
+  if (screen is QiblaScreen) {
+    Get.put(QiblaController(compass: const FakeCompass()));
+  }
 
   await tester.pumpWidget(MyApp(home: screen));
   await settle(tester);

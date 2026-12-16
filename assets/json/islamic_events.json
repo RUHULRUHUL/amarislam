@@ -1,0 +1,266 @@
+[
+ {
+  "id": "new_year",
+  "month": 1,
+  "day": 1,
+  "days": 1,
+  "title": {
+   "en": "Islamic New Year",
+   "bn": "হিজরি নববর্ষ",
+   "ar": "رأس السنة الهجرية"
+  },
+  "text": {
+   "en": "First day of Muharram, one of the four sacred months.",
+   "bn": "মুহাররমের প্রথম দিন; মুহাররম চারটি সম্মানিত মাসের একটি।",
+   "ar": "أول المحرم، وهو من الأشهر الحرم الأربعة."
+  },
+  "references": [
+   {
+    "label": {
+     "en": "Quran 9:36",
+     "bn": "কুরআন 9:36",
+     "ar": "القرآن 9:36"
+    },
+    "url": "https://quran.com/9/36"
+   },
+   {
+    "label": {
+     "en": "Wikipedia: Islamic New Year",
+     "bn": "উইকিপিডিয়া: হিজরি নববর্ষ",
+     "ar": "ويكيبيديا: رأس السنة الهجرية"
+    },
+    "url": "https://en.wikipedia.org/wiki/Islamic_New_Year"
+   }
+  ]
+ },
+ {
+  "id": "ashura",
+  "month": 1,
+  "day": 10,
+  "days": 1,
+  "title": {
+   "en": "Ashura",
+   "bn": "আশুরা",
+   "ar": "عاشوراء"
+  },
+  "text": {
+   "en": "The Prophet fasted on this day and said he would also fast the ninth.",
+   "bn": "নবীজি (সা.) এ দিন রোজা রেখেছেন এবং নবম দিনেও রোজা রাখার ইচ্ছা প্রকাশ করেছেন।",
+   "ar": "صامه النبي صلى الله عليه وسلم وقال إنه سيصوم التاسع أيضاً."
+  },
+  "references": [
+   {
+    "label": {
+     "en": "HadeethEnc 10121",
+     "bn": "HadeethEnc 10121",
+     "ar": "HadeethEnc 10121"
+    },
+    "url": "https://hadeethenc.com/en/browse/hadith/10121"
+   },
+   {
+    "label": {
+     "en": "HadeethEnc 6217",
+     "bn": "HadeethEnc 6217",
+     "ar": "HadeethEnc 6217"
+    },
+    "url": "https://hadeethenc.com/en/browse/hadith/6217"
+   }
+  ]
+ },
+ {
+  "id": "ramadan",
+  "month": 9,
+  "day": 1,
+  "days": 1,
+  "title": {
+   "en": "Ramadan begins",
+   "bn": "রমজান শুরু",
+   "ar": "بداية رمضان"
+  },
+  "text": {
+   "en": "The month of fasting, in which the Quran was sent down.",
+   "bn": "রোজার মাস, যে মাসে কুরআন নাযিল হয়েছে।",
+   "ar": "شهر الصيام الذي أنزل فيه القرآن."
+  },
+  "references": [
+   {
+    "label": {
+     "en": "Quran 2:185",
+     "bn": "কুরআন 2:185",
+     "ar": "القرآن 2:185"
+    },
+    "url": "https://quran.com/2/185"
+   },
+   {
+    "label": {
+     "en": "HadeethEnc 4196",
+     "bn": "HadeethEnc 4196",
+     "ar": "HadeethEnc 4196"
+    },
+    "url": "https://hadeethenc.com/en/browse/hadith/4196"
+   }
+  ]
+ },
+ {
+  "id": "badr",
+  "month": 9,
+  "day": 17,
+  "days": 1,
+  "title": {
+   "en": "Battle of Badr (2 AH)",
+   "bn": "বদরের যুদ্ধ (২ হিজরি)",
+   "ar": "غزوة بدر (2 هـ)"
+  },
+  "text": {
+   "en": "The first major battle of the Muslims. The date is the one commonly given by historians.",
+   "bn": "মুসলিমদের প্রথম বড় যুদ্ধ। তারিখটি ইতিহাসবিদদের প্রচলিত বর্ণনা অনুযায়ী।",
+   "ar": "أول معركة كبرى للمسلمين. التاريخ هو المشهور عند المؤرخين."
+  },
+  "references": [
+   {
+    "label": {
+     "en": "Quran 3:123",
+     "bn": "কুরআন 3:123",
+     "ar": "القرآن 3:123"
+    },
+    "url": "https://quran.com/3/123"
+   },
+   {
+    "label": {
+     "en": "Wikipedia: Battle of Badr",
+     "bn": "উইকিপিডিয়া: বদরের যুদ্ধ",
+     "ar": "ويكيبيديا: غزوة بدر"
+    },
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Badr"
+   }
+  ]
+ },
+ {
+  "id": "last_ten",
+  "month": 9,
+  "day": 21,
+  "days": 10,
+  "title": {
+   "en": "Last ten nights of Ramadan",
+   "bn": "রমজানের শেষ দশ রাত",
+   "ar": "العشر الأواخر من رمضان"
+  },
+  "text": {
+   "en": "Laylat al-Qadr is sought in the odd nights among them.",
+   "bn": "এর বেজোড় রাতগুলোতে লাইলাতুল কদর খোঁজা হয়।",
+   "ar": "تُلتمس ليلة القدر في أوتارها."
+  },
+  "references": [
+   {
+    "label": {
+     "en": "HadeethEnc 4540",
+     "bn": "HadeethEnc 4540",
+     "ar": "HadeethEnc 4540"
+    },
+    "url": "https://hadeethenc.com/en/browse/hadith/4540"
+   },
+   {
+    "label": {
+     "en": "HadeethEnc 4944",
+     "bn": "HadeethEnc 4944",
+     "ar": "HadeethEnc 4944"
+    },
+    "url": "https://hadeethenc.com/en/browse/hadith/4944"
+   },
+   {
+    "label": {
+     "en": "Quran 97:1",
+     "bn": "কুরআন 97:1",
+     "ar": "القرآن 97:1"
+    },
+    "url": "https://quran.com/97/1"
+   }
+  ]
+ },
+ {
+  "id": "eid_fitr",
+  "month": 10,
+  "day": 1,
+  "days": 1,
+  "title": {
+   "en": "Eid al-Fitr",
+   "bn": "ঈদুল ফিতর",
+   "ar": "عيد الفطر"
+  },
+  "text": {
+   "en": "The festival that ends Ramadan. Fasting on this day is not allowed.",
+   "bn": "রমজান শেষের উৎসব। এ দিন রোজা রাখা নিষেধ।",
+   "ar": "عيد ختام رمضان، ولا يجوز صومه."
+  },
+  "references": [
+   {
+    "label": {
+     "en": "HadeethEnc 4523",
+     "bn": "HadeethEnc 4523",
+     "ar": "HadeethEnc 4523"
+    },
+    "url": "https://hadeethenc.com/en/browse/hadith/4523"
+   }
+  ]
+ },
+ {
+  "id": "dhul_hijjah",
+  "month": 12,
+  "day": 1,
+  "days": 9,
+  "title": {
+   "en": "First ten days of Dhul Hijjah",
+   "bn": "জিলহজের প্রথম দশ দিন",
+   "ar": "عشر ذي الحجة"
+  },
+  "text": {
+   "en": "Days in which good deeds are especially loved by Allah.",
+   "bn": "এ দিনগুলোর নেক আমল আল্লাহর কাছে বিশেষ প্রিয়।",
+   "ar": "أيام العمل الصالح فيها أحب إلى الله."
+  },
+  "references": [
+   {
+    "label": {
+     "en": "HadeethEnc 6255",
+     "bn": "HadeethEnc 6255",
+     "ar": "HadeethEnc 6255"
+    },
+    "url": "https://hadeethenc.com/en/browse/hadith/6255"
+   }
+  ]
+ },
+ {
+  "id": "eid_adha",
+  "month": 12,
+  "day": 10,
+  "days": 1,
+  "title": {
+   "en": "Eid al-Adha",
+   "bn": "ঈদুল আযহা",
+   "ar": "عيد الأضحى"
+  },
+  "text": {
+   "en": "The festival of sacrifice, during the Hajj. Fasting on this day is not allowed.",
+   "bn": "হজের সময়ের কুরবানির উৎসব। এ দিন রোজা রাখা নিষেধ।",
+   "ar": "عيد الأضحى في أيام الحج، ولا يجوز صومه."
+  },
+  "references": [
+   {
+    "label": {
+     "en": "HadeethEnc 4523",
+     "bn": "HadeethEnc 4523",
+     "ar": "HadeethEnc 4523"
+    },
+    "url": "https://hadeethenc.com/en/browse/hadith/4523"
+   },
+   {
+    "label": {
+     "en": "Quran 22:28",
+     "bn": "কুরআন 22:28",
+     "ar": "القرآن 22:28"
+    },
+    "url": "https://quran.com/22/28"
+   }
+  ]
+ }
+]

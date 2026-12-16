@@ -53,6 +53,17 @@ Boxes: `settingsBox`, `bookmarkBox`, `hadithBookmarkBox`, `miscBox`, `cacheBox`,
 - `ReadingStore` holds last read (`miscBox`), bookmarks (`bookmarkBox`, key `surah_ayah`), favourites, progress and daily goal (`progressBox`).
 - `QuranAudio` is the one player. A surah screen stops recitation when it closes. `AudioCache` keeps played files in the app support folder and removes the oldest past the user's limit.
 
+## Prayer, Qibla, calendar, Ramadan
+
+- `PrayerSchedule` (pure Dart) is the only place times are calculated. Times are clock readings at the place, held in UTC `DateTime`s; `DayTimes.instant` gives the real moment. Phase 10 schedules reminders from it.
+- `PrayerController` holds the location (device, chosen city, or Dhaka until one is given), method, Asr rule and minute corrections. Permission is asked only from a button, or on opening Qibla.
+- Unless the user chose them, method and Asr rule come from `regional_method.dart`, keyed by time zone (the city's, else the phone's).
+- Cities are in `assets/json/cities.json`; a chosen city uses its own time zone. Minute corrections are saved per nearest city (`PrayerController.adjustmentCity`).
+- Compass: `CompassGateway`. The plugin reports magnetic north, so `MainActivity` supplies the declination.
+- Hijri dates use the Umm al-Qura tables (`hijri` package) plus the user's ±2 day correction. Events are in `assets/json/islamic_events.json`, each with sources.
+- Fasts, notes and the daily checklist are in `progressBox` (`fast_<date>`, `check_<date>`).
+- Ramadan reading is the `ramadan` content module: `build_content.py --ramadan <download folder> .`.
+
 ## Learning content
 
 - `content/<module>.json` holds every item with `reviewStatus`, `reviewer`, `contentVersion` and `references`. Bundled in dev and staging only.

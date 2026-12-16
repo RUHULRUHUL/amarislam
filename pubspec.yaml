@@ -59,6 +59,8 @@ dependencies:
   scrollable_positioned_list: ^0.3.8
   just_audio_background: ^0.0.1-beta.17
   audio_session: ^0.1.25
+  timezone: ^0.11.2
+  hijri: ^3.0.1
 
 dev_dependencies:
   flutter_test:

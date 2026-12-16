@@ -25,3 +25,5 @@
 | `splash_screen.png` | `assets/images/` | Shows a "WALLSNAPY" watermark | **No evidence of rights** | **Replace** |
 | `mosjid.jpg`, `header_quran.png` | `assets/images/` | Unknown | Unknown | Confirm or replace |
 | `logo.png`, `noImage.png`, icons | `assets/images/`, `assets/icons/` | Unknown (copied from a QR app) | Unknown | Confirm or replace |
+
+Bangladesh district names and coordinates in `assets/json/cities.json`: github.com/nuhil/bangladesh-geocode, MIT License, Copyright (c) 2014 Nuhil Mehdy. Arabic names were written for this app.

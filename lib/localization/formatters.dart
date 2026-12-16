@@ -41,6 +41,9 @@ abstract final class Formatters {
   static String longDate(DateTime t, AppLanguage language, DigitStyle style) =>
       digits(DateFormat('EEEE, d MMMM y', language.name).format(t), style);
 
+  static String monthYear(DateTime t, AppLanguage language, DigitStyle style) =>
+      digits(DateFormat('MMMM y', language.name).format(t), style);
+
   static String countdown(Duration d, DigitStyle style) {
     String two(int n) => n.toString().padLeft(2, '0');
     return digits(

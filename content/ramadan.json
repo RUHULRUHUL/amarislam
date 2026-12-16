@@ -1,0 +1,464 @@
+{
+ "module": "ramadan",
+ "schema": 1,
+ "categories": [
+  {
+   "id": "quran",
+   "title": {
+    "en": "From the Quran",
+    "bn": "কুরআন থেকে",
+    "ar": "من القرآن"
+   }
+  },
+  {
+   "id": "deeds",
+   "title": {
+    "en": "Fasting and deeds",
+    "bn": "রোজা ও আমল",
+    "ar": "الصيام والأعمال"
+   }
+  },
+  {
+   "id": "last_ten",
+   "title": {
+    "en": "Last ten nights and Laylat al-Qadr",
+    "bn": "শেষ দশ রাত ও লাইলাতুল কদর",
+    "ar": "العشر الأواخر وليلة القدر"
+   }
+  }
+ ],
+ "sources": {
+  "quran": {
+   "name": "Tanzil.net and QuranEnc.com",
+   "url": "https://quranenc.com",
+   "license": "See Quran sources"
+  },
+  "hadeethenc": {
+   "name": "HadeethEnc.com",
+   "url": "https://hadeethenc.com",
+   "license": "Republished unchanged, source named",
+   "retrieved": "2026-12-16"
+  }
+ },
+ "items": [
+  {
+   "id": "ramadan-quran-2-183",
+   "category": "quran",
+   "source": "quran",
+   "title": {
+    "en": "The command to fast",
+    "bn": "রোজার বিধান",
+    "ar": "فرض الصيام"
+   },
+   "quran": {
+    "surah": 2,
+    "from": 183,
+    "to": 185
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Quran 2:183 (Al-Baqarah)",
+      "bn": "কুরআন 2:183",
+      "ar": "القرآن 2:183"
+     },
+     "url": "https://quran.com/2/183"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "ramadan-quran-97-1",
+   "category": "quran",
+   "source": "quran",
+   "title": {
+    "en": "Laylat al-Qadr",
+    "bn": "লাইলাতুল কদর",
+    "ar": "ليلة القدر"
+   },
+   "quran": {
+    "surah": 97,
+    "from": 1,
+    "to": 5
+   },
+   "references": [
+    {
+     "label": {
+      "en": "Quran 97:1 (Al-Qadr)",
+      "bn": "কুরআন 97:1",
+      "ar": "القرآن 97:1"
+     },
+     "url": "https://quran.com/97/1"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "ramadan-4196",
+   "category": "deeds",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Whoever fasts Ramadan, out of faith and in pursuit of reward, his past sins will be forgiven",
+    "bn": "“যে ব্যক্তি রমযানে ঈমানের সাথে ও সাওয়াব লাভের আশায় সাওম পালন করে, তার পূর্ববর্তী গুনাহসমূহ মাফ করে দেয়া হয়।”",
+    "ar": "من صام رمضان إيمانا واحتسابا غفر له ما تقدم من ذنبه"
+   },
+   "arabic": "عن أبي هريرة رضي الله عنه قال: قال رسول الله صلى الله عليه وسلم: «مَنْ صَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ»",
+   "text": {
+    "en": "Abu Hurayrah (may Allah be pleased with him) reported: The Messenger of Allah (may Allah's peace and blessings be upon him) said: \"Whoever fasts Ramadan, out of faith and in pursuit of reward, his past sins will be forgiven.\"",
+    "bn": "আবূ হুরায়রা রদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, তিনি বলেন, রাসূলুল্লাহ সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম বলেছেন: “যে ব্যক্তি রমযানে ঈমানের সাথে ও সাওয়াব লাভের আশায় সাওম পালন করে, তার পূর্ববর্তী গুনাহসমূহ মাফ করে দেয়া হয়।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 4196: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 4196: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 4196: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/4196"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "ramadan-4498",
+   "category": "deeds",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Have Sahūr (pre-dawn meal) for, indeed, there is a blessing in Sahūr",
+    "bn": "“তোমরা সাহরী খাও, কেননা সাহরীতে বরকত রয়েছে”।",
+    "ar": "تسحروا، فإن في السحور بركة"
+   },
+   "arabic": "عن أَنَسِ بْنِ مَالِكٍ رَضِيَ اللَّهُ عَنْهُ قَالَ: قَالَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «تَسَحَّرُوا، فَإِنَّ فِي السَّحُورِ بَرَكَةً».",
+   "text": {
+    "en": "Anas ibn Mālik (may Allah be pleased with him) reported: The Prophet (may Allah's peace and blessings be upon him) said: \"Have Sahūr (pre-dawn meal) for, indeed, there is a blessing in Sahūr.\"",
+    "bn": "আনাস ইবনু মালিক রাদিয়াল্লাহু আনহু হতে বর্ণিত, তিনি বলেন, নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলেছেন: “তোমরা সাহরী খাও, কেননা সাহরীতে বরকত রয়েছে”।"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 4498: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 4498: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 4498: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/4498"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "ramadan-4438",
+   "category": "deeds",
+   "source": "hadeethenc",
+   "title": {
+    "en": "People will continue to be good as long as they hasten to break the fast",
+    "bn": "“লোকেরা যতদিন শীঘ্র ইফতার করবে, ততদিন তারা কল্যাণের উপর থাকবে”।",
+    "ar": "لا يزال الناس بخير ما عجلوا الفطر"
+   },
+   "arabic": "عَنْ سَهْلِ بْنِ سَعْدٍ رَضِيَ اللهُ عَنْهُ أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: «لَا يَزَالُ النَّاسُ بِخَيْرٍ مَا عَجَّلُوا الْفِطْرَ».",
+   "text": {
+    "en": "Sahl ibn Sa‘d (may Allah be pleased with him) reported that the Messenger of Allah (may Allah's peace and blessings be upon him) said: \"People will continue to be good as long as they hasten to break the fast.\"",
+    "bn": "সাহল ইবনু সা’দ রাদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, রাসূলুল্লাহ সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম বলেছেন: “লোকেরা যতদিন শীঘ্র ইফতার করবে, ততদিন তারা কল্যাণের উপর থাকবে”।"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 4438: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 4438: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 4438: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/4438"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "ramadan-6185",
+   "category": "deeds",
+   "source": "hadeethenc",
+   "title": {
+    "en": "The Prophet (may Allah's peace and blessings be upon him) used to break his fast before praying by having three fresh dates",
+    "bn": "রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম সালাত পড়ার আগে কতিপয় টাটকা পাকা খেজুর দিয়ে ইফতার করতেন।",
+    "ar": "كان رسول الله صلى الله عليه وسلم يفطر قبل أن يصلي على رطبات"
+   },
+   "arabic": "عن أنس بن مالك رضي الله عنه قال: كان رسولُ اللهِ صلى الله عليه وسلم يُفطِر قبْل أن يصلي على رُطَبات، فإن لم تكنْ رُطَباتٌ فَتُمَيْراتٌ، فإن لم تكنْ تُمَيْراتٌ، حَسَا حَسَواتٍ مِن ماء.",
+   "text": {
+    "en": "Anas ibn Mālik (may Allah be pleased with him) reported: The Prophet (may Allah's peace and blessings be upon him) used to break his fast before praying by having three fresh dates. If there were no fresh dates, he would have dried dates; and if there were no dried dates, he would drink a few sips of water.",
+    "bn": "আনাস রাদিয়াল্লাহু আনহু হতে বর্ণিত, তিনি বলেন, ‘রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম সালাত পড়ার আগে কতিপয় টাটকা পাকা খেজুর দিয়ে ইফতার করতেন। যদি টাটকা পাকা খেজুর না পেতেন, তাহলে শুকনো কয়েকটি খেজুর যোগে ইফতার করতেন। যদি শুকনো খেজুরও না হত, তাহলে কয়েক ঢোক পানি পান করতেন।’"
+   },
+   "grade": {
+    "en": "Good hadith",
+    "bn": "হাসান",
+    "ar": "حسن"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 6185: Narrated by At-Termedhy - Narrated by Abu Daoud - Narrated by Ahmad (Good hadith)",
+      "bn": "HadeethEnc 6185: এটি তিরমিযী বর্ণনা করেছেন। - এটি আবূ দাঊদ বর্ণনা করেছেন। - এটি আহমাদ বর্ণনা করেছেন। (হাসান)",
+      "ar": "HadeethEnc 6185: رواه أبو داود والترمذي وأحمد (حسن)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/6185"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "ramadan-6179",
+   "category": "deeds",
+   "source": "hadeethenc",
+   "title": {
+    "en": "The Messenger of Allah (may Allah's peace and blessings be upon him) was the most generous of people, and he used to be more generous than ever in Ramadan when Gabriel (Jibrīl) would meet him",
+    "bn": "“রাসূলুল্লাহ সাল্লাল্লাহ আলাইহি ওয়াসাল্লাম সমস্ত লোকের চেয়ে অধিক দানশীল ছিলেন। আর মাহে রমযানে যখন জিব্রাঈল তাঁর সঙ্গে সাক্ষাৎ করতেন, তখন তিনি আরো বেশী বদান্য প্রদর্শন করতেন",
+    "ar": "كان رسول الله صلى الله عليه وسلم أجود الناس، وكان أجود ما يكون في رمضان حين يلقاه جبريل"
+   },
+   "arabic": "عَنِ ابْنِ عَبَّاسٍ رضي الله عنهما قَالَ: كَانَ رَسُولُ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَجْوَدَ النَّاسِ، وَكَانَ أَجْوَدُ مَا يَكُونُ فِي رَمَضَانَ حِينَ يَلْقَاهُ جِبْرِيلُ، وَكَانَ يَلْقَاهُ فِي كُلِّ لَيْلَةٍ مِنْ رَمَضَانَ فَيُدَارِسُهُ القُرْآنَ، فَلَرَسُولُ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَجْوَدُ بِالخَيْرِ مِنَ الرِّيحِ المُرْسَلَةِ.",
+   "text": {
+    "en": "Ibn ‘Abbās (may Allah be pleased with him) reported: The Messenger of Allah (may Allah's peace and blessings be upon him) was the most generous of people, and he used to be more generous than ever in Ramadan when Gabriel (Jibrīl) would meet him. He used to meet him every night during Ramadan to revise the Qur'an with him. Indeed, the Messenger of Allah (may Allah's peace and blessings be upon him) was more generous than the fast wind.",
+    "bn": "ইবনু ’আব্বাস রাদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, তিনি বলেন: “রাসূলুল্লাহ সাল্লাল্লাহ আলাইহি ওয়াসাল্লাম সমস্ত লোকের চেয়ে অধিক দানশীল ছিলেন। আর মাহে রমযানে যখন জিব্রাঈল তাঁর সঙ্গে সাক্ষাৎ করতেন, তখন তিনি আরো বেশী বদান্য প্রদর্শন করতেন। জিব্রাঈল মাহে রমযানের প্রত্যেক রজনীতে তাঁর সঙ্গে সাক্ষাৎ করতেন এবং তাঁর কাছে কুরআন পুনরাবৃত্তি করতেন। রাসূলুল্লাহ সাল্লাল্লাহ আলাইহি ওয়াসাল্লাম অবশ্যই প্রেরিত বায়ু অপেক্ষা অধিক দানশীল ছিলেন।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 6179: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 6179: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 6179: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/6179"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "ramadan-4525",
+   "category": "deeds",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Whoever forgets while fasting and eats or drinks, let him complete his fast, for it is Allah Who fed him and gave him drink",
+    "bn": "“সিয়াম পালনকারী ভুলক্রমে যদি আহার করে বা পান করে, তাহলে সে যেন তার সাওম পূর্ণ করে নেয়। কেননা আল্লাহই তাকে খাইয়েছেন এবং পান করিয়েছেন”।",
+    "ar": "من نسي وهو صائم، فأكل أو شرب، فليتم صومه، فإنما أطعمه الله وسقاه"
+   },
+   "arabic": "عَنْ أَبِي هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «مَنْ نَسِيَ وَهُوَ صَائِمٌ، فَأَكَلَ أَوْ شَرِبَ، فَلْيُتِمَّ صَوْمَهُ، فَإِنَّمَا أَطْعَمَهُ اللهُ وَسَقَاهُ».",
+   "text": {
+    "en": "Abu Hurayrah (may Allah be pleased with him) reported: The Messenger of Allah (may Allah's peace and blessings be upon him) said: \"Whoever forgets while fasting and eats or drinks, let him complete his fast, for it is Allah Who fed him and gave him drink.\"",
+    "bn": "আবূ হুরাইরা রদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, তিনি বলেন, রাসূলুল্লাহ সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম বলেছেন: “সিয়াম পালনকারী ভুলক্রমে যদি আহার করে বা পান করে, তাহলে সে যেন তার সাওম পূর্ণ করে নেয়। কেননা আল্লাহই তাকে খাইয়েছেন এবং পান করিয়েছেন”।"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 4525: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 4525: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 4525: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/4525"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "ramadan-4540",
+   "category": "last_ten",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Seek out the Night of Qadr (Decree) in the odd nights of the last ten of Ramadan",
+    "bn": "“তোমরা রমাযানের শেষ দশকের বেজোড় রাতে লাইলাতুল কদরের অনুসন্ধান কর”।",
+    "ar": "تحروا ليلة القدر في الوتر من العشر الأواخر من رمضان"
+   },
+   "arabic": "عَنْ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا أَنَّ رَسُولَ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: «تَحَرَّوْا لَيْلَةَ القَدْرِ فِي الوِتْرِ مِنَ العَشْرِ الأَوَاخِرِ مِنْ رَمَضَانَ».",
+   "text": {
+    "en": "‘Ā’ishah (may Allah be pleased with her) reported that the Messenger of Allah (may Allah's peace and blessings be upon him) said: \"Seek out the Night of Qadr (Decree) in the odd nights of the last ten of Ramadan.\"",
+    "bn": "‘আয়েশা রাদিয়াল্লাহু ‘আনহা থেকে বর্ণিত, রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলেছেন, “তোমরা রমাযানের শেষ দশকের বেজোড় রাতে লাইলাতুল কদরের অনুসন্ধান কর”।"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 4540: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 4540: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 4540: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/4540"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "ramadan-4202",
+   "category": "last_ten",
+   "source": "hadeethenc",
+   "title": {
+    "en": "Whoever performs Qiyām (night prayer) in the Night of Decree, out of faith and in pursuit of reward, his past sins will be forgiven",
+    "bn": "“যে ব্যক্তি ঈমানের সাথে সাওয়াব লাভের আশায় লাইলাতুল ক্বদরে রাত জেগে দাঁড়িয়ে সালাত আদায় করে, তার পূর্ববর্তী গুনাহসমূহ মাফ করে দেয়া হয়।”",
+    "ar": "من يقم ليلة القدر إيمانا واحتسابا غفر له ما تقدم من ذنبه"
+   },
+   "arabic": "عن أبي هريرة رضي الله عنه قال: قال رسول الله صلى الله عليه وسلم: «مَنْ يَقُمْ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ»",
+   "text": {
+    "en": "Abu Hurayrah (may Allah be pleased with him) reported: The Messenger of Allah (may Allah's peace and blessings be upon him) said: \"Whoever performs Qiyām (night prayer) in the Night of Decree, out of faith and in pursuit of reward, his past sins will be forgiven.\"",
+    "bn": "আবূ হুরায়রা রদিয়াল্লাহু ‘আনহু থেকে বর্ণিত, তিনি বলেন, রাসূলুল্লাহ সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম বলেছেন: “যে ব্যক্তি ঈমানের সাথে সাওয়াব লাভের আশায় লাইলাতুল ক্বদরে রাত জেগে দাঁড়িয়ে সালাত আদায় করে, তার পূর্ববর্তী গুনাহসমূহ মাফ করে দেয়া হয়।”"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 4202: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 4202: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 4202: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/4202"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "ramadan-3755",
+   "category": "last_ten",
+   "source": "hadeethenc",
+   "title": {
+    "en": "The Messenger of Allah (may Allah's peace and blessings be upon him) used to strive during the last ten more than he would strive at any other time",
+    "bn": "রাসূলুল্লাহ সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম শেষ দশকে এতো পরিশ্রম করতেন যা তিনি অন্য সময় করতেন না।",
+    "ar": "كان رسول الله صلى الله عليه وسلم يجتهد في العشر الأواخر ما لا يجتهد في غيره"
+   },
+   "arabic": "عَنْ عَائِشَةَ أُمِّ المؤْمِنينَ رَضِيَ اللهُ عَنْهَا: كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَجْتَهِدُ فِي الْعَشْرِ الْأَوَاخِرِ مَا لَا يَجْتَهِدُ فِي غَيْرِهِ.",
+   "text": {
+    "en": "‘Ā’ishah, Mother of the Believers, (may Allah be pleased with her) reported: The Messenger of Allah (may Allah's peace and blessings be upon him) used to strive during the last ten more than he would strive at any other time.",
+    "bn": "উম্মুল মু’মিনীন ‘আয়িশা রাদিয়াল্লাহু ‘আনহা থেকে বর্ণিত: রাসূলুল্লাহ সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম শেষ দশকে এতো পরিশ্রম করতেন যা তিনি অন্য সময় করতেন না।"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 3755: Narrated by Muslim (Authentic)",
+      "bn": "HadeethEnc 3755: ইমাম মুসলিম এটি বর্ণনা করেছেন (সহীহ)",
+      "ar": "HadeethEnc 3755: رواه مسلم (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/3755"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "ramadan-4944",
+   "category": "last_ten",
+   "source": "hadeethenc",
+   "title": {
+    "en": "With the start of the ten, the Messenger of Allah (may Allah's peace and blessings be upon him) would revive the night, wake up his family, exert himself, and tighten up the lower garment",
+    "bn": "যখন রমযানের শেষ দশক প্রবেশ করত, তখন রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম রাতে নিজে জাগতেন, নিজ পরিজনদেরকেও জাগাতেন, কঠোর পরিশ্রম করতেন এবং লুঙ্গি বেঁধে নিতেন।",
+    "ar": "كان رسول الله صلى الله عليه وسلم إذا دخل العشر أحيا الليل، وأيقظ أهله، وجد وشد المئزر"
+   },
+   "arabic": "عَنْ عَائِشَةَ أُمِّ المُؤْمِنينَ رَضِيَ اللهُ عَنْهَا قَالَتْ: كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ إِذَا دَخَلَ الْعَشْرُ أَحْيَا اللَّيْلَ، وَأَيْقَظَ أَهْلَهُ، وَجَدَّ وَشَدَّ الْمِئْزَرَ.",
+   "text": {
+    "en": "‘Ā’ishah, Mother of the Believers, (may Allah be pleased with her) reported: With the start of the ten, the Messenger of Allah (may Allah's peace and blessings be upon him) would revive the night, wake up his family, exert himself, and tighten up the lower garment.",
+    "bn": "উম্মুল মু’মিনীন ‘আয়েশা রাদিয়াল্লাহু ‘আনহা থেকে বর্ণিত, তিনি বলেন: যখন রমযানের শেষ দশক প্রবেশ করত, তখন রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম রাতে নিজে জাগতেন, নিজ পরিজনদেরকেও জাগাতেন, কঠোর পরিশ্রম করতেন এবং লুঙ্গি বেঁধে নিতেন।"
+   },
+   "grade": {
+    "en": "Authentic",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 4944: Agreed upon (Authentic)",
+      "bn": "HadeethEnc 4944: সহীহ বুখারী ও মুসলিম (সহীহ)",
+      "ar": "HadeethEnc 4944: متفق عليه (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/4944"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  },
+  {
+   "id": "ramadan-2754",
+   "category": "last_ten",
+   "source": "hadeethenc",
+   "title": {
+    "en": "The Prophet (may Allah's peace and blessings be upon him) used to observe I‘tikāf [spiritual retirement in the mosque] during each Ramadan for ten days. The year in which he died, he observed I‘tikāf for twenty days.",
+    "bn": "নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম প্রত্যেক রমযান মাসের (শেষ) দশদিন ই‘তিকাফ করতেন। তারপর যে বছরে তিনি মারা যান, সে বছরে বিশ দিন ই‘তিকাফ করেছিলেন।",
+    "ar": "كان النبي صلى الله عليه وسلم يعتكف في كل رمضان عشرة أيام، فلما كان العام الذي قبض فيه اعتكف عشرين يوما"
+   },
+   "arabic": "عن أبي هريرة رضي الله عنه قال: كان النبي صلى الله عليه وسلم يعتكف في كل رمضان عشرة أيام، فلما كان العام الذي قُبِضَ فيه اعتكف عشرين يوماً.",
+   "text": {
+    "en": "Abu Hurayrah (may Allah be pleased with him) reported: The Prophet (may Allah's peace and blessings be upon him) used to observe I‘tikāf during each Ramadan for ten days. The year in which he died, he observed I‘tikāf for twenty days.",
+    "bn": "আবূ হুরায়রা রাদিয়াল্লাহু আনহু থেকে বর্ণিত, তিনি বলেন, ‘নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম প্রত্যেক রমযান মাসের (শেষ) দশদিন ই‘তিকাফ করতেন। তারপর যে বছরে তিনি মারা যান, সে বছরে বিশ দিন ই‘তিকাফ করেছিলেন।’"
+   },
+   "grade": {
+    "en": "Authentic hadith",
+    "bn": "সহীহ",
+    "ar": "صحيح"
+   },
+   "references": [
+    {
+     "label": {
+      "en": "HadeethEnc 2754: Narrated by Bukhari (Authentic hadith)",
+      "bn": "HadeethEnc 2754: এটি বুখারী বর্ণনা করেছেন। (সহীহ)",
+      "ar": "HadeethEnc 2754: رواه البخاري (صحيح)"
+     },
+     "url": "https://hadeethenc.com/en/browse/hadith/2754"
+    }
+   ],
+   "reviewStatus": "approved",
+   "reviewer": "Owner decision 2026-12-12: published on the cited references, no scholar review",
+   "contentVersion": 1
+  }
+ ]
+}

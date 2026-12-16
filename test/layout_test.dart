@@ -2,7 +2,12 @@
 // Flutter fails a test by itself when a layout overflows.
 import 'package:amarislam/app/coming_soon_screen.dart';
 import 'package:amarislam/app/shell_screen.dart';
+import 'package:amarislam/features/calendar/calendar_screen.dart';
 import 'package:amarislam/features/explore/explore_screen.dart';
+import 'package:amarislam/features/prayer/prayer_screen.dart';
+import 'package:amarislam/features/prayer/prayer_settings_screen.dart';
+import 'package:amarislam/features/prayer/timetable_screen.dart';
+import 'package:amarislam/features/ramadan/ramadan_screen.dart';
 import 'package:amarislam/features/hadith/hadith_controller.dart';
 import 'package:amarislam/features/hadith/hadith_detail_screen.dart';
 import 'package:amarislam/features/hadith/hadith_list_screen.dart';
@@ -69,6 +74,11 @@ final Map<String, Widget Function()> _screens = {
   'settings': () => const SettingsScreen(),
   'tasbih': () => const TasbihScreen(),
   'qibla': () => const QiblaScreen(),
+  'prayer': () => const PrayerScreen(),
+  'prayer settings': () => const PrayerSettingsScreen(),
+  'timetable': () => const TimetableScreen(),
+  'calendar': () => const CalendarScreen(),
+  'ramadan': () => const RamadanScreen(),
   'hadith': () => const HadithScreen(),
   'hadith list': () => _withHadith(
     () => const HadithListScreen(categoryId: 'iman', title: 'ঈমান ও বিশ্বাস'),

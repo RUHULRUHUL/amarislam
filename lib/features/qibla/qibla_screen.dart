@@ -4,6 +4,7 @@ import 'package:amarislam/core/widgets/state_views.dart';
 import 'package:amarislam/localization/locale_controller.dart';
 import 'package:amarislam/theme/app_theme.dart';
 import 'package:get/get.dart';
+import 'package:amarislam/features/prayer/location_card.dart';
 import 'package:amarislam/features/qibla/qibla_controller.dart';
 
 class QiblaScreen extends StatefulWidget {
@@ -13,25 +14,8 @@ class QiblaScreen extends StatefulWidget {
   State<QiblaScreen> createState() => _QiblaScreenState();
 }
 
-class _QiblaScreenState extends State<QiblaScreen>
-    with SingleTickerProviderStateMixin {
+class _QiblaScreenState extends State<QiblaScreen> {
   final QiblaController controller = Get.put(QiblaController());
-  late AnimationController _animationController;
-
-  @override
-  void initState() {
-    super.initState();
-    _animationController = AnimationController(
-      vsync: this,
-      duration: const Duration(milliseconds: 500),
-    );
-  }
-
-  @override
-  void dispose() {
-    _animationController.dispose();
-    super.dispose();
-  }
 
   @override
   Widget build(BuildContext context) {
@@ -39,38 +23,107 @@ class _QiblaScreenState extends State<QiblaScreen>
       appBar: AppBar(title: Text('qibla_finder'.tr)),
       body: Obx(() {
         if (controller.isLoading.value) return const LoadingView();
-
-        if (controller.locationError.isNotEmpty) {
-          return ErrorStateView(
-            message: controller.locationError.value.tr,
-            onRetry: controller.checkPermissionsAndFetchLocation,
-          );
-        }
-
         return SafeArea(
-          child: SingleChildScrollView(
+          child: ListView(
             padding: const EdgeInsets.symmetric(vertical: 20),
-            child: Column(
-              children: [
-                _buildInfoCards(),
-                const SizedBox(height: 30),
-                // A compass is physical: it is never mirrored.
-                Directionality(
-                  textDirection: TextDirection.ltr,
-                  child: FittedBox(
-                    fit: BoxFit.scaleDown,
-                    child: _buildCompassView(),
-                  ),
+            children: [
+              _buildInfoCards(),
+              const SizedBox(height: 16),
+              _buildStatus(),
+              const SizedBox(height: 16),
+              // A compass is physical: it is never mirrored.
+              Directionality(
+                textDirection: TextDirection.ltr,
+                child: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  child: _buildCompassView(),
                 ),
-                const SizedBox(height: 30),
-                _buildLocationDetailCard(),
-              ],
-            ),
+              ),
+              const SizedBox(height: 16),
+              const Padding(
+                padding: EdgeInsets.symmetric(horizontal: 20),
+                child: LocationCard(),
+              ),
+              const SizedBox(height: 8),
+              _buildHelp(),
+            ],
           ),
         );
       }),
     );
   }
+
+  /// Aligned, turn left or right, calibrate, or no compass at all.
+  Widget _buildStatus() {
+    final colors = context.colors;
+    final bearing = l10n.number(controller.bearing.toStringAsFixed(0));
+    final turn = controller.turn;
+    final String message;
+    if (controller.noSensor.value) {
+      message = 'qibla_no_sensor'.trParams({'degrees': bearing});
+    } else if (turn == null) {
+      message = 'qibla_waiting'.tr;
+    } else if (controller.aligned) {
+      message = 'qibla_aligned'.tr;
+    } else {
+      message = (turn > 0 ? 'qibla_turn_right' : 'qibla_turn_left').trParams({
+        'degrees': l10n.number(turn.abs().round()),
+      });
+    }
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 20),
+      child: Column(
+        children: [
+          Text(
+            message,
+            textAlign: TextAlign.center,
+            style: TextStyle(
+              fontSize: 18,
+              fontWeight: FontWeight.bold,
+              color: controller.aligned ? colors.primary : colors.onSurface,
+            ),
+          ),
+          if (controller.inaccurate.value)
+            Padding(
+              padding: const EdgeInsets.only(top: 8),
+              child: Text(
+                'qibla_inaccurate'.tr,
+                textAlign: TextAlign.center,
+                style: TextStyle(color: colors.error),
+              ),
+            ),
+        ],
+      ),
+    );
+  }
+
+  Widget _buildHelp() => Padding(
+    padding: const EdgeInsets.symmetric(horizontal: 20),
+    child: Column(
+      children: [
+        Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            _HelperItem(icon: Icons.vibration, text: 'level_device'.tr),
+            _HelperItem(
+              icon: Icons.wifi_tethering_rounded,
+              text: 'calibrate'.tr,
+            ),
+            _HelperItem(icon: Icons.info_outline_rounded, text: 'accuracy'.tr),
+          ],
+        ),
+        const SizedBox(height: 12),
+        Text(
+          'qibla_interference'.tr,
+          textAlign: TextAlign.center,
+          style: TextStyle(
+            fontSize: 12,
+            color: context.colors.onSurfaceVariant,
+          ),
+        ),
+      ],
+    ),
+  );
 
   Widget _buildInfoCards() {
     return Padding(
@@ -80,17 +133,14 @@ class _QiblaScreenState extends State<QiblaScreen>
           _buildInfoItem(
             icon: Icons.explore_rounded,
             label: 'qibla_angle'.tr,
-            value:
-                '${l10n.number(controller.qiblaAngle.value.toStringAsFixed(1))}°',
+            value: '${l10n.number(controller.bearing.toStringAsFixed(1))}°',
           ),
           const SizedBox(width: 15),
           _buildInfoItem(
             icon: Icons.straighten_rounded,
             label: 'distance'.tr,
             value: 'km'.trParams({
-              'value': l10n.number(
-                controller.distanceToKaaba.value.toStringAsFixed(0),
-              ),
+              'value': l10n.number(controller.distanceKm.toStringAsFixed(0)),
             }),
           ),
         ],
@@ -136,13 +186,9 @@ class _QiblaScreenState extends State<QiblaScreen>
   }
 
   Widget _buildCompassView() {
-    double? heading = controller.direction.value;
-    if (heading == null) return const SizedBox();
-
-    double qiblaDirection = controller.qiblaAngle.value;
-    // Calculate rotation: (Heading - Qibla) or vice-versa depending on how you want to rotate
-    // Usually we rotate the compass disc based on heading, and the needle points to Qibla relative to the disc.
-    // Or rotate a single container.
+    // Without a sensor the dial stays north-up and shows the bearing.
+    final heading = controller.heading.value ?? 0;
+    final qiblaDirection = controller.bearing;
 
     final colors = context.colors;
     final cardinal = TextStyle(
@@ -159,7 +205,9 @@ class _QiblaScreenState extends State<QiblaScreen>
           height: 300,
           decoration: BoxDecoration(
             shape: BoxShape.circle,
-            color: colors.surfaceContainer,
+            color: controller.aligned
+                ? colors.primaryContainer
+                : colors.surfaceContainer,
             boxShadow: [
               BoxShadow(
                 color: colors.primary.withValues(alpha: 0.1),
@@ -278,75 +326,6 @@ class _QiblaScreenState extends State<QiblaScreen>
           ),
         ),
       ],
-    );
-  }
-
-  Widget _buildLocationDetailCard() {
-    final position = controller.currentPosition.value;
-    return Card(
-      margin: const EdgeInsets.symmetric(horizontal: 20),
-      child: Padding(
-        padding: const EdgeInsets.all(20),
-        child: Column(
-          children: [
-            Row(
-              children: [
-                CircleAvatar(
-                  backgroundColor: context.colors.primaryContainer,
-                  child: Icon(
-                    Icons.my_location_rounded,
-                    color: context.colors.onPrimaryContainer,
-                  ),
-                ),
-                const SizedBox(width: 15),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        'current_location'.tr,
-                        style: const TextStyle(
-                          fontWeight: FontWeight.bold,
-                          fontSize: 16,
-                        ),
-                      ),
-                      if (position != null)
-                        Text(
-                          'lat_lng'.trParams({
-                            'lat': l10n.number(
-                              position.latitude.toStringAsFixed(4),
-                            ),
-                            'lng': l10n.number(
-                              position.longitude.toStringAsFixed(4),
-                            ),
-                          }),
-                          style: TextStyle(
-                            color: context.colors.onSurfaceVariant,
-                            fontSize: 13,
-                          ),
-                        ),
-                    ],
-                  ),
-                ),
-              ],
-            ),
-            const Divider(height: 30),
-            Row(
-              children: [
-                _HelperItem(icon: Icons.vibration, text: 'level_device'.tr),
-                _HelperItem(
-                  icon: Icons.wifi_tethering_rounded,
-                  text: 'calibrate'.tr,
-                ),
-                _HelperItem(
-                  icon: Icons.info_outline_rounded,
-                  text: 'accuracy'.tr,
-                ),
-              ],
-            ),
-          ],
-        ),
-      ),
     );
   }
 }

@@ -10,6 +10,17 @@ class MoreScreen extends StatelessWidget {
     appBar: AppBar(title: Text('tab_more'.tr)),
     body: ListView(
       children: [
+        for (final (key, icon, route) in const [
+          ('prayer_times', Icons.access_time_rounded, Routes.prayer),
+          ('cat_calendar', Icons.calendar_month_rounded, Routes.calendar),
+          ('cat_ramadan', Icons.dark_mode_rounded, Routes.ramadan),
+        ])
+          ListTile(
+            leading: Icon(icon),
+            title: Text(key.tr),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => Get.toNamed(route),
+          ),
         ListTile(
           leading: const Icon(Icons.explore_rounded),
           title: Text('cat_qibla'.tr),

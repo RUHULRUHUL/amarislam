@@ -22,7 +22,7 @@ Newest entry goes at the top of the log. Read this file before starting any work
 | 2 | Localization, theme, settings shell (Gate G2) | Built and tested on phone 2026-12-11. Open: emulator run, CI, privacy policy URL |
 | 3 | Quran reader and audio | Built and tested on phone 2026-12-11. Open: emulator run, CI result, phone-call interruption and headphone unplug |
 | 4 | Local learning content | **Done** (owner decision 2026-12-12): Duas, Kalimas, 99 Names, Salah, Wudu, Ghusl, Hajj and Umrah, Manners, Daily Quotes, Zikir. Stories and food skipped by the owner. Published on cited references without scholar review (see log). Open: emulator run, CI result |
-| 5 | Prayer times, Qibla, Hijri, Ramadan | Not started |
+| 5 | Prayer times, Qibla, Hijri, Ramadan | Built and tested on phone 2026-12-16. Open: official timetable check, emulator run, CI, location matrix by hand |
 | 6 | Tools and learning games | Not started |
 | 7 | Firebase project and security | Not started |
 | 8 | Cache and sync engine | Not started |
@@ -58,6 +58,23 @@ Newest entry goes at the top of the log. Read this file before starting any work
 - (open) `cached_network_image`, `flutter_svg` and `shimmer` look unused in `pubspec.yaml`.
 
 ## Log
+
+### 2026-12-16 — Phase 5: prayer times, Qibla, Hijri calendar, Ramadan (started by owner)
+- Prayer times: screen, countdown, sunrise, monthly timetable, 12 methods, Hanafi/standard Asr, ±30 min per prayer, device location or one of 86 cities (own time zone), Dhaka until one is chosen. Permission is asked from a button, or on opening Qibla. `PrayerSchedule` is ready for Phase 10 reminders. Home uses it.
+- D3 (default method): automatic by region (see below); Bangladesh stays Karachi with Hanafi Asr. Owner has not named an official local timetable.
+- High latitudes use the angle-based rule (Umm al-Qura and Qatar keep the library rule).
+- Qibla: city fallback, smoothing, aligned and turn left/right, low-accuracy and no-compass states, magnetic declination from Android.
+- Hijri calendar: Umm al-Qura with ±2 day correction, month grid, 8 yearly dates with sources. The short event texts were written for this app and have no scholar review.
+- Ramadan: Sehri/Iftar (labelled estimates), month timetable, fasted/missed/voluntary with notes, daily checklist, 13 reading items (Quran and HadeethEnc), approved on the Phase 4 owner decision. One report skipped (no Bangla).
+- Owner question, not decided: update Hijri dates from Bangladesh's moon sighting announcements once Firebase exists (Phase 7 onwards).
+- Not included: a Ramadan dua page (Iftar, Laylat al-Qadr duas); notifications (Phase 10).
+- Fixed: the Home test clock mixed time zones and showed the wrong next prayer; six Home screenshots updated.
+- New packages: `timezone`, `hijri`. Branch `phase-5-prayer-calendar`, committed and pushed on the owner's request.
+- Later fix: prayer times threw an error above about 66° latitude (GPS location). Beyond 65° the times for 65° are now used, with a note. Installed on the phone with the change below.
+- Automatic method (requested by owner): method and Asr rule follow the chosen city's time zone, or the phone's with the device location (`regional_method.dart`); a manual choice wins, "Automatic" restores it. Hanafi Asr for South Asia, standard elsewhere; unlisted regions use Muslim World League. The mapping is not checked against each country's official authority.
+- Per-city minute adjustments and all 64 districts (requested by owner): corrections are stored under the nearest listed city (within 100 km, else "elsewhere"); searchable city picker. District names and coordinates from nuhil/bangladesh-geocode (MIT). 366 tests pass; installed on the phone.
+- Checks: `dart format`, `flutter analyze` (0 issues), 363 tests pass; release installed, prayer settings shows automatic (Karachi) for Dinajpur. Prayer times agree with AlAdhan (6 cities, 4 dates) within 3 min, 5 min above 45° latitude; this is not an official timetable.
+- Phone (Infinix X6885, release build, Bangla): Home, prayer times, calendar, Ramadan and its reading list, Qibla. Screenshots in `docs/phase5/screenshots/`.
 
 ### 2026-12-12 — Phase 4 closed; content published without scholar review (owner decision)
 - The owner decided that Phase 4 is done and that scholar review is not needed as long as each page properly states its references.

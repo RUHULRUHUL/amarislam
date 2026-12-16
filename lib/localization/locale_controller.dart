@@ -53,6 +53,9 @@ class LocaleController extends GetxController {
   String longDate(DateTime t) =>
       Formatters.longDate(t, language.value, resolvedDigits);
 
+  String monthYear(DateTime t) =>
+      Formatters.monthYear(t, language.value, resolvedDigits);
+
   String countdown(Duration d) => Formatters.countdown(d, resolvedDigits);
 }
 

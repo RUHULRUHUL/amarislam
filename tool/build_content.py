@@ -2,6 +2,7 @@
 
     python -I -X utf8 tool/build_content.py <download folder> <repo root>
     python -I -X utf8 tool/build_content.py --publish <repo root>
+    python -I -X utf8 tool/build_content.py --ramadan <download folder> <repo root>
 
 The first form downloads (only what the folder does not already hold) and
 writes `content/`, every item marked "pending". Review decisions already in
@@ -422,6 +423,73 @@ def guide(downloads, surahs, spec):
     return items
 
 
+# ---------------------------------------------------------------- Ramadan
+
+# id, titles
+RAMADAN_CATEGORIES = [
+    ('quran', 'From the Quran', 'কুরআন থেকে', 'من القرآن'),
+    ('deeds', 'Fasting and deeds', 'রোজা ও আমল', 'الصيام والأعمال'),
+    ('last_ten', 'Last ten nights and Laylat al-Qadr', 'শেষ দশ রাত ও লাইলাতুল কদর', 'العشر الأواخر وليلة القدر'),
+]
+RAMADAN_HADITH = {
+    'deeds': ['4196', '4498', '4438', '6185', '6271', '6179', '4525'],
+    'last_ten': ['4540', '4202', '3755', '4944', '2754'],
+}
+RAMADAN_QURAN = [
+    (2, 183, 185, 'The command to fast', 'রোজার বিধান', 'فرض الصيام'),
+    (97, 1, 5, 'Laylat al-Qadr', 'লাইলাতুল কদর', 'ليلة القدر'),
+]
+
+
+def ramadan(downloads, surahs):
+    for surah, first, last, en, bn, ar in RAMADAN_QURAN:
+        yield item(
+            f'ramadan-quran-{surah}-{first}', 'quran', 'quran', title(en, bn, ar),
+            quran={'surah': surah, 'from': first, 'to': last},
+            references=[reference(downloads, surahs, f'q:{surah}:{first}')[0]],
+        )
+    for category, keys in RAMADAN_HADITH.items():
+        for key in keys:
+            try:
+                one = {l: hadith(downloads, key, l) for l in ('en', 'bn', 'ar')}
+            except urllib.error.HTTPError as e:
+                if e.code != 404:
+                    raise
+                print('skipped, no translation', key)
+                continue
+            grade_ar = clean(one['en']['grade_ar'])
+            assert 'صحيح' in grade_ar or 'حسن' in grade_ar, f'weak hadith {key}: {grade_ar}'
+            yield item(
+                f'ramadan-{key}', category, 'hadeethenc',
+                title(clean(one['en']['title']), clean(one['bn']['title']), clean(one['ar']['title'])),
+                arabic=clean(one['en']['hadeeth_ar']),
+                text={l: clean(one[l]['hadeeth']) for l in ('en', 'bn')},
+                grade=title(clean(one['en']['grade']), clean(one['bn']['grade']), grade_ar),
+                references=[reference(downloads, surahs, f'h:{key}')[0]],
+            )
+
+
+def build_ramadan(downloads, repo):
+    """Only the Ramadan module, so the others need no downloads."""
+    downloads.mkdir(parents=True, exist_ok=True)
+    surahs = json.loads((repo / 'assets/json/surahs.json').read_text(encoding='utf-8'))
+    today = date.today().isoformat()
+    path = repo / 'content' / 'ramadan.json'
+    data = {
+        'categories': [{'id': c, 'title': title(*t)} for c, *t in RAMADAN_CATEGORIES],
+        'sources': {
+            'quran': {'name': 'Tanzil.net and QuranEnc.com', 'url': 'https://quranenc.com', 'license': 'See Quran sources'},
+            'hadeethenc': {
+                'name': 'HadeethEnc.com', 'url': 'https://hadeethenc.com',
+                'license': 'Republished unchanged, source named', 'retrieved': today,
+            },
+        },
+        'items': keep_reviews(list(ramadan(downloads, surahs)), path),
+    }
+    dump(path, {'module': 'ramadan', 'schema': 1, **data})
+    print('ramadan', len(data['items']), 'items')
+
+
 # ---------------------------------------------------------------- output
 
 def keep_reviews(new_items, path):
@@ -526,9 +594,12 @@ def build(downloads, repo):
 
 
 if __name__ == '__main__':
-    if len(sys.argv) != 3:
-        sys.exit(__doc__)
-    if sys.argv[1] == '--publish':
-        publish(Path(sys.argv[2]))
+    args = sys.argv[1:]
+    if len(args) == 3 and args[0] == '--ramadan':
+        build_ramadan(Path(args[1]), Path(args[2]))
+    elif len(args) == 2 and args[0] == '--publish':
+        publish(Path(args[1]))
+    elif len(args) == 2:
+        build(Path(args[0]), Path(args[1]))
     else:
-        build(Path(sys.argv[1]), Path(sys.argv[2]))
+        sys.exit(__doc__)

@@ -26,6 +26,13 @@ class Preferences {
   static const _audioCacheMb = 'audioCacheMb';
   static const _playbackSpeed = 'playbackSpeed';
 
+  static const _prayerPlace = 'prayerPlace';
+  static const _prayerMethod = 'prayerMethod';
+  static const _hanafiAsr = 'hanafiAsr';
+  static const _prayerAdjustments = 'cityAdjustments';
+  static const _hijriOffset = 'hijriOffset';
+
+  static const maxHijriOffset = 2;
   static const minScale = 0.85;
   static const maxScale = 1.6;
   static const minLineSpacing = 1.4;
@@ -119,4 +126,45 @@ class Preferences {
 
   bool get onboardingDone => _bool(_onboarded, false);
   Future<void> setOnboardingDone() => box.put(_onboarded, true);
+
+  /// Saved location for prayer times and Qibla; null until one is chosen.
+  Map<String, dynamic>? get prayerPlace {
+    final stored = box.get(_prayerPlace);
+    return stored is Map ? stored.cast<String, dynamic>() : null;
+  }
+
+  Future<void> setPrayerPlace(Map<String, dynamic> v) =>
+      box.put(_prayerPlace, v);
+
+  /// Null follows the region, for the method and for the Asr rule.
+  String? get prayerMethod => box.get(_prayerMethod) as String?;
+  Future<void> setPrayerMethod(String v) => box.put(_prayerMethod, v);
+
+  bool? get hanafiAsr => box.get(_hanafiAsr) as bool?;
+  Future<void> setHanafiAsr(bool v) => box.put(_hanafiAsr, v);
+
+  Future<void> clearPrayerConvention() =>
+      box.deleteAll([_prayerMethod, _hanafiAsr]);
+
+  /// Minute corrections, kept separately for each city.
+  Map<String, Map<String, int>> get prayerAdjustments {
+    final stored = box.get(_prayerAdjustments);
+    if (stored is! Map) return {};
+    return {
+      for (final e in stored.entries)
+        if (e.value is Map)
+          e.key as String: (e.value as Map).cast<String, int>(),
+    };
+  }
+
+  Future<void> setPrayerAdjustments(Map<String, Map<String, int>> v) =>
+      box.put(_prayerAdjustments, v);
+
+  /// Days added to the calculated Hijri date to match the local moon sighting.
+  int get hijriOffset {
+    final stored = box.get(_hijriOffset);
+    return stored is int ? stored.clamp(-maxHijriOffset, maxHijriOffset) : 0;
+  }
+
+  Future<void> setHijriOffset(int v) => box.put(_hijriOffset, v);
 }

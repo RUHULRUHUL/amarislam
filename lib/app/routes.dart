@@ -1,14 +1,19 @@
 import 'package:amarislam/app/coming_soon_screen.dart';
 import 'package:amarislam/app/route_screens.dart';
 import 'package:amarislam/app/shell_screen.dart';
+import 'package:amarislam/features/calendar/calendar_screen.dart';
 import 'package:amarislam/features/hadith/hadith_controller.dart';
 import 'package:amarislam/features/hadith/hadith_screen.dart';
 import 'package:amarislam/features/onboarding/onboarding_screen.dart';
 import 'package:amarislam/features/profile/enter_name_screen.dart';
+import 'package:amarislam/features/prayer/prayer_screen.dart';
+import 'package:amarislam/features/prayer/prayer_settings_screen.dart';
+import 'package:amarislam/features/prayer/timetable_screen.dart';
 import 'package:amarislam/features/profile/profile_screen.dart';
 import 'package:amarislam/features/qibla/qibla_screen.dart';
 import 'package:amarislam/features/quran/quran_screen.dart';
 import 'package:amarislam/features/quran/quran_search_screen.dart';
+import 'package:amarislam/features/ramadan/ramadan_screen.dart';
 import 'package:amarislam/features/settings/settings_screen.dart';
 import 'package:amarislam/features/splash/splash_screen.dart';
 import 'package:amarislam/features/tasbih/tasbih_screen.dart';
@@ -32,6 +37,11 @@ class Routes {
   static const String notFound = '/coming-soon';
 
   static const String quranSearch = '/quran-search';
+  static const String prayer = '/prayer';
+  static const String prayerSettings = '/prayer/settings';
+  static const String timetable = '/prayer/timetable';
+  static const String calendar = '/calendar';
+  static const String ramadan = '/ramadan';
   static const String content = '/content/:module';
   static const String contentItem = '/content/:module/:item';
 
@@ -58,6 +68,11 @@ class Routes {
     GetPage(name: tasbihScreen, page: () => const TasbihScreen()),
     GetPage(name: hadithScreen, page: () => const HadithScreen()),
     GetPage(name: quranScreen, page: () => const QuranScreen()),
+    GetPage(name: prayer, page: () => const PrayerScreen()),
+    GetPage(name: prayerSettings, page: () => const PrayerSettingsScreen()),
+    GetPage(name: timetable, page: () => const TimetableScreen()),
+    GetPage(name: calendar, page: () => const CalendarScreen()),
+    GetPage(name: ramadan, page: () => const RamadanScreen()),
     GetPage(name: surah, page: () => const SurahRouteScreen()),
     GetPage(name: content, page: () => const ContentRouteScreen()),
     GetPage(name: contentItem, page: () => const ContentRouteScreen()),

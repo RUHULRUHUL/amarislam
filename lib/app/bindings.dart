@@ -8,6 +8,8 @@ import 'package:amarislam/features/quran/quran_repository.dart';
 import 'package:amarislam/features/quran/reading_store.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:amarislam/features/home/home_controller.dart';
+import 'package:amarislam/features/prayer/prayer_controller.dart';
+import 'package:amarislam/features/ramadan/fasting_store.dart';
 import 'package:amarislam/features/profile/profile_controller.dart';
 import 'package:amarislam/features/quran/quran_controller.dart';
 import 'package:amarislam/features/settings/settings_controller.dart';
@@ -37,6 +39,8 @@ class DependencyInjection extends Bindings {
       ),
     );
     registerContent(favourites: ContentFavourites(hive.miscBox));
+    Get.put(PrayerController(hive.preferences), permanent: true);
+    Get.put(FastingStore(hive.progressBox), permanent: true);
     // fenix: recreate after GetX disposes them along with a route.
     Get.lazyPut(() => HomeController(), fenix: true);
     Get.lazyPut(() => QuranController(), fenix: true);
