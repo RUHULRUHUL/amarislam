@@ -43,3 +43,15 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Firebase (Phase 7)
+firebase_rules_test/node_modules/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+firebase-export-*/
+.firebase/
+# Never commit: client config is shipped per build; service-account keys are secret.
+**/google-services.json
+**/serviceAccount*.json
+sa.json

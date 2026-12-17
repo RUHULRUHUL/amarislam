@@ -3,6 +3,8 @@ plugins {
     id("kotlin-android")
     // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
     id("dev.flutter.flutter-gradle-plugin")
+    // Firebase (Phase 7): picks the per-flavor google-services.json.
+    id("com.google.gms.google-services")
 }
 
 android {
@@ -24,7 +26,8 @@ android {
         applicationId = "com.bugbd.amarislam.amarislam"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
-        minSdk = flutter.minSdkVersion
+        // Firebase Auth/Firestore require API 23+.
+        minSdk = maxOf(23, flutter.minSdkVersion)
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
         versionName = flutter.versionName
@@ -34,14 +37,16 @@ android {
     // prod keeps the original applicationId.
     flavorDimensions += "env"
     productFlavors {
+        // dev and staging keep the base applicationId so they match the Firebase
+        // app registered under com.bugbd.amarislam.amarislam (both point at the
+        // staging project via src/<flavor>/google-services.json). Only the app
+        // label differs. prod keeps the base id for the production project.
         create("dev") {
             dimension = "env"
-            applicationIdSuffix = ".dev"
             manifestPlaceholders["appName"] = "amarislam dev"
         }
         create("staging") {
             dimension = "env"
-            applicationIdSuffix = ".staging"
             manifestPlaceholders["appName"] = "amarislam staging"
         }
         create("prod") {

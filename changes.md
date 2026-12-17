@@ -24,7 +24,7 @@ Newest entry goes at the top of the log. Read this file before starting any work
 | 4 | Local learning content | **Done** (owner decision 2026-12-12): Duas, Kalimas, 99 Names, Salah, Wudu, Ghusl, Hajj and Umrah, Manners, Daily Quotes, Zikir. Stories and food skipped by the owner. Published on cited references without scholar review (see log). Open: emulator run, CI result |
 | 5 | Prayer times, Qibla, Hijri, Ramadan | Built and tested on phone 2026-12-16. Open: official timetable check, emulator run, CI, location matrix by hand |
 | 6 | Tools and learning games | Done (incremental, owner narrowed scope). Module 1 Tasbih and Module 3 Arabic-letter game: built and tested on phone 2026-12-16. Module 2 Zakat: removed at owner's request |
-| 7 | Firebase project and security | Not started |
+| 7 | Firebase project and security | Projects created (amar-islam-staging / amar-islam-production), Android apps registered, Firebase integrated per flavor (builds verified), rules+indexes+14 tests+CI+deploy done. Open: create Firestore DBs in asia-south1, enable Auth, App Check, billing; add CI secret `GOOGLE_SERVICES_JSON_DEV_BASE64`; deploy rules |
 | 8 | Cache and sync engine | Not started |
 | 9 | Dynamic content and admin publishing | Not started |
 | 10 | Notifications (Gate G10) | Not started |
@@ -58,6 +58,26 @@ Newest entry goes at the top of the log. Read this file before starting any work
 - (open) `cached_network_image`, `flutter_svg` and `shimmer` look unused in `pubspec.yaml`.
 
 ## Log
+
+### 2026-12-18 — Phase 7: Firebase project and security — repo side (started by owner)
+- Owner decisions: D5 region **asia-south1 (Mumbai)**; D4 admin tooling = **documented console editing** (no web admin for v1.0); separate **staging** and **production** projects. Owner chose to build the repo side first; console steps still to do in their browser.
+- Added, all in version control: `firestore.rules`, `firestore.indexes.json`, `firebase.json`, `.firebaserc` (placeholder project IDs `amarislam-staging` / `amarislam-prod`).
+- Rules model: public clients read **published only** (draft/review/rejected/archived never returned); no unauthenticated create/update/delete; admin writes (active `admin_users` record) validated for audit envelope, legal status transitions and immutable `createdBy`/`createdAt`, server-stamped author/time; `admin_users` sealed from all clients (console/Admin SDK only); `user_progress` private to its owner; `app_meta` public-read/admin-write; default deny.
+- Rules test suite `firebase_rules_test/` (Node, `@firebase/rules-unit-testing` + Firebase Emulator Suite): **14 tests pass** — published read ok, draft read denied, public/non-admin write denied, admin create ok, create-as-archived denied, forged author denied, valid transition ok, invalid transition denied, immutable-field change denied, admin_users unreadable (anon + signed-in), app_meta read/write split, own-vs-other user_progress.
+- CI: new `firestore-rules` job in `.github/workflows/ci.yml` (runs the emulator suite). New `.github/workflows/firebase-deploy.yml` — staging auto on rules/index change to master, production by gated manual run (needs `production` GitHub Environment with required reviewer; service-account JSON in Actions secrets).
+- Secrets: `google-services.json`, service-account JSON and emulator debug logs gitignored; nothing privileged in the repo.
+- Owner guide `docs/phase7/firebase-setup.md`: console checklist, FlutterFire step (deferred until the console apps exist), secrets handling, the D4 editor procedure (audit fields + status transitions), how to run the tests.
+- Not done yet (needs owner's browser): create projects, add Android app, `google-services.json`, create Firestore in asia-south1, enable Auth/App Check, billing alerts; then `flutterfire configure` and verify init per flavor. No Flutter/Dart code changed, so the app build is unaffected.
+
+### 2026-12-18 — Phase 7: console projects + Firebase integration (owner did console, continued)
+- Owner created projects **amar-islam-staging** and **amar-islam-production**, registered an Android app in each under the same base package `com.bugbd.amarislam.amarislam` (debug SHA-1 added), and placed `google-services.json` for staging and production.
+- Because both projects use the base package name, integration uses the **native per-flavor google-services.json** (not a generated `firebase_options.dart`, which cannot target two projects). Files: `src/dev/` + `src/staging/` → staging project, `src/prod/` → production project (owner's prod file moved from `src/production/`; dev is a copy of staging's).
+- **applicationId change:** removed the `.dev` and `.staging` suffixes so each flavor's id matches its registered Firebase app. **prod is unchanged** (`com.bugbd.amarislam.amarislam`). Trade-off: dev/staging/prod no longer install side by side (told apart by app label only).
+- Gradle: Google Services plugin added in `android/settings.gradle.kts` and `android/app/build.gradle.kts`; `minSdk` raised to 23 (Firebase Auth/Firestore need 23+).
+- Dart: added `firebase_core`, `cloud_firestore`, `firebase_auth`; `FirebaseService.init()` (`lib/core/firebase_service.dart`) called in `main.dart` before Hive — best-effort, app still opens offline if Firebase is down.
+- CI: `google-services.json` stays gitignored; the dev build step now writes it from secret `GOOGLE_SERVICES_JSON_DEV_BASE64` (base64 of the staging dev file; owner must add this secret in GitHub).
+- Checks: `dart format` clean, `flutter analyze` 0 issues, **396 tests pass**. Built `assembleStagingDebug` and `assembleProdDebug`; generated resources confirm staging build → `project_id amar-islam-staging`, prod build → `project_id amar-islam-production` (distinct google_app_id each).
+- Still open: Firestore databases not yet created in the console (region asia-south1), Auth provider not enabled, App Check not set, billing alerts not set, rules not yet deployed; FlutterFire/`firebase_options.dart` intentionally not used. Not committed/pushed (owner commits when asked).
 
 ### 2026-12-16 — Phase 5: prayer times, Qibla, Hijri calendar, Ramadan (started by owner)
 - Prayer times: screen, countdown, sunrise, monthly timetable, 12 methods, Hanafi/standard Asr, ±30 min per prayer, device location or one of 86 cities (own time zone), Dhaka until one is chosen. Permission is asked from a button, or on opening Qibla. `PrayerSchedule` is ready for Phase 10 reminders. Home uses it.

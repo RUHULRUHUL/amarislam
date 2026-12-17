@@ -1,0 +1,16 @@
+{
+  "name": "amarislam-firestore-rules-test",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Firestore security-rules test suite for Amar Islam (Phase 7). Runs against the Firebase Emulator Suite only, never production.",
+  "scripts": {
+    "test": "firebase emulators:exec --only firestore --project amarislam-test --config ../firebase.json \"node --test\"",
+    "test:ci": "firebase-tools emulators:exec --only firestore --project amarislam-test --config ../firebase.json \"node --test\""
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^4.0.1",
+    "firebase": "^11.0.0",
+    "firebase-tools": "^13.29.1"
+  }
+}

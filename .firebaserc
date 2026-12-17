@@ -1,0 +1,7 @@
+{
+  "projects": {
+    "staging": "amar-islam-staging",
+    "production": "amar-islam-production",
+    "default": "amar-islam-staging"
+  }
+}

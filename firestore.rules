@@ -1,0 +1,155 @@
+rules_version = '2';
+
+// Amar Islam — Firestore security rules (Phase 7).
+//
+// Principles:
+//  - Public clients may read PUBLISHED content only. Draft / review / rejected /
+//    archived documents are never returned to an unauthenticated query.
+//  - No unauthenticated create, update or delete, anywhere.
+//  - Writes are allowed only for signed-in admins/editors (admin_users), and are
+//    validated: allowed fields and types, legal status transitions, immutable
+//    audit fields, and server-stamped timestamps/authors.
+//  - admin_users is never readable or writable by any client; it is managed only
+//    through the console / Admin SDK (decision D4: documented console editing).
+//  - user_progress is private to its owner.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ---- helpers -------------------------------------------------------
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    // An editor or admin: has an active admin_users record.
+    function isAdmin() {
+      return isSignedIn()
+        && exists(/databases/$(database)/documents/admin_users/$(request.auth.uid))
+        && get(/databases/$(database)/documents/admin_users/$(request.auth.uid)).data.active == true;
+    }
+
+    function statuses() {
+      return ['draft', 'review', 'rejected', 'archived', 'published'];
+    }
+
+    // Legal publication-status transitions (same status = a plain edit).
+    function validTransition(from, to) {
+      return from == to
+        || (from == 'draft'     && to == 'review')
+        || (from == 'review'    && to == 'published')
+        || (from == 'review'    && to == 'rejected')
+        || (from == 'rejected'  && to == 'draft')
+        || (from == 'published' && to == 'archived')
+        || (from == 'archived'  && to == 'draft');
+    }
+
+    // Audit envelope shared by every content document.
+    function hasAuditEnvelope(data) {
+      return data.status is string
+        && data.status in statuses()
+        && data.source is string
+        && data.contentVersion is int
+        && data.createdBy is string
+        && data.updatedBy is string
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    // Create: author and timestamps are server-stamped to the caller / now.
+    function validContentCreate() {
+      return isAdmin()
+        && hasAuditEnvelope(request.resource.data)
+        && request.resource.data.createdBy == request.auth.uid
+        && request.resource.data.updatedBy == request.auth.uid
+        && request.resource.data.createdAt == request.time
+        && request.resource.data.updatedAt == request.time
+        // A new document cannot be born archived.
+        && request.resource.data.status in ['draft', 'review', 'published'];
+    }
+
+    // Update: createdBy/createdAt are immutable; the status change must be legal.
+    function validContentUpdate() {
+      return isAdmin()
+        && hasAuditEnvelope(request.resource.data)
+        && request.resource.data.createdBy == resource.data.createdBy
+        && request.resource.data.createdAt == resource.data.createdAt
+        && request.resource.data.updatedBy == request.auth.uid
+        && request.resource.data.updatedAt == request.time
+        && validTransition(resource.data.status, request.resource.data.status);
+    }
+
+    // Public may read a document only when it is published.
+    function readableContent() {
+      return isAdmin() || resource.data.status == 'published';
+    }
+
+    // ---- public, versioned content ------------------------------------
+    // app_meta holds small version/metadata documents (e.g. content_versions).
+    // Publicly readable so clients can decide whether to sync (Phase 8).
+    match /app_meta/{docId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Content collections: public read of published only; admin validated write.
+    match /hadiths/{docId} {
+      allow read: if readableContent();
+      allow create: if validContentCreate();
+      allow update: if validContentUpdate();
+      allow delete: if isAdmin();
+    }
+
+    match /daily_content/{docId} {
+      allow read: if readableContent();
+      allow create: if validContentCreate();
+      allow update: if validContentUpdate();
+      allow delete: if isAdmin();
+    }
+
+    match /quizzes/{docId} {
+      allow read: if readableContent();
+      allow create: if validContentCreate();
+      allow update: if validContentUpdate();
+      allow delete: if isAdmin();
+    }
+
+    match /videos/{docId} {
+      allow read: if readableContent();
+      allow create: if validContentCreate();
+      allow update: if validContentUpdate();
+      allow delete: if isAdmin();
+    }
+
+    match /stories/{docId} {
+      allow read: if readableContent();
+      allow create: if validContentCreate();
+      allow update: if validContentUpdate();
+      allow delete: if isAdmin();
+    }
+
+    match /islamic_events/{docId} {
+      allow read: if readableContent();
+      allow create: if validContentCreate();
+      allow update: if validContentUpdate();
+      allow delete: if isAdmin();
+    }
+
+    // ---- private collections ------------------------------------------
+
+    // Admin roster: never reachable by any client. Managed via console / Admin SDK.
+    match /admin_users/{uid} {
+      allow read, write: if false;
+    }
+
+    // Each signed-in user owns their progress document.
+    match /user_progress/{uid} {
+      allow read, write: if isSignedIn() && request.auth.uid == uid;
+    }
+
+    // ---- default deny --------------------------------------------------
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

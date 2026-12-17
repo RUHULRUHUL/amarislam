@@ -2,6 +2,7 @@ import 'package:amarislam/app/app.dart';
 import 'package:amarislam/app/bindings.dart';
 import 'package:amarislam/core/app_log.dart';
 import 'package:amarislam/core/error_handler.dart';
+import 'package:amarislam/core/firebase_service.dart';
 import 'package:amarislam/storage/hive_helper.dart';
 import 'package:audio_session/audio_session.dart';
 import 'package:flutter/foundation.dart';
@@ -15,6 +16,7 @@ void main() async {
   installErrorHandlers();
   _registerLicenses();
   await _setUpAudio();
+  await FirebaseService.init();
   await HiveHelper().init();
   await initializeDateFormatting();
   DependencyInjection().dependencies();
