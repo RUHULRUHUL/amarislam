@@ -135,6 +135,25 @@ service cloud.firestore {
       allow delete: if isAdmin();
     }
 
+    // ---- removal list -------------------------------------------------
+    // Public clients cannot read an unpublished document, so they learn that
+    // one is gone from here. Only ids are exposed, never content.
+    // Document id: <module>_<docId>.
+    function validRemoval(id) {
+      return isAdmin()
+        && request.resource.data.keys().hasOnly(['module', 'docId', 'removedAt'])
+        && request.resource.data.module is string
+        && request.resource.data.docId is string
+        && id == request.resource.data.module + '_' + request.resource.data.docId
+        && request.resource.data.removedAt == request.time;
+    }
+
+    match /removals/{id} {
+      allow read: if true;
+      allow create, update: if validRemoval(id);
+      allow delete: if isAdmin();
+    }
+
     // ---- private collections ------------------------------------------
 
     // Admin roster: never reachable by any client. Managed via console / Admin SDK.

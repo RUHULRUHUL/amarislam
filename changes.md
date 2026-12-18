@@ -26,7 +26,7 @@ Newest entry goes at the top of the log. Read this file before starting any work
 | 6 | Tools and learning games | Done (incremental, owner narrowed scope). Module 1 Tasbih and Module 3 Arabic-letter game: built and tested on phone 2026-12-16. Module 2 Zakat: removed at owner's request |
 | 7 | Firebase project and security | **Backend done**: both projects created, apps registered, Firebase integrated per flavor, Firestore DBs in asia-south1, Email/Password Auth, rules+indexes deployed and verified live on staging (11 tests) and production (read-only checks). Open (later): GitHub Actions secrets+Environments (CI deploy), App Check, billing alerts |
 | 8 | Cache and sync engine | Built with unit tests (branch `phase-8-sync`, committed and pushed, not wired to Firestore). Open: tombstone delivery under the current rules, live wiring (Phase 9), device check of Firestore settings |
-| 9 | Dynamic content and admin publishing | Not started |
+| 9 | Dynamic content and admin publishing | In progress (branch `phase-9-content`). Part 1: removal list and Firestore sync connection, deployed and checked on staging only, committed and pushed. Open: the four content modules, seeded staging content |
 | 10 | Notifications (Gate G10) | Not started |
 | 11 | Home dashboard and integration | Not started |
 | 12 | Production QA and release (Gate G12) | Not started |
@@ -58,6 +58,20 @@ Newest entry goes at the top of the log. Read this file before starting any work
 - (open) `cached_network_image`, `flutter_svg` and `shimmer` look unused in `pubspec.yaml`.
 
 ## Log
+
+### 2026-12-19 — Phase 9: part 1 deployed to staging and tested (owner asked)
+- Owner decision: hadiths come from **HadeethEnc**.
+- Deployed rules and indexes to `amar-islam-staging` only. Five old indexes remain there (not in the file).
+- Live check with the app's query shapes (JavaScript client, not the Dart code): 6/6 passed (version read, paged first sync without the draft, empty removal query, delta after an edit, removal delta, archived document private). Sample documents and the version document removed afterwards.
+- Not tested: the Dart `FirestoreSyncSource` on a device. **Production not deployed.**
+
+### 2026-12-18 — Phase 9, part 1: removal list and Firestore sync connection (owner chose the removal list)
+- New public `removals` collection (`<module>_<docId>`: module, docId, removedAt). Public read, admin write, no content in it.
+- `FirestoreSyncSource` (server reads only) and `DeltaSyncBackend` (removals applied before documents). Not used by any screen yet.
+- Indexes now `status + updatedAt` per content collection, plus `removals (module, removedAt)`; the unused `status + contentVersion` ones are dropped from the file (they stay live until deleted in the console).
+- Publishing procedure updated in `docs/phase7/firebase-setup.md`. Console edits set `updatedAt` by hand, so a wrong time can make phones miss a change.
+- Rules test now takes the emulator address from the environment (port 8080 was taken on this PC).
+- Checks: `flutter analyze` 0 issues, 429 app tests, 18 rules tests. **Rules and indexes not deployed.** Not committed.
 
 ### 2026-12-18 — Phase 8, part 4: cache controls (approved by owner)
 - `SyncEngine.clearCache()` removes synced content and its sync state; bookmarks, progress and usage counters are kept. A sync running during a clear writes nothing back. No settings button yet (Phase 11).

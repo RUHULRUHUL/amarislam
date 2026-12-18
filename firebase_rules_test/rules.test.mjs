@@ -27,6 +27,13 @@ import {
   updateDoc,
   Timestamp,
   serverTimestamp,
+  collection,
+  getDocs,
+  query,
+  where,
+  orderBy,
+  documentId,
+  limit,
 } from 'firebase/firestore';
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -55,7 +62,7 @@ function publishedDoc(uid = ADMIN_UID, overrides = {}) {
 before(async () => {
   env = await initializeTestEnvironment({
     projectId: 'amarislam-test',
-    firestore: { rules, host: '127.0.0.1', port: 8080 },
+    firestore: { rules },
   });
 });
 
@@ -210,4 +217,58 @@ test('a user can read and write only their own user_progress', async () => {
 
   const otherDb = env.authenticatedContext('intruder').firestore();
   await assertFails(getDoc(doc(otherDb, 'user_progress', USER_UID)));
+});
+
+// The exact query shapes the app's sync uses.
+const publishedQuery = (db) =>
+  query(
+    collection(db, 'hadiths'),
+    where('status', '==', 'published'),
+    orderBy('updatedAt'),
+    orderBy(documentId()),
+    limit(25),
+  );
+const removalsQuery = (db) =>
+  query(
+    collection(db, 'removals'),
+    where('module', '==', 'hadiths'),
+    orderBy('removedAt'),
+    orderBy(documentId()),
+    limit(25),
+  );
+const removal = () => ({
+  module: 'hadiths',
+  docId: 'old-1',
+  removedAt: serverTimestamp(),
+});
+
+test('the public can run the sync queries', async () => {
+  const db = env.unauthenticatedContext().firestore();
+  const published = await assertSucceeds(getDocs(publishedQuery(db)));
+  assert.deepEqual(published.docs.map((d) => d.id), ['published-1']);
+  await assertSucceeds(getDocs(removalsQuery(db)));
+});
+
+test('a content query without the published filter is denied', async () => {
+  const db = env.unauthenticatedContext().firestore();
+  await assertFails(getDocs(collection(db, 'hadiths')));
+});
+
+test('only an admin can add to the removal list', async () => {
+  const pub = env.unauthenticatedContext().firestore();
+  await assertFails(setDoc(doc(pub, 'removals', 'hadiths_old-1'), removal()));
+  const user = env.authenticatedContext(USER_UID).firestore();
+  await assertFails(setDoc(doc(user, 'removals', 'hadiths_old-1'), removal()));
+  const admin = env.authenticatedContext(ADMIN_UID).firestore();
+  await assertSucceeds(
+    setDoc(doc(admin, 'removals', 'hadiths_old-1'), removal()),
+  );
+});
+
+test('a removal entry cannot carry content or a mismatched id', async () => {
+  const db = env.authenticatedContext(ADMIN_UID).firestore();
+  await assertFails(
+    setDoc(doc(db, 'removals', 'hadiths_old-1'), { ...removal(), title: 'x' }),
+  );
+  await assertFails(setDoc(doc(db, 'removals', 'other'), removal()));
 });

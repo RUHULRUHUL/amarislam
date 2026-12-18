@@ -132,8 +132,27 @@ must carry the audit envelope the rules expect:
 
 Rules enforce the legal `status` transitions and the immutable fields **for app
 clients**. In the console you have Admin rights and can override, so follow the
-transitions by hand to keep the data honest. Also update
-`app_meta/content_versions` when you publish, so apps know to re-sync.
+transitions by hand to keep the data honest.
+
+### Publishing and unpublishing (from Phase 9)
+
+The app downloads only documents whose `updatedAt` is newer than what it has, so
+`updatedAt` must be set to the current time on every publish or edit. A document
+without `updatedAt` is never downloaded.
+
+**Publish or update** a document:
+1. Save the document with `status` = `published` and `updatedAt` = now.
+2. **Then, last,** raise that module's number in `app_meta/content_versions`
+   (field named after the collection, for example `hadiths`) by 1.
+
+**Unpublish** (archive or delete) a document:
+1. Set its `status` to `archived` (or delete it).
+2. Add a document in `removals` with id `<collection>_<documentId>` and exactly
+   these fields: `module` (string, the collection), `docId` (string),
+   `removedAt` (timestamp, now). If it already exists, set `removedAt` to now.
+3. **Then, last,** raise the module's number by 1.
+
+Skipping step 2 leaves the old text on phones that already downloaded it.
 
 ## Running the rules tests locally
 
