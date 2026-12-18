@@ -272,3 +272,20 @@ test('a removal entry cannot carry content or a mismatched id', async () => {
   );
   await assertFails(setDoc(doc(db, 'removals', 'other'), removal()));
 });
+
+test('a hadith cannot be published without grade and references', async () => {
+  const db = env.authenticatedContext(ADMIN_UID).firestore();
+  const doc_ = (extra) => ({
+    ...publishedDoc(),
+    createdAt: serverTimestamp(),
+    updatedAt: serverTimestamp(),
+    ...extra,
+  });
+  await assertFails(setDoc(doc(db, 'hadiths', 'bare'), doc_({})));
+  await assertSucceeds(
+    setDoc(
+      doc(db, 'hadiths', 'full'),
+      doc_({ grade: { en: 'Sahih' }, references: [{ url: 'u' }] }),
+    ),
+  );
+});

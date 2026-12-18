@@ -355,6 +355,7 @@ const Map<String, String> bn = {
   'check_dua': 'দোয়া করেছি',
   'ramadan_reading': 'দোয়া, আমল ও শেষ দশ রাত',
   'module_ramadan': 'রমজান',
+  'module_hadiths': 'সূত্রসহ হাদিস (HadeethEnc)',
   'cat_ramadan_sub': 'সেহরি ও ইফতার',
   'polar_note':
       'এত উত্তর বা দক্ষিণে সূর্য সব দিন অস্ত যায় না, তাই ৬৫° অক্ষাংশের সময় দেখানো হচ্ছে। স্থানীয় মসজিদ কোন নিয়ম মানে জেনে নিন।',

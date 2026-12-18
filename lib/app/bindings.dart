@@ -1,6 +1,15 @@
 import 'dart:io';
 
 import 'package:amarislam/core/connectivity_service.dart';
+import 'package:amarislam/core/firebase_service.dart';
+import 'package:amarislam/data/sync/content_cache.dart';
+import 'package:amarislam/data/sync/delta_sync_backend.dart';
+import 'package:amarislam/data/sync/firestore_sync_source.dart';
+import 'package:amarislam/data/sync/sync_engine.dart';
+import 'package:amarislam/data/sync/sync_meta_store.dart';
+import 'package:amarislam/data/sync/sync_usage.dart';
+import 'package:amarislam/features/content/synced_hadiths.dart';
+import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:amarislam/features/content/content_repository.dart';
 import 'package:amarislam/features/quran/audio/audio_cache.dart';
 import 'package:amarislam/features/quran/audio/quran_audio.dart';
@@ -42,7 +51,25 @@ class DependencyInjection extends Bindings {
         ),
       ),
     );
-    registerContent(favourites: ContentFavourites(hive.miscBox));
+    final contentCache = ContentCache(hive.cacheBox);
+    registerContent(
+      favourites: ContentFavourites(hive.miscBox),
+      repository: ContentRepository(
+        synced: SyncedHadiths(
+          contentCache,
+          FirebaseService.ready
+              ? SyncEngine(
+                  backend: DeltaSyncBackend(
+                    FirestoreSyncSource(FirebaseFirestore.instance),
+                  ),
+                  meta: SyncMetaStore(hive.syncMetaBox),
+                  cache: contentCache,
+                  usage: SyncUsageStore(hive.syncMetaBox),
+                )
+              : null,
+        ),
+      ),
+    );
     Get.put(PrayerController(hive.preferences), permanent: true);
     Get.put(FastingStore(hive.progressBox), permanent: true);
     Get.put(TasbihStore(hive.progressBox), permanent: true);

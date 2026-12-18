@@ -4,6 +4,7 @@ import 'package:amarislam/localization/locale_controller.dart';
 import 'package:amarislam/theme/app_palette.dart';
 import 'package:amarislam/theme/app_theme.dart';
 import 'package:get/get.dart';
+import 'package:amarislam/app/routes.dart';
 import 'package:amarislam/features/hadith/hadith_controller.dart';
 import 'package:amarislam/features/hadith/hadith_list_screen.dart';
 import 'package:amarislam/features/hadith/hadith_detail_screen.dart';
@@ -38,6 +39,12 @@ class _HadithScreenState extends State<HadithScreen> {
                 _buildSearchResults()
               else ...[
                 _buildDailyHadithCard(),
+                ListTile(
+                  leading: const Icon(Icons.cloud_download_outlined),
+                  title: Text('module_hadiths'.tr),
+                  trailing: const Icon(Icons.chevron_right),
+                  onTap: () => Get.toNamed(Routes.contentPath('hadiths')),
+                ),
                 _buildSectionHeader('hadith_categories'.tr),
                 _buildDailyLifeCategoriesGrid(),
                 _buildSectionHeader('hadith_books'.tr),

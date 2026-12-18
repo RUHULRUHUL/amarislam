@@ -359,6 +359,7 @@ const Map<String, String> en = {
   'check_dua': 'Made dua',
   'ramadan_reading': 'Duas, deeds and the last ten nights',
   'module_ramadan': 'Ramadan',
+  'module_hadiths': 'Sourced hadiths (HadeethEnc)',
   'cat_ramadan_sub': 'Sehri and Iftar',
   'polar_note':
       'This far north or south the sun does not always set, so times for latitude 65° are used. Ask a local mosque what it follows.',

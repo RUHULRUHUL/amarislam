@@ -352,6 +352,7 @@ const Map<String, String> ar = {
   'check_dua': 'دعوت',
   'ramadan_reading': 'الأدعية والأعمال والعشر الأواخر',
   'module_ramadan': 'رمضان',
+  'module_hadiths': 'أحاديث موثقة (HadeethEnc)',
   'cat_ramadan_sub': 'السحور والإفطار',
   'polar_note':
       'في هذه المناطق القطبية لا تغرب الشمس دائماً، لذا تُستخدم مواقيت خط العرض 65°. اسأل المسجد المحلي عمّا يتبعه.',

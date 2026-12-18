@@ -92,11 +92,19 @@ service cloud.firestore {
       allow write: if isAdmin();
     }
 
+    // A hadith cannot be published without its grade and source.
+    function hadithComplete(data) {
+      return data.status != 'published'
+        || (data.get('grade', null) is map
+          && data.get('references', null) is list
+          && data.references.size() > 0);
+    }
+
     // Content collections: public read of published only; admin validated write.
     match /hadiths/{docId} {
       allow read: if readableContent();
-      allow create: if validContentCreate();
-      allow update: if validContentUpdate();
+      allow create: if validContentCreate() && hadithComplete(request.resource.data);
+      allow update: if validContentUpdate() && hadithComplete(request.resource.data);
       allow delete: if isAdmin();
     }
 

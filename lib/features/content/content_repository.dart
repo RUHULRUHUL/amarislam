@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import 'package:amarislam/features/content/synced_hadiths.dart';
 import 'package:amarislam/features/quran/quran_search.dart';
 import 'package:flutter/services.dart';
 import 'package:get/get.dart';
@@ -135,6 +136,7 @@ class ContentRepository {
   ContentRepository({
     Future<String> Function(String path)? load,
     bool? showPending,
+    this.synced,
   }) : _load = load ?? rootBundle.loadString,
        showPending = showPending ?? _testBuild;
 
@@ -158,9 +160,17 @@ class ContentRepository {
 
   final Future<String> Function(String path) _load;
   final bool showPending;
+
+  /// The `hadiths` module, which comes from the server instead of the bundle.
+  final SyncedHadiths? synced;
   final Map<String, ContentModule> _cache = {};
 
   Future<ContentModule> module(String id) async {
+    // Not kept in memory: a sync can change it.
+    if (id == SyncedHadiths.module) {
+      return synced?.read(showPending: showPending) ??
+          const ContentModule(categories: [], sources: {}, items: []);
+    }
     final cached = _cache[id];
     if (cached != null) return cached;
     final path = showPending ? 'content/$id.json' : 'assets/content/$id.json';

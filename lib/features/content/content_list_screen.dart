@@ -1,7 +1,9 @@
 import 'package:amarislam/app/routes.dart';
 import 'package:amarislam/core/app_log.dart';
 import 'package:amarislam/core/widgets/state_views.dart';
+import 'package:amarislam/data/sync/sync_engine.dart';
 import 'package:amarislam/features/content/content_repository.dart';
+import 'package:amarislam/features/content/synced_hadiths.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
@@ -20,11 +22,38 @@ class _ContentListScreenState extends State<ContentListScreen> {
 
   final _favourites = Get.find<ContentFavourites>();
   late Future<ContentModule> _module = _load();
+
+  /// Set while the server is being asked for new items.
+  bool _refreshing = false;
+  bool _refreshFailed = false;
   String _query = '';
   String? _filter;
 
   Future<ContentModule> _load() =>
       Get.find<ContentRepository>().module(widget.module);
+
+  @override
+  void initState() {
+    super.initState();
+    if (widget.module == SyncedHadiths.module) _refresh();
+  }
+
+  /// Shows what is cached and updates it in the background.
+  Future<void> _refresh({bool force = false}) async {
+    final synced = Get.find<ContentRepository>().synced;
+    if (synced == null) return;
+    setState(() {
+      _refreshing = true;
+      _refreshFailed = false;
+    });
+    final outcome = await synced.refresh(force: force);
+    if (!mounted) return;
+    setState(() {
+      _refreshing = false;
+      _refreshFailed = outcome == null || outcome is SyncFailed;
+      if (outcome is SyncUpdated) _module = _load();
+    });
+  }
 
   @override
   Widget build(BuildContext context) => Scaffold(
@@ -42,6 +71,13 @@ class _ContentListScreenState extends State<ContentListScreen> {
         }
         final module = snapshot.data;
         if (module == null) return const LoadingView();
+        if (module.items.isEmpty && widget.module == SyncedHadiths.module) {
+          if (_refreshing) return const LoadingView();
+          if (_refreshFailed) {
+            return ErrorStateView(onRetry: () => _refresh(force: true));
+          }
+          return EmptyView(message: 'no_hadith'.tr);
+        }
         if (module.items.isEmpty) {
           return EmptyView(message: 'content_awaiting_review'.tr);
         }

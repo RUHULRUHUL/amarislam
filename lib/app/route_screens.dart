@@ -3,6 +3,7 @@ import 'package:amarislam/core/widgets/state_views.dart';
 import 'package:amarislam/features/content/content_item_screen.dart';
 import 'package:amarislam/features/content/content_list_screen.dart';
 import 'package:amarislam/features/content/content_repository.dart';
+import 'package:amarislam/features/content/synced_hadiths.dart';
 import 'package:amarislam/features/hadith/hadith_controller.dart';
 import 'package:amarislam/features/hadith/hadith_list_screen.dart';
 import 'package:amarislam/features/quran/quran_controller.dart';
@@ -84,7 +85,8 @@ class _ContentRouteScreenState extends State<ContentRouteScreen> {
 
   @override
   Widget build(BuildContext context) {
-    if (!ContentRepository.modules.contains(module)) {
+    if (!ContentRepository.modules.contains(module) &&
+        module != SyncedHadiths.module) {
       return const ComingSoonScreen();
     }
     return item == null
