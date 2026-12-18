@@ -54,4 +54,6 @@ firebase-export-*/
 # Never commit: client config is shipped per build; service-account keys are secret.
 **/google-services.json
 **/serviceAccount*.json
+**/*firebase-adminsdk*.json
+**/*-adminsdk-*.json
 sa.json
