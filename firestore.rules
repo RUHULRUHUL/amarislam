@@ -122,10 +122,19 @@ service cloud.firestore {
       allow delete: if isAdmin();
     }
 
+    // A published question must be answerable and name its hadith.
+    function quizComplete(data) {
+      return data.status != 'published'
+        || (data.get('hadithId', null) is string
+          && data.get('question', null) is map
+          && data.get('choices', null) is map
+          && data.get('answer', null) is int);
+    }
+
     match /quizzes/{docId} {
       allow read: if readableContent();
-      allow create: if validContentCreate();
-      allow update: if validContentUpdate();
+      allow create: if validContentCreate() && quizComplete(request.resource.data);
+      allow update: if validContentUpdate() && quizComplete(request.resource.data);
       allow delete: if isAdmin();
     }
 

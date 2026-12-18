@@ -47,6 +47,12 @@ class LearnScreen extends StatelessWidget {
           trailing: const Icon(Icons.chevron_right),
           onTap: () => Get.toNamed(Routes.letters),
         ),
+        ListTile(
+          leading: const Icon(Icons.quiz_rounded),
+          title: Text('quiz_title'.tr),
+          trailing: const Icon(Icons.chevron_right),
+          onTap: () => Get.toNamed(Routes.quiz),
+        ),
       ],
     ),
   );

@@ -6,6 +6,7 @@ import 'package:amarislam/features/games/letters_screen.dart';
 import 'package:amarislam/features/games/letter_quiz_screen.dart';
 import 'package:amarislam/features/hadith/hadith_controller.dart';
 import 'package:amarislam/features/hadith/hadith_screen.dart';
+import 'package:amarislam/features/quiz/quiz_screen.dart';
 import 'package:amarislam/features/onboarding/onboarding_screen.dart';
 import 'package:amarislam/features/profile/enter_name_screen.dart';
 import 'package:amarislam/features/prayer/prayer_screen.dart';
@@ -46,6 +47,7 @@ class Routes {
   static const String letters = '/learn/letters';
   static const String lettersQuiz = '/learn/letters/quiz';
   static const String ramadan = '/ramadan';
+  static const String quiz = '/quiz';
   static const String content = '/content/:module';
   static const String contentItem = '/content/:module/:item';
 
@@ -79,6 +81,7 @@ class Routes {
     GetPage(name: letters, page: () => const LettersScreen()),
     GetPage(name: lettersQuiz, page: () => const LetterQuizScreen()),
     GetPage(name: ramadan, page: () => const RamadanScreen()),
+    GetPage(name: quiz, page: () => const QuizScreen()),
     GetPage(name: surah, page: () => const SurahRouteScreen()),
     GetPage(name: content, page: () => const ContentRouteScreen()),
     GetPage(name: contentItem, page: () => const ContentRouteScreen()),

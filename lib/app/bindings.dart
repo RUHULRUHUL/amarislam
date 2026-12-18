@@ -9,6 +9,7 @@ import 'package:amarislam/data/sync/sync_engine.dart';
 import 'package:amarislam/data/sync/sync_meta_store.dart';
 import 'package:amarislam/data/sync/sync_usage.dart';
 import 'package:amarislam/features/content/synced_hadiths.dart';
+import 'package:amarislam/features/quiz/quiz.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:amarislam/features/content/content_repository.dart';
 import 'package:amarislam/features/content/daily_hadith.dart';
@@ -53,19 +54,17 @@ class DependencyInjection extends Bindings {
       ),
     );
     final contentCache = ContentCache(hive.cacheBox);
-    final hadiths = SyncedHadiths(
-      contentCache,
-      FirebaseService.ready
-          ? SyncEngine(
-              backend: DeltaSyncBackend(
-                FirestoreSyncSource(FirebaseFirestore.instance),
-              ),
-              meta: SyncMetaStore(hive.syncMetaBox),
-              cache: contentCache,
-              usage: SyncUsageStore(hive.syncMetaBox),
-            )
-          : null,
-    );
+    final engine = FirebaseService.ready
+        ? SyncEngine(
+            backend: DeltaSyncBackend(
+              FirestoreSyncSource(FirebaseFirestore.instance),
+            ),
+            meta: SyncMetaStore(hive.syncMetaBox),
+            cache: contentCache,
+            usage: SyncUsageStore(hive.syncMetaBox),
+          )
+        : null;
+    final hadiths = SyncedHadiths(contentCache, engine);
     final content = ContentRepository(synced: hadiths);
     registerContent(
       favourites: ContentFavourites(hive.miscBox),
@@ -82,6 +81,19 @@ class DependencyInjection extends Bindings {
       ),
       permanent: true,
     );
+    Get.put(
+      QuizRepository(
+        contentCache,
+        engine,
+        showPending: content.showPending,
+        hadithIds: () => {
+          for (final i in hadiths.read(showPending: content.showPending).items)
+            i.id,
+        },
+      ),
+      permanent: true,
+    );
+    Get.put(QuizHistory(hive.progressBox), permanent: true);
     Get.put(PrayerController(hive.preferences), permanent: true);
     Get.put(FastingStore(hive.progressBox), permanent: true);
     Get.put(TasbihStore(hive.progressBox), permanent: true);

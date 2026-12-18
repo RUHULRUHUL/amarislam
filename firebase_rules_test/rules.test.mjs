@@ -319,3 +319,20 @@ test('a day cannot be published without a hadith id', async () => {
     setDoc(doc(db, 'daily_content', '20260103'), day({ hadithId: 'h-1' })),
   );
 });
+
+test('a question cannot be published without its parts', async () => {
+  const db = env.authenticatedContext(ADMIN_UID).firestore();
+  const q = (extra) => ({
+    ...publishedDoc(),
+    createdAt: serverTimestamp(),
+    updatedAt: serverTimestamp(),
+    ...extra,
+  });
+  await assertFails(setDoc(doc(db, 'quizzes', 'bare'), q({})));
+  await assertSucceeds(
+    setDoc(
+      doc(db, 'quizzes', 'full'),
+      q({ hadithId: 'h', question: {}, choices: {}, answer: 0 }),
+    ),
+  );
+});
