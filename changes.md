@@ -25,7 +25,7 @@ Newest entry goes at the top of the log. Read this file before starting any work
 | 5 | Prayer times, Qibla, Hijri, Ramadan | Built and tested on phone 2026-12-16. Open: official timetable check, emulator run, CI, location matrix by hand |
 | 6 | Tools and learning games | Done (incremental, owner narrowed scope). Module 1 Tasbih and Module 3 Arabic-letter game: built and tested on phone 2026-12-16. Module 2 Zakat: removed at owner's request |
 | 7 | Firebase project and security | **Backend done**: both projects created, apps registered, Firebase integrated per flavor, Firestore DBs in asia-south1, Email/Password Auth, rules+indexes deployed and verified live on staging (11 tests) and production (read-only checks). Open (later): GitHub Actions secrets+Environments (CI deploy), App Check, billing alerts |
-| 8 | Cache and sync engine | Not started |
+| 8 | Cache and sync engine | Built with unit tests (branch `phase-8-sync`, committed and pushed, not wired to Firestore). Open: tombstone delivery under the current rules, live wiring (Phase 9), device check of Firestore settings |
 | 9 | Dynamic content and admin publishing | Not started |
 | 10 | Notifications (Gate G10) | Not started |
 | 11 | Home dashboard and integration | Not started |
@@ -58,6 +58,20 @@ Newest entry goes at the top of the log. Read this file before starting any work
 - (open) `cached_network_image`, `flutter_svg` and `shimmer` look unused in `pubspec.yaml`.
 
 ## Log
+
+### 2026-12-18 — Phase 8, part 4: cache controls (approved by owner)
+- `SyncEngine.clearCache()` removes synced content and its sync state; bookmarks, progress and usage counters are kept. A sync running during a clear writes nothing back. No settings button yet (Phase 11).
+- Size limit 20 MB (default): other modules are dropped, least recently synced first, and download again when next synced.
+- Per-module counters for reads and approximate bytes (`SyncUsageStore`). The engine makes no writes, so the writes counter stays 0.
+- Firestore's own persistence is switched off in `FirebaseService` (Hive is the only content cache).
+- Checks: `flutter analyze` 0 issues, 427 tests pass. Not run on a device.
+
+### 2026-12-18 — Phase 8, parts 1-3: sync engine (approved by owner, incremental)
+- Owner decisions: build the engine with unit tests only (no live Firestore wiring, no visible change); approve part by part.
+- `lib/data/sync/`: per-module `SyncMeta` in `syncMetaBox`; `RequestCoordinator` (merges simultaneous calls); `BackoffPolicy`; `SyncBackend` contract; `ContentCache` in `cacheBox`; `SyncEngine` (check only when due, same version = no collection query, paginated delta, version advances only after every page is stored, tombstones, forced retry).
+- `deltaCursor` is the position after the last successful sync, not a resume point: pages are held until all arrive.
+- Open before live wiring: the rules let the public read `published` documents only, so the app cannot read an archived document to learn it was removed. Tombstones need another route (for example a public removal list), and the indexes need `updatedAt` for delta queries.
+- Checks: `flutter analyze` 0 issues, 423 tests pass. Not committed.
 
 ### 2026-12-18 — Phase 7: Firebase project and security — repo side (started by owner)
 - Owner decisions: D5 region **asia-south1 (Mumbai)**; D4 admin tooling = **documented console editing** (no web admin for v1.0); separate **staging** and **production** projects. Owner chose to build the repo side first; console steps still to do in their browser.

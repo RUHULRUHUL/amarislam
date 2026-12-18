@@ -1,4 +1,5 @@
 import 'package:amarislam/core/app_log.dart';
+import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_core/firebase_core.dart';
 
 /// Initialises Firebase for the running flavor.
@@ -15,6 +16,10 @@ class FirebaseService {
   static Future<void> init() async {
     try {
       await Firebase.initializeApp();
+      // Hive holds synced content, so Firestore must not cache a second copy.
+      FirebaseFirestore.instance.settings = const Settings(
+        persistenceEnabled: false,
+      );
       ready = true;
     } catch (e) {
       ready = false;
