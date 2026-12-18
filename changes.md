@@ -26,7 +26,7 @@ Newest entry goes at the top of the log. Read this file before starting any work
 | 6 | Tools and learning games | Done (incremental, owner narrowed scope). Module 1 Tasbih and Module 3 Arabic-letter game: built and tested on phone 2026-12-16. Module 2 Zakat: removed at owner's request |
 | 7 | Firebase project and security | **Backend done**: both projects created, apps registered, Firebase integrated per flavor, Firestore DBs in asia-south1, Email/Password Auth, rules+indexes deployed and verified live on staging (11 tests) and production (read-only checks). Open (later): GitHub Actions secrets+Environments (CI deploy), App Check, billing alerts |
 | 8 | Cache and sync engine | Built with unit tests (branch `phase-8-sync`, committed and pushed, not wired to Firestore). Open: tombstone delivery under the current rules, live wiring (Phase 9), device check of Firestore settings |
-| 9 | Dynamic content and admin publishing | In progress (branch `phase-9-content`). Part 1 (sync) and Part 2 (Hadith) on staging only. Open: review status of the new hadiths, Daily Hadith, Quiz, Videos, Stories/Events, production |
+| 9 | Dynamic content and admin publishing | In progress (branch `phase-9-content`). Part 1 (sync), Part 2 (Hadith) and Part 3 (Daily Hadith) on staging only. Open: review status of the new hadiths, Quiz, Videos, Stories/Events, production |
 | 10 | Notifications (Gate G10) | Not started |
 | 11 | Home dashboard and integration | Not started |
 | 12 | Production QA and release (Gate G12) | Not started |
@@ -58,6 +58,12 @@ Newest entry goes at the top of the log. Read this file before starting any work
 - (open) `cached_network_image`, `flutter_svg` and `shimmer` look unused in `pubspec.yaml`.
 
 ## Log
+
+### 2026-12-19 — Phase 9, part 3: Daily Hadith (owner asked)
+- `daily_content/{yyyyMMdd}` points to a published hadith by `hadithId`; read once a day. Without one, cached hadiths take turns (works offline). The older bundled card shows when no synced hadith may be shown (for example release builds, while items are pending).
+- Rules: a missing day reads as empty; drafts stay private; a day cannot be published without `hadithId`.
+- `firebase_rules_test/publish_daily.mjs` fills coming days on staging only. Manual step documented in `docs/phase7/firebase-setup.md`. No notification (Phase 10).
+- Checks: `flutter analyze` 0 issues, 435 app tests, 21 rules tests. Rules deployed to staging and 14 days (2026-12-19 to 2027-01-01) published there. Phone: the card showed the day's published hadith and opened it; no Flutter errors in logcat. Offline use not tried. Committed and pushed. **Production untouched.**
 
 ### 2026-12-19 — Phase 9, part 2: Hadith module on staging (owner asked)
 - `tool/build_hadiths.py` + `firebase_rules_test/publish_hadiths.mjs` (staging only, one batch with server timestamps). Published **28 HadeethEnc hadiths** (sahih/hasan, 5 topics) to staging; 1 skipped for lack of translation.

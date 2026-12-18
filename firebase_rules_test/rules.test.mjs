@@ -289,3 +289,33 @@ test('a hadith cannot be published without grade and references', async () => {
     ),
   );
 });
+
+test('the public can ask for a day, but not read its draft', async () => {
+  await env.withSecurityRulesDisabled(async (ctx) => {
+    const db = ctx.firestore();
+    await setDoc(
+      doc(db, 'daily_content', '20260102'),
+      publishedDoc(ADMIN_UID, { status: 'draft' }),
+    );
+  });
+  const db = env.unauthenticatedContext().firestore();
+  const missing = await assertSucceeds(
+    getDoc(doc(db, 'daily_content', '20260101')),
+  );
+  assert.equal(missing.exists(), false);
+  await assertFails(getDoc(doc(db, 'daily_content', '20260102')));
+});
+
+test('a day cannot be published without a hadith id', async () => {
+  const db = env.authenticatedContext(ADMIN_UID).firestore();
+  const day = (extra) => ({
+    ...publishedDoc(),
+    createdAt: serverTimestamp(),
+    updatedAt: serverTimestamp(),
+    ...extra,
+  });
+  await assertFails(setDoc(doc(db, 'daily_content', '20260103'), day({})));
+  await assertSucceeds(
+    setDoc(doc(db, 'daily_content', '20260103'), day({ hadithId: 'h-1' })),
+  );
+});

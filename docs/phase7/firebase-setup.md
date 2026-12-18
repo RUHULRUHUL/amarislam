@@ -154,6 +154,14 @@ without `updatedAt` is never downloaded.
 
 Skipping step 2 leaves the old text on phones that already downloaded it.
 
+### Today's hadith
+
+Add a document to `daily_content` whose id is the date as `yyyyMMdd`
+(for example `20261220`), with the audit fields above, `status` = `published`
+and `hadithId` = the id of a published document in `hadiths`. A phone reads it
+once that day; a later change the same day is not picked up. With no document,
+the app shows its cached hadiths in turn. No version bump is needed.
+
 ## Running the rules tests locally
 
 ```

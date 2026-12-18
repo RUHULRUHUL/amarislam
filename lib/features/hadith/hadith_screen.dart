@@ -5,6 +5,9 @@ import 'package:amarislam/theme/app_palette.dart';
 import 'package:amarislam/theme/app_theme.dart';
 import 'package:get/get.dart';
 import 'package:amarislam/app/routes.dart';
+import 'package:amarislam/features/content/content_repository.dart';
+import 'package:amarislam/features/content/daily_hadith.dart';
+import 'package:amarislam/features/content/synced_hadiths.dart';
 import 'package:amarislam/features/hadith/hadith_controller.dart';
 import 'package:amarislam/features/hadith/hadith_list_screen.dart';
 import 'package:amarislam/features/hadith/hadith_detail_screen.dart';
@@ -19,6 +22,17 @@ class HadithScreen extends StatefulWidget {
 
 class _HadithScreenState extends State<HadithScreen> {
   final HadithController controller = Get.put(HadithController());
+
+  /// Absent in tests that build the screen without the app's bindings.
+  final DailyHadith? _daily = Get.isRegistered<DailyHadith>()
+      ? Get.find<DailyHadith>()
+      : null;
+
+  @override
+  void initState() {
+    super.initState();
+    _daily?.load();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -161,90 +175,125 @@ class _HadithScreenState extends State<HadithScreen> {
 
   Widget _buildDailyHadithCard() {
     return Obx(() {
+      // A published hadith, when there is one; else the bundled card.
+      final item = _daily?.current.value;
+      if (item != null) {
+        final language = Localizations.localeOf(context).languageCode;
+        return _dailyCard(
+          text: pick(item.title, language),
+          direction: language == 'ar' ? TextDirection.rtl : TextDirection.ltr,
+          reference: pick(item.references.first.label, language),
+          notice: item.approved ? null : 'content_pending'.tr,
+          onTap: () => Get.toNamed(
+            Routes.contentItemPath(SyncedHadiths.module, item.id),
+          ),
+        );
+      }
       final hadith = controller.dailyHadith.value;
       if (hadith == null) return const SizedBox();
-
-      return InkWell(
+      return _dailyCard(
+        text: hadith.bangla,
+        direction: TextDirection.ltr,
+        reference: hadith.reference,
         onTap: () => Get.to(
           () => HadithDetailScreen(hadith: hadith, categoryId: "daily"),
         ),
-        child: Container(
-          width: double.infinity,
-          margin: const EdgeInsets.all(16),
-          padding: const EdgeInsets.all(22),
-          decoration: BoxDecoration(
-            color: context.colors.primary,
-            borderRadius: BorderRadius.circular(24),
-          ),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Row(
-                children: [
-                  Container(
-                    padding: const EdgeInsets.all(6),
-                    decoration: BoxDecoration(
-                      color: context.colors.onPrimary.withValues(alpha: 0.2),
-                      shape: BoxShape.circle,
-                    ),
-                    child: Icon(
-                      Icons.star_rounded,
-                      color: context.colors.onPrimary,
-                      size: 18,
-                    ),
-                  ),
-                  const SizedBox(width: 10),
-                  Expanded(
-                    child: Text(
-                      'todays_hadith'.tr,
-                      style: TextStyle(
-                        color: context.colors.onPrimary,
-                        fontSize: 14,
-                        fontWeight: FontWeight.bold,
-                      ),
-                    ),
-                  ),
-                  Icon(
-                    Icons.arrow_forward_ios_rounded,
-                    color: context.colors.onPrimary,
-                    size: 14,
-                  ),
-                ],
-              ),
-              const SizedBox(height: 18),
-              Text(
-                "“${hadith.bangla}”",
-                maxLines: 3,
-                overflow: TextOverflow.ellipsis,
-                textDirection: TextDirection.ltr,
-                style: TextStyle(
-                  color: context.colors.onPrimary,
-                  fontSize: 17,
-                  fontWeight: FontWeight.w600,
-                  height: 1.6,
-                ),
-              ),
-              const SizedBox(height: 15),
-              Row(
-                mainAxisAlignment: MainAxisAlignment.end,
-                children: [
-                  Flexible(
-                    child: Text(
-                      '— ${hadith.reference}',
-                      style: TextStyle(
-                        color: context.colors.onPrimary,
-                        fontSize: 13,
-                        fontStyle: FontStyle.italic,
-                      ),
-                    ),
-                  ),
-                ],
-              ),
-            ],
-          ),
-        ),
       );
     });
+  }
+
+  Widget _dailyCard({
+    required String text,
+    required TextDirection direction,
+    required String reference,
+    required VoidCallback onTap,
+    String? notice,
+  }) {
+    return InkWell(
+      onTap: onTap,
+      child: Container(
+        width: double.infinity,
+        margin: const EdgeInsets.all(16),
+        padding: const EdgeInsets.all(22),
+        decoration: BoxDecoration(
+          color: context.colors.primary,
+          borderRadius: BorderRadius.circular(24),
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              children: [
+                Container(
+                  padding: const EdgeInsets.all(6),
+                  decoration: BoxDecoration(
+                    color: context.colors.onPrimary.withValues(alpha: 0.2),
+                    shape: BoxShape.circle,
+                  ),
+                  child: Icon(
+                    Icons.star_rounded,
+                    color: context.colors.onPrimary,
+                    size: 18,
+                  ),
+                ),
+                const SizedBox(width: 10),
+                Expanded(
+                  child: Text(
+                    'todays_hadith'.tr,
+                    style: TextStyle(
+                      color: context.colors.onPrimary,
+                      fontSize: 14,
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
+                ),
+                Icon(
+                  Icons.arrow_forward_ios_rounded,
+                  color: context.colors.onPrimary,
+                  size: 14,
+                ),
+              ],
+            ),
+            const SizedBox(height: 18),
+            Text(
+              text,
+              maxLines: 3,
+              overflow: TextOverflow.ellipsis,
+              textDirection: direction,
+              style: TextStyle(
+                color: context.colors.onPrimary,
+                fontSize: 17,
+                fontWeight: FontWeight.w600,
+                height: 1.6,
+              ),
+            ),
+            if (notice != null) ...[
+              const SizedBox(height: 10),
+              Text(
+                notice,
+                style: TextStyle(color: context.colors.onPrimary, fontSize: 12),
+              ),
+            ],
+            const SizedBox(height: 15),
+            Row(
+              mainAxisAlignment: MainAxisAlignment.end,
+              children: [
+                Flexible(
+                  child: Text(
+                    '— $reference',
+                    style: TextStyle(
+                      color: context.colors.onPrimary,
+                      fontSize: 13,
+                      fontStyle: FontStyle.italic,
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ],
+        ),
+      ),
+    );
   }
 
   Widget _buildDailyLifeCategoriesGrid() {

@@ -108,10 +108,17 @@ service cloud.firestore {
       allow delete: if isAdmin();
     }
 
+    // A published day must say which hadith it shows.
+    function dailyComplete(data) {
+      return data.status != 'published' || data.get('hadithId', null) is string;
+    }
+
     match /daily_content/{docId} {
-      allow read: if readableContent();
-      allow create: if validContentCreate();
-      allow update: if validContentUpdate();
+      // A day with nothing published reads as empty rather than as an error.
+      allow get: if resource == null || readableContent();
+      allow list: if readableContent();
+      allow create: if validContentCreate() && dailyComplete(request.resource.data);
+      allow update: if validContentUpdate() && dailyComplete(request.resource.data);
       allow delete: if isAdmin();
     }
 
