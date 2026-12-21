@@ -336,3 +336,22 @@ test('a question cannot be published without its parts', async () => {
     ),
   );
 });
+
+test('a video cannot be published without a playable id', async () => {
+  const db = env.authenticatedContext(ADMIN_UID).firestore();
+  const v = (extra) => ({
+    ...publishedDoc(),
+    createdAt: serverTimestamp(),
+    updatedAt: serverTimestamp(),
+    title: { en: 'Title' },
+    category: 'quran',
+    ...extra,
+  });
+  await assertFails(setDoc(doc(db, 'videos', 'bare'), v({})));
+  await assertFails(
+    setDoc(doc(db, 'videos', 'url'), v({ youtubeId: 'https://youtu.be/x' })),
+  );
+  await assertSucceeds(
+    setDoc(doc(db, 'videos', 'full'), v({ youtubeId: 'abcdefghij_' })),
+  );
+});

@@ -4,6 +4,7 @@ import 'package:amarislam/features/content/content_item_screen.dart';
 import 'package:amarislam/features/content/content_list_screen.dart';
 import 'package:amarislam/features/content/content_repository.dart';
 import 'package:amarislam/features/content/synced_hadiths.dart';
+import 'package:amarislam/features/explore/video_screen.dart';
 import 'package:amarislam/features/hadith/hadith_controller.dart';
 import 'package:amarislam/features/hadith/hadith_list_screen.dart';
 import 'package:amarislam/features/quran/quran_controller.dart';
@@ -70,6 +71,20 @@ class _HadithCategoryRouteScreenState extends State<HadithCategoryRouteScreen> {
         ? const ComingSoonScreen()
         : const Scaffold(body: LoadingView());
   });
+}
+
+class VideoRouteScreen extends StatefulWidget {
+  const VideoRouteScreen({super.key});
+
+  @override
+  State<VideoRouteScreen> createState() => _VideoRouteScreenState();
+}
+
+class _VideoRouteScreenState extends State<VideoRouteScreen> {
+  final String id = Get.parameters['video'] ?? '';
+
+  @override
+  Widget build(BuildContext context) => VideoScreen(id: id);
 }
 
 class ContentRouteScreen extends StatefulWidget {

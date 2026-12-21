@@ -26,7 +26,7 @@ Newest entry goes at the top of the log. Read this file before starting any work
 | 6 | Tools and learning games | Done (incremental, owner narrowed scope). Module 1 Tasbih and Module 3 Arabic-letter game: built and tested on phone 2026-12-16. Module 2 Zakat: removed at owner's request |
 | 7 | Firebase project and security | **Backend done**: both projects created, apps registered, Firebase integrated per flavor, Firestore DBs in asia-south1, Email/Password Auth, rules+indexes deployed and verified live on staging (11 tests) and production (read-only checks). Open (later): GitHub Actions secrets+Environments (CI deploy), App Check, billing alerts |
 | 8 | Cache and sync engine | Built with unit tests (branch `phase-8-sync`, committed and pushed, not wired to Firestore). Open: tombstone delivery under the current rules, live wiring (Phase 9), device check of Firestore settings |
-| 9 | Dynamic content and admin publishing | In progress (branch `phase-9-content`). Part 1 (sync), Part 2 (Hadith), Part 3 (Daily Hadith) and Part 4 (Quiz) on staging only. Open: review status of the new hadiths, Videos, Stories/Events, production |
+| 9 | Dynamic content and admin publishing | In progress (branch `phase-9-content`). Part 1 (sync), Part 2 (Hadith), Part 3 (Daily Hadith) and Part 4 (Quiz) on staging only. Part 5 (Videos) built, not on staging, no videos chosen. Open: video list from the owner, review status of the new hadiths, Stories/Events, production |
 | 10 | Notifications (Gate G10) | Not started |
 | 11 | Home dashboard and integration | Not started |
 | 12 | Production QA and release (Gate G12) | Not started |
@@ -55,14 +55,25 @@ Newest entry goes at the top of the log. Read this file before starting any work
 - (open) Recitation: Al Quran Cloud allows personal and educational use, and a reciter may ask a commercial product to remove their audio. Revisit before adding ads or payments.
 - (open) Privacy policy link is a placeholder (`lib/core/constants/app_info.dart`).
 - (open) Bangla and Arabic interface text needs review by a native speaker.
-- (open) `cached_network_image`, `flutter_svg` and `shimmer` look unused in `pubspec.yaml`.
+- (open) `flutter_svg` and `shimmer` look unused in `pubspec.yaml`.
 
 ## Log
+
+### 2026-12-21 — Phase 9, part 5: Explore videos (owner asked to continue)
+- Explore tab: videos synced from `videos`, with search, categories, language filter, saved, continue watching and history (kept on the phone).
+- Video page: YouTube's own embedded player (privacy-enhanced domain), related videos, series, share, "Open in YouTube". Messages for offline and for private, removed or non-embeddable videos. Pauses in the background; pauses the Quran recitation when a video starts.
+- Pending videos show in dev/staging only, like the other synced content.
+- Rules: a video cannot be published without a valid YouTube id, title and category. `publish_content.mjs` also takes `videos` (staging only) and stops if YouTube will not embed one.
+- New package: `youtube_player_iframe` (with `webview_flutter`). `cached_network_image` is now used, for thumbnails.
+- Checks: `flutter analyze` 0 issues, 457 app tests, 23 rules tests. The tests use a stand-in player.
+- Empty Explore screen can be pulled down to ask the server now (otherwise a check waits up to 6 hours).
+- Phone (Infinix X6885, staging release over the installed app, Bangla): rules deployed to **staging only**; two TEST videos (Blender open films `test-1`, `test-2`, pending) published there. Pull-to-refresh loaded them; thumbnails, video page, playback, series link and switching videos worked; no Flutter errors in logcat. Production untouched.
+- **Not tried on the phone:** fullscreen, rotation, resume position, offline, an unplayable video, saved/history filters. New-video badge (optional in the plan) not built. Test videos still on staging (remove before real content). Not committed.
 
 ### 2026-12-19 — Phase 9, part 4: Hadith quiz (owner asked)
 - Learn tab: Hadith quiz. 10 random questions per round, choices shuffled, explanation and a link to the source hadith after each answer, score, streak and history kept on the phone.
 - `tool/quiz_questions.json`: 28 questions, one per synced hadith, English and Bangla, drafted by Claude. All `pending`, so release builds hide them until reviewed. Arabic shows the English question.
-- Questions sync from `quizzes`; one whose hadith has been removed is not asked. Rules: a question cannot be published without hadithId, question, choices and answer. `publish_hadiths.mjs` also takes `quizzes` (staging only).
+- Questions sync from `quizzes`; one whose hadith has been removed is not asked. Rules: a question cannot be published without hadithId, question, choices and answer. `publish_content.mjs` also takes `quizzes` (staging only).
 - Checks: `flutter analyze` 0 issues, 439 app tests, 22 rules tests. Rules deployed and 28 questions published to staging. Phone: full round played (score, streak, last score, source link); no Flutter errors. Added spacing between answer cards after the first look. Offline use not tried. Committed and pushed. **Production untouched.**
 
 ### 2026-12-19 — Phase 9, part 3: Daily Hadith (owner asked)
@@ -72,7 +83,7 @@ Newest entry goes at the top of the log. Read this file before starting any work
 - Checks: `flutter analyze` 0 issues, 435 app tests, 21 rules tests. Rules deployed to staging and 14 days (2026-12-19 to 2027-01-01) published there. Phone: the card showed the day's published hadith and opened it; no Flutter errors in logcat. Offline use not tried. Committed and pushed. **Production untouched.**
 
 ### 2026-12-19 — Phase 9, part 2: Hadith module on staging (owner asked)
-- `tool/build_hadiths.py` + `firebase_rules_test/publish_hadiths.mjs` (staging only, one batch with server timestamps). Published **28 HadeethEnc hadiths** (sahih/hasan, 5 topics) to staging; 1 skipped for lack of translation.
+- `tool/build_hadiths.py` + `firebase_rules_test/publish_content.mjs` (staging only, one batch with server timestamps). Published **28 HadeethEnc hadiths** (sahih/hasan, 5 topics) to staging; 1 skipped for lack of translation.
 - App: Hadith screen has a "Sourced hadiths (HadeethEnc)" entry that shows synced items with the existing list and item screens. The older bundled hadiths are unchanged.
 - Marked `reviewStatus: pending`: visible with a draft notice in dev/staging, **hidden in release builds** until the owner decides on review.
 - Rules: a hadith cannot be published without grade and references (deployed to staging).

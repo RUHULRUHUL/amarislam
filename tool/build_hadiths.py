@@ -3,7 +3,7 @@
     python tool/build_hadiths.py <download-dir> <output.json> [per-category]
 
 Text is republished unchanged, sahih or hasan only, with its grade and source.
-Publish the result with firebase_rules_test/publish_hadiths.mjs.
+Publish the result with firebase_rules_test/publish_content.mjs.
 """
 import json
 import sys

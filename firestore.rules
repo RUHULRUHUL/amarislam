@@ -138,10 +138,19 @@ service cloud.firestore {
       allow delete: if isAdmin();
     }
 
+    // A published video must be playable and listed under a category.
+    function videoComplete(data) {
+      return data.status != 'published'
+        || (data.get('youtubeId', null) is string
+          && data.youtubeId.matches('^[A-Za-z0-9_-]{11}$')
+          && data.get('title', null) is map
+          && data.get('category', null) is string);
+    }
+
     match /videos/{docId} {
       allow read: if readableContent();
-      allow create: if validContentCreate();
-      allow update: if validContentUpdate();
+      allow create: if validContentCreate() && videoComplete(request.resource.data);
+      allow update: if validContentUpdate() && videoComplete(request.resource.data);
       allow delete: if isAdmin();
     }
 

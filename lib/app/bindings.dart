@@ -9,6 +9,8 @@ import 'package:amarislam/data/sync/sync_engine.dart';
 import 'package:amarislam/data/sync/sync_meta_store.dart';
 import 'package:amarislam/data/sync/sync_usage.dart';
 import 'package:amarislam/features/content/synced_hadiths.dart';
+import 'package:amarislam/features/explore/video_gateway.dart';
+import 'package:amarislam/features/explore/videos.dart';
 import 'package:amarislam/features/quiz/quiz.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:amarislam/features/content/content_repository.dart';
@@ -94,6 +96,14 @@ class DependencyInjection extends Bindings {
       permanent: true,
     );
     Get.put(QuizHistory(hive.progressBox), permanent: true);
+    registerVideos(
+      repository: VideoRepository(
+        contentCache,
+        engine,
+        showPending: content.showPending,
+      ),
+      progress: VideoProgress(hive.progressBox),
+    );
     Get.put(PrayerController(hive.preferences), permanent: true);
     Get.put(FastingStore(hive.progressBox), permanent: true);
     Get.put(TasbihStore(hive.progressBox), permanent: true);
@@ -122,6 +132,17 @@ class DependencyInjection extends Bindings {
   }) {
     Get.put(repository ?? ContentRepository(), permanent: true);
     Get.put(favourites, permanent: true);
+  }
+
+  /// Videos of the Explore tab.
+  static void registerVideos({
+    required VideoRepository repository,
+    required VideoProgress progress,
+    VideoGateway gateway = const VideoGateway(),
+  }) {
+    Get.put(repository, permanent: true);
+    Get.put(progress, permanent: true);
+    Get.put(gateway, permanent: true);
   }
 
   /// Language, theme and settings. Needed before the first frame.

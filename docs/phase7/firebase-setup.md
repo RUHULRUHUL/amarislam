@@ -162,12 +162,23 @@ and `hadithId` = the id of a published document in `hadiths`. A phone reads it
 once that day; a later change the same day is not picked up. With no document,
 the app shows its cached hadiths in turn. No version bump is needed.
 
+### Videos
+
+Document fields in `videos`, besides the audit fields: `youtubeId` (the 11
+characters after `v=`), `title`, `description` and `categoryTitle` (maps with
+`en`, `bn`, `ar`), `category` (short id), `channel`, `language` (`bn`, `en` or
+`ar`), `order` (int), `reviewStatus`, and optionally `series` and `seriesTitle`.
+
+Before publishing, check that YouTube allows embedding: open
+`https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v=<id>`.
+An error means it is private, removed or cannot be embedded.
+
 ## Running the rules tests locally
 
 ```
 cd firebase_rules_test
 npm install        # once
-npm test           # launches the Firestore emulator and runs 14 tests
+npm test           # launches the Firestore emulator and runs the tests
 ```
 Requires Node and a JDK (for the emulator). Never point the suite at a real
 project — it uses the emulator and project id `amarislam-test`.

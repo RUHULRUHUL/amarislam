@@ -4,6 +4,7 @@ import 'package:amarislam/app/coming_soon_screen.dart';
 import 'package:amarislam/app/shell_screen.dart';
 import 'package:amarislam/features/calendar/calendar_screen.dart';
 import 'package:amarislam/features/explore/explore_screen.dart';
+import 'package:amarislam/features/explore/video_screen.dart';
 import 'package:amarislam/features/prayer/prayer_screen.dart';
 import 'package:amarislam/features/prayer/prayer_settings_screen.dart';
 import 'package:amarislam/features/prayer/timetable_screen.dart';
@@ -72,6 +73,7 @@ final Map<String, Widget Function()> _screens = {
   'quran search': () => const QuranSearchScreen(),
   'reading controls': () => const Scaffold(body: ReadingSheet()),
   'explore': () => const ExploreScreen(),
+  'video': () => const VideoScreen(id: 'a'),
   'learn': () => const LearnScreen(),
   'more': () => const MoreScreen(),
   'settings': () => const SettingsScreen(),
@@ -131,6 +133,7 @@ void main() {
               screen.value(),
               language: language,
               systemTextScale: scale,
+              videos: sampleVideos,
             );
             expect(
               Directionality.of(tester.element(find.byType(Scaffold).first)),

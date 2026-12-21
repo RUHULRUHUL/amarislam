@@ -6,7 +6,11 @@ import 'dart:io';
 import 'package:amarislam/app/app.dart';
 import 'package:amarislam/app/bindings.dart';
 import 'package:amarislam/core/connectivity_service.dart';
+import 'package:amarislam/data/sync/content_cache.dart';
+import 'package:amarislam/data/sync/sync_backend.dart';
 import 'package:amarislam/features/content/content_repository.dart';
+import 'package:amarislam/features/explore/video_gateway.dart';
+import 'package:amarislam/features/explore/videos.dart';
 import 'package:amarislam/features/home/home_controller.dart';
 import 'package:amarislam/features/prayer/location_gateway.dart';
 import 'package:amarislam/features/prayer/prayer_controller.dart';
@@ -132,6 +136,62 @@ class FakeCompass extends CompassGateway {
   Future<double> declination(double latitude, double longitude) async => 0;
 }
 
+/// Shows no real player; tests call [onError] and [onProgress] themselves.
+class FakeVideos extends VideoGateway {
+  FakeVideos();
+
+  /// Where each video was told to start. The page on screen is the one whose
+  /// player [find.byKey] finds: a page being replaced can still rebuild.
+  final Map<String, int> starts = {};
+  VoidCallback? onError;
+  void Function(int position, int duration)? onProgress;
+
+  @override
+  Widget thumbnail(String youtubeId) => const VideoPlaceholder();
+
+  @override
+  Widget player({
+    required String youtubeId,
+    required String language,
+    required int start,
+    required void Function(int position, int duration) onProgress,
+    required VoidCallback onPlay,
+    required VoidCallback onError,
+  }) {
+    starts[youtubeId] = start;
+    this.onError = onError;
+    this.onProgress = onProgress;
+    return VideoPlaceholder(key: ValueKey(youtubeId));
+  }
+}
+
+Map<String, dynamic> videoJson(
+  String youtubeId, {
+  String category = 'quran',
+  String language = 'bn',
+  String? series,
+  int order = 0,
+}) => {
+  'youtubeId': youtubeId,
+  'title': {'en': 'Video $youtubeId', 'bn': 'ভিডিও $youtubeId'},
+  'description': {'en': 'About $youtubeId'},
+  'channel': 'Test channel',
+  'category': category,
+  'categoryTitle': {'en': 'Category $category'},
+  'language': language,
+  'series': ?series,
+  if (series != null) 'seriesTitle': {'en': 'Series $series'},
+  'order': order,
+  'reviewStatus': 'pending',
+};
+
+final sampleVideos = {
+  'a': videoJson('aaaaaaaaaaa', series: 's', order: 1),
+  'b': videoJson('bbbbbbbbbbb', series: 's', order: 2),
+  'c': videoJson('ccccccccccc', category: 'quran', order: 3),
+  'd': videoJson('ddddddddddd', category: 'salah', language: 'en', order: 4),
+};
+
 /// The content files as they were before review: every item pending.
 Future<String> contentAsDrafts(String path) async {
   final data =
@@ -156,6 +216,8 @@ Future<Preferences> pumpScreen(
   bool showPending = true,
   Future<String> Function(String path)? loadContent,
   LocationGateway? location,
+  Map<String, Map<String, dynamic>> videos = const {},
+  VideoGateway? videoGateway,
 }) async {
   tester.view.physicalSize = size;
   tester.view.devicePixelRatio = 1;
@@ -207,6 +269,19 @@ Future<Preferences> pumpScreen(
       load: loadContent ?? (path) async => File(path).readAsStringSync(),
       showPending: showPending,
     ),
+  );
+  final videoCache = ContentCache(
+    await Hive.openBox('videos${_boxCount++}', bytes: Uint8List(0)),
+  );
+  await videoCache.apply(VideoRepository.module, [
+    for (final v in videos.entries) RemoteRecord(v.key, v.value),
+  ]);
+  DependencyInjection.registerVideos(
+    repository: VideoRepository(videoCache, null, showPending: showPending),
+    progress: VideoProgress(
+      await Hive.openBox('watched${_boxCount++}', bytes: Uint8List(0)),
+    ),
+    gateway: videoGateway ?? FakeVideos(),
   );
   Get.put(
     ConnectivityService(

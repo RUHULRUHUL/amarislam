@@ -48,12 +48,14 @@ class Routes {
   static const String lettersQuiz = '/learn/letters/quiz';
   static const String ramadan = '/ramadan';
   static const String quiz = '/quiz';
+  static const String video = '/videos/:video';
   static const String content = '/content/:module';
   static const String contentItem = '/content/:module/:item';
 
   static String surahPath(int number, {int? ayah}) =>
       ayah == null ? '/quran/$number' : '/quran/$number?ayah=$ayah';
   static String hadithCategoryPath(String id) => '/hadith/category/$id';
+  static String videoPath(String id) => '/videos/$id';
   static String contentPath(String module) => '/content/$module';
   static String contentItemPath(String module, String item) =>
       '/content/$module/$item';
@@ -82,6 +84,7 @@ class Routes {
     GetPage(name: lettersQuiz, page: () => const LetterQuizScreen()),
     GetPage(name: ramadan, page: () => const RamadanScreen()),
     GetPage(name: quiz, page: () => const QuizScreen()),
+    GetPage(name: video, page: () => const VideoRouteScreen()),
     GetPage(name: surah, page: () => const SurahRouteScreen()),
     GetPage(name: content, page: () => const ContentRouteScreen()),
     GetPage(name: contentItem, page: () => const ContentRouteScreen()),

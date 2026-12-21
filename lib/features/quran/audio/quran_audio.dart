@@ -118,6 +118,9 @@ class QuranAudio extends GetxService {
     unawaited(player.play());
   }
 
+  /// Another player is starting. Does nothing if no recitation was opened.
+  Future<void> pause() async => _player?.pause();
+
   Future<void> toggle() => player.playing ? player.pause() : player.play();
 
   Future<void> seek(Duration position) => player.seek(position);
