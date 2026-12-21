@@ -427,4 +427,17 @@ const Map<String, String> ar = {
       'يعرض التذكير في الدقيقة نفسها. يحتاج موافقتك في إعدادات النظام.',
   'reminder_exact_missing':
       'لم يُسمح بعد. اسمح بـ"المنبهات والتذكيرات" لهذا التطبيق في إعدادات النظام؛ حتى ذلك الحين قد يتأخر التذكير بضع دقائق.',
+  'home_customize': 'تخصيص الرئيسية',
+  'home_customize_hint': 'أظهر البطاقات أو أخفها أو اسحبها لإعادة الترتيب',
+  'home_start_reading': 'ابدأ قراءة القرآن',
+  'home_hadith_empty': 'افتح مكتبة الحديث',
+  'home_today': 'اليوم',
+  'home_in_days': 'بعد @days يوم',
+  'home_card_nextPrayer': 'الصلاة القادمة',
+  'home_card_schedule': 'صلوات اليوم',
+  'home_card_continueReading': 'تابع القراءة',
+  'home_card_dailyHadith': 'حديث اليوم',
+  'home_card_continueWatching': 'تابع المشاهدة',
+  'home_card_upcomingDate': 'التاريخ القادم',
+  'home_card_quickAccess': 'وصول سريع',
 };

@@ -12,6 +12,7 @@ import 'package:amarislam/features/content/content_repository.dart';
 import 'package:amarislam/features/explore/video_gateway.dart';
 import 'package:amarislam/features/explore/videos.dart';
 import 'package:amarislam/features/home/home_controller.dart';
+import 'package:amarislam/features/home/home_layout.dart';
 import 'package:amarislam/features/prayer/location_gateway.dart';
 import 'package:amarislam/features/prayer/prayer_controller.dart';
 import 'package:amarislam/features/qibla/compass_gateway.dart';
@@ -311,6 +312,7 @@ Future<Preferences> pumpScreen(
       utcOffset: const Duration(hours: 6),
     ),
   );
+  Get.put(HomeLayout(prefs.box));
   Get.put(HomeController());
   // It asks for the location when created, as opening the screen does.
   if (screen is QiblaScreen) {

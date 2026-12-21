@@ -1,6 +1,9 @@
 import 'package:amarislam/app/routes.dart';
 import 'package:amarislam/core/constants/app_image.dart';
+import 'package:amarislam/features/home/home_cards.dart';
 import 'package:amarislam/features/home/home_controller.dart';
+import 'package:amarislam/features/home/home_customize_sheet.dart';
+import 'package:amarislam/features/home/home_layout.dart';
 import 'package:amarislam/features/profile/profile_controller.dart';
 import 'package:amarislam/localization/locale_controller.dart';
 import 'package:amarislam/theme/app_theme.dart';
@@ -17,6 +20,27 @@ class DashboardScreen extends StatefulWidget {
 class _DashboardScreenState extends State<DashboardScreen> {
   final HomeController controller = Get.find<HomeController>();
   final ProfileController profile = Get.find<ProfileController>();
+  final HomeLayout layout = Get.find<HomeLayout>();
+
+  Widget _cardFor(HomeCard card) => switch (card) {
+    HomeCard.nextPrayer => _buildNextPrayerCard(),
+    HomeCard.schedule => Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        _buildHeader('todays_schedule'.tr),
+        _buildHorizontalPrayerList(),
+        const SizedBox(height: 5),
+      ],
+    ),
+    HomeCard.continueReading => const ContinueReadingCard(),
+    HomeCard.dailyHadith => const DailyHadithHomeCard(),
+    HomeCard.continueWatching => const ContinueWatchingCard(),
+    HomeCard.upcomingDate => const UpcomingDateCard(),
+    HomeCard.quickAccess => Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [_buildHeader('quick_access'.tr), _buildQuickAccessGrid()],
+    ),
+  };
 
   @override
   Widget build(BuildContext context) {
@@ -28,9 +52,14 @@ class _DashboardScreenState extends State<DashboardScreen> {
           style: const TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
         ),
         actions: [
+          IconButton(
+            tooltip: 'home_customize'.tr,
+            onPressed: () => showHomeCustomize(context, layout),
+            icon: const Icon(Icons.tune),
+          ),
           IconButton.filledTonal(
             tooltip: 'notifications'.tr,
-            onPressed: () {},
+            onPressed: () => Get.toNamed(Routes.prayerSettings),
             icon: const Icon(Icons.notifications_none_rounded),
           ),
           const SizedBox(width: 12),
@@ -42,12 +71,12 @@ class _DashboardScreenState extends State<DashboardScreen> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             _buildGreetingSection(),
-            _buildNextPrayerCard(),
-            _buildHeader('todays_schedule'.tr),
-            _buildHorizontalPrayerList(),
-            const SizedBox(height: 5),
-            _buildHeader('quick_access'.tr),
-            _buildQuickAccessGrid(),
+            Obx(
+              () => Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [for (final card in layout.visible) _cardFor(card)],
+              ),
+            ),
           ],
         ),
       ),

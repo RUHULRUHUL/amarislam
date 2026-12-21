@@ -59,6 +59,15 @@ Newest entry goes at the top of the log. Read this file before starting any work
 
 ## Log
 
+### 2026-12-21 — Phase 11, part 1: Home cards and customizing (owner: no other reminder schedules; next phase)
+- Owner said other reminder schedules (Hadith, Zikir, learning, Ramadan) are not needed, so Phase 10 stops at prayer reminders. Not built from Phase 10: quiet hours, FCM, battery-help screen, adhan sound, other categories. Say so if wanted later.
+- Home now draws cards from `HomeLayout` (`home_layout.dart`, Hive settings box, keys `homeOrder`, `homeHidden`): next prayer, today's schedule, continue reading, today's hadith, continue watching, upcoming Islamic date, quick access. Show, hide and drag to reorder in a sheet (tune icon); Reset restores the default. Unknown saved names are ignored; cards added later go to the end.
+- New cards in `home_cards.dart`, each independent and reading from data on the phone (no network in `build`): Continue Reading (last ayah, or "start reading"), Today's Hadith (cached; opens the item), Continue Watching (hidden when nothing is unfinished), Upcoming date (next event, days left; opens Calendar).
+- The Home bell button was a dead button; it now opens prayer settings (reminders).
+- Checks: analyze 0 issues; 477 tests pass (5 new in `test/home_layout_test.dart`); 6 Home golden images regenerated (new Upcoming date card); staging release builds.
+- Phone: all cards show real data; the Hadith card and the video card open their pages; drag, hide and restart keep the layout; Reset worked.
+- Not built yet in Phase 11: Ramadan banner and Sehri/Iftar countdown, recently opened list, unified search, daily learning challenge, settings completion (storage use, clear cache, clear all data, why-we-use-location page), backup and restore, deep-link audit. Not committed.
+
 ### 2026-12-21 — Phase 10, part 1b: exact-alarm opt-in, background refill, travel throttle (owner's reminder spec)
 - Exact timing is an opt-in switch in the reminders card. Used only when the user asks **and** the system allows `SCHEDULE_EXACT_ALARM`; otherwise inexact. If the system refuses mid-way (`exact_alarms_not_permitted`) the rest fall back to inexact. Permission changes are picked up on resume and by the refill. `USE_EXACT_ALARM` is not declared anywhere (checked in the merged manifest).
 - `workmanager` 0.10.10: one periodic refill every 8 h (battery not low, no network, no location). It reads `reminder_snapshot.json` (written by every sync: place, method, Asr, corrections, choices, texts) and re-plans 14 days, so it repairs time-zone or clock changes and keeps the window full when the app is not opened. It never opens Hive (the app may hold it). Stopped when reminders are off.

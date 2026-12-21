@@ -431,4 +431,17 @@ const Map<String, String> bn = {
       'ঠিক মিনিটে রিমাইন্ডার দেখাবে। সিস্টেম সেটিংসে আপনার অনুমতি লাগবে।',
   'reminder_exact_missing':
       'এখনো অনুমতি দেওয়া হয়নি। সিস্টেম সেটিংসে এই অ্যাপের জন্য "অ্যালার্ম ও রিমাইন্ডার" অনুমতি দিন; ততক্ষণ কয়েক মিনিট দেরি হতে পারে।',
+  'home_customize': 'হোম সাজান',
+  'home_customize_hint': 'কার্ড দেখান, লুকান বা টেনে সাজান',
+  'home_start_reading': 'কুরআন পড়া শুরু করুন',
+  'home_hadith_empty': 'হাদিস লাইব্রেরি খুলুন',
+  'home_today': 'আজ',
+  'home_in_days': '@days দিন পরে',
+  'home_card_nextPrayer': 'পরবর্তী নামাজ',
+  'home_card_schedule': 'আজকের নামাজ',
+  'home_card_continueReading': 'পড়া চালিয়ে যান',
+  'home_card_dailyHadith': 'আজকের হাদিস',
+  'home_card_continueWatching': 'দেখা চালিয়ে যান',
+  'home_card_upcomingDate': 'আসন্ন তারিখ',
+  'home_card_quickAccess': 'দ্রুত অ্যাক্সেস',
 };

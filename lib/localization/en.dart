@@ -434,4 +434,17 @@ const Map<String, String> en = {
       'Show the reminder at the exact minute. Needs your approval in system settings.',
   'reminder_exact_missing':
       'Not allowed yet. Allow "Alarms & reminders" for this app in system settings; until then reminders may be a few minutes late.',
+  'home_customize': 'Customize Home',
+  'home_customize_hint': 'Show, hide and drag to reorder cards',
+  'home_start_reading': 'Start reading the Quran',
+  'home_hadith_empty': 'Open the Hadith library',
+  'home_today': 'Today',
+  'home_in_days': 'In @days days',
+  'home_card_nextPrayer': 'Next prayer',
+  'home_card_schedule': 'Today\'s prayers',
+  'home_card_continueReading': 'Continue reading',
+  'home_card_dailyHadith': 'Today\'s Hadith',
+  'home_card_continueWatching': 'Continue watching',
+  'home_card_upcomingDate': 'Upcoming date',
+  'home_card_quickAccess': 'Quick access',
 };
