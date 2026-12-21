@@ -404,4 +404,27 @@ const Map<String, String> ar = {
   'score': 'النتيجة: @n / @total',
   'done': 'تم',
   'finish': 'إنهاء',
+  'reminder_enable': 'ذكّرني بأوقات الصلاة',
+  'reminder_enable_hint': 'إشعار قصير عند بدء وقت الصلاة',
+  'reminder_why_title': 'السماح بالإشعارات؟',
+  'reminder_why':
+      'سيعرض التطبيق إشعاراً قصيراً عند بدء وقت الصلاة. يمكنك إيقافه في أي وقت.',
+  'reminder_allow': 'السماح',
+  'reminder_denied':
+      'الإشعارات متوقفة لهذا التطبيق. فعّلها من إعدادات النظام ثم حاول مجدداً.',
+  'reminder_which': 'ذكّرني بصلاة',
+  'reminder_offset': 'متى',
+  'reminder_at_time': 'عند وقت الصلاة',
+  'reminder_minutes_before': 'قبل @minutes دقيقة',
+  'reminder_inexact':
+      'قد يعرض النظام التذكير متأخراً بضع دقائق لتوفير البطارية. الأوقات محسوبة تقريبياً وليست جدولاً رسمياً.',
+  'reminder_now': 'حان وقت @prayer',
+  'reminder_before': '@prayer بعد @minutes دقيقة',
+  'reminder_channel': 'تذكيرات الصلاة',
+  'reminder_channel_desc': 'إشعارات عند بدء وقت الصلاة',
+  'reminder_exact': 'توقيت دقيق',
+  'reminder_exact_hint':
+      'يعرض التذكير في الدقيقة نفسها. يحتاج موافقتك في إعدادات النظام.',
+  'reminder_exact_missing':
+      'لم يُسمح بعد. اسمح بـ"المنبهات والتذكيرات" لهذا التطبيق في إعدادات النظام؛ حتى ذلك الحين قد يتأخر التذكير بضع دقائق.',
 };

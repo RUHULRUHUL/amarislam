@@ -59,6 +59,26 @@ Newest entry goes at the top of the log. Read this file before starting any work
 
 ## Log
 
+### 2026-12-21 — Phase 10, part 1b: exact-alarm opt-in, background refill, travel throttle (owner's reminder spec)
+- Exact timing is an opt-in switch in the reminders card. Used only when the user asks **and** the system allows `SCHEDULE_EXACT_ALARM`; otherwise inexact. If the system refuses mid-way (`exact_alarms_not_permitted`) the rest fall back to inexact. Permission changes are picked up on resume and by the refill. `USE_EXACT_ALARM` is not declared anywhere (checked in the merged manifest).
+- `workmanager` 0.10.10: one periodic refill every 8 h (battery not low, no network, no location). It reads `reminder_snapshot.json` (written by every sync: place, method, Asr, corrections, choices, texts) and re-plans 14 days, so it repairs time-zone or clock changes and keeps the window full when the app is not opened. It never opens Hive (the app may hold it). Stopped when reminders are off.
+- Travel: device location is read once when the app opens, at most every 10 min, and the place only changes after 1 km+ movement, so the reminders are not re-planned for drift. No background location, no `ACCESS_BACKGROUND_LOCATION`. Device place uses the phone's own time zone; a chosen city uses its own.
+- Corrections per prayer already existed (per city, persisted, any sign); they re-plan at once.
+- Checks: analyze 0 issues; 472 tests pass (15 in `test/reminders_test.dart`); staging release builds.
+- Phone: upgrade kept 70 alarms; WorkManager job registered; exact switch opens "Alarms & Reminders", after allowing, alarms show `window=0 exactAllowReason=permission`.
+- Limits: force-stop removes all alarms and jobs (Android rule); they return when the app is opened. Time-zone or clock changes while the app is closed are repaired by the refill within ~8 h, not instantly. Travelling while the app stays closed updates only when it is next opened. This phone (Infinix) freezes backgrounded apps and hides their alarms from `dumpsys`, so delivery in the background is not yet confirmed; check Fajr 2026-12-22 about 05:00 (10 min before, exact on). Not committed.
+
+### 2026-12-21 — Phase 10, part 1: prayer reminders (owner chose reminders first, inexact timing)
+- Local notices through `flutter_local_notifications` 22.3.3. New `lib/notifications/`: `reminder_planner.dart` (pure plan: 14-day window, stable ids `day*10+prayer`, offsets 0/5/10/15/30 min), `reminder_settings.dart` (Hive, off by default), `notification_gateway.dart` (plugin wrapper + `NoNotifications` fallback), `reminder_service.dart` (serialized sync; resyncs on place/method/Asr/adjustment/language/setting change and on app resume), `reminders_card.dart` (UI in prayer settings).
+- Permission: asked only after an explanation dialog; denial keeps the switch off and offers "open settings". Revoking in system settings clears all reminders at the next resume.
+- **D8: inexact scheduling** (`inexactAllowWhileIdle`). No exact-alarm permission. A reminder can arrive a few minutes late (the system gave each alarm a 1 h window on the test phone). The app says so under the switch. Exact alarms need `SCHEDULE_EXACT_ALARM` granted by the user; revisit only if owner asks.
+- Taps open only allow-listed routes (`/prayer`); cold-start taps wait in `pendingRoute` until Home is up.
+- Android: core-library desugaring, `POST_NOTIFICATIONS`, `RECEIVE_BOOT_COMPLETED`, the two plugin receivers. Settings > Notifications > prayer tile opens prayer settings. 15 new strings in en/bn/ar.
+- Checks: analyze 0 issues; 467 tests pass (10 new in `test/reminders_test.dart`); staging release builds.
+- Phone (Infinix X6885): switch off by default; explanation dialog, system prompt; deny keeps it off with message; allow schedules 70 distinct alarms (14 days x 5), same 70 after restart and resume; revoke clears them, re-grant and restart brings them back. Channel `prayer_reminders` created.
+- **Not verified on phone:** a notice actually arriving and a tap opening Prayer (needs a real prayer time; changing the phone clock was not allowed), reboot survival. Next real chance: Fajr 2026-12-22 about 05:10.
+- Not built yet (later Phase 10 parts, need approval): Daily Hadith/Zikir reminders, quiet hours, FCM, battery-help screen, adhan sound. Not committed.
+
 ### 2026-12-21 — Phase 9, part 5: Explore videos (owner asked to continue)
 - Explore tab: videos synced from `videos`, with search, categories, language filter, saved, continue watching and history (kept on the phone).
 - Video page: YouTube's own embedded player (privacy-enhanced domain), related videos, series, share, "Open in YouTube". Messages for offline and for private, removed or non-embeddable videos. Pauses in the background; pauses the Quran recitation when a video starts.

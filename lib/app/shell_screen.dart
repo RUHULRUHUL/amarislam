@@ -5,6 +5,7 @@ import 'package:amarislam/features/home/home_screen.dart';
 import 'package:amarislam/features/learn/learn_screen.dart';
 import 'package:amarislam/features/more/more_screen.dart';
 import 'package:amarislam/features/quran/quran_screen.dart';
+import 'package:amarislam/notifications/reminder_service.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
@@ -28,6 +29,20 @@ class BottomNavScreen extends StatefulWidget {
 
 class _BottomNavScreenState extends State<BottomNavScreen> {
   int currentIndex = 0;
+
+  @override
+  void initState() {
+    super.initState();
+    // A tap on a reminder that started the app opens its screen once Home is up.
+    if (Get.isRegistered<ReminderService>()) {
+      final route = Get.find<ReminderService>().takePendingRoute();
+      if (route != null) {
+        WidgetsBinding.instance.addPostFrameCallback(
+          (_) => Get.find<ReminderService>().openRoute(route),
+        );
+      }
+    }
+  }
 
   @override
   Widget build(BuildContext context) {

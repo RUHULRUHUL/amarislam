@@ -3,6 +3,8 @@ import 'package:amarislam/features/prayer/location_card.dart';
 import 'package:amarislam/features/prayer/prayer_controller.dart';
 import 'package:amarislam/features/prayer/prayer_schedule.dart';
 import 'package:amarislam/localization/locale_controller.dart';
+import 'package:amarislam/notifications/reminder_settings.dart';
+import 'package:amarislam/notifications/reminders_card.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
@@ -20,6 +22,7 @@ class PrayerSettingsScreen extends StatelessWidget {
         children: [
           const LocationCard(),
           const SizedBox(height: 8),
+          if (Get.isRegistered<ReminderSettings>()) const RemindersCard(),
           Card(
             child: Obx(
               () => ListTile(

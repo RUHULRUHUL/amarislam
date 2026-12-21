@@ -411,4 +411,27 @@ const Map<String, String> en = {
   'score': 'Score: @n / @total',
   'done': 'Done',
   'finish': 'Finish',
+  'reminder_enable': 'Remind me at prayer times',
+  'reminder_enable_hint': 'A short notice when a prayer time starts',
+  'reminder_why_title': 'Allow notifications?',
+  'reminder_why':
+      'Amar Islam will show a short notice when a prayer time starts. You can turn this off at any time.',
+  'reminder_allow': 'Allow',
+  'reminder_denied':
+      'Notifications are off for this app. Turn them on in system settings, then try again.',
+  'reminder_which': 'Remind me for',
+  'reminder_offset': 'When',
+  'reminder_at_time': 'At prayer time',
+  'reminder_minutes_before': '@minutes minutes before',
+  'reminder_inexact':
+      'The system may show a reminder a few minutes late to save battery. Times are calculated estimates, not an official timetable.',
+  'reminder_now': 'It is time for @prayer',
+  'reminder_before': '@prayer in @minutes minutes',
+  'reminder_channel': 'Prayer reminders',
+  'reminder_channel_desc': 'Notices when a prayer time starts',
+  'reminder_exact': 'Exact timing',
+  'reminder_exact_hint':
+      'Show the reminder at the exact minute. Needs your approval in system settings.',
+  'reminder_exact_missing':
+      'Not allowed yet. Allow "Alarms & reminders" for this app in system settings; until then reminders may be a few minutes late.',
 };

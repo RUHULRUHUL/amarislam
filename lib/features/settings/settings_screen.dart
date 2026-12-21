@@ -138,10 +138,15 @@ class SettingsScreen extends StatelessWidget {
               ),
             ),
           ]),
-          // Wired in Phase 10.
+          // The other categories are wired later in Phase 10.
           _Section('notifications'.tr, [
+            ListTile(
+              leading: const Icon(Icons.notifications_active_outlined),
+              title: Text('notify_prayer'.tr),
+              trailing: const Icon(Icons.chevron_right),
+              onTap: () => Get.toNamed(Routes.prayerSettings),
+            ),
             for (final key in const [
-              'notify_prayer',
               'notify_daily',
               'notify_zikr',
               'notify_ramadan',

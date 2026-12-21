@@ -12,6 +12,10 @@ import 'package:amarislam/features/content/synced_hadiths.dart';
 import 'package:amarislam/features/explore/video_gateway.dart';
 import 'package:amarislam/features/explore/videos.dart';
 import 'package:amarislam/features/quiz/quiz.dart';
+import 'package:amarislam/notifications/notification_gateway.dart';
+import 'package:amarislam/notifications/reminder_refill.dart';
+import 'package:amarislam/notifications/reminder_service.dart';
+import 'package:amarislam/notifications/reminder_settings.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:amarislam/features/content/content_repository.dart';
 import 'package:amarislam/features/content/daily_hadith.dart';
@@ -104,7 +108,18 @@ class DependencyInjection extends Bindings {
       ),
       progress: VideoProgress(hive.progressBox),
     );
-    Get.put(PrayerController(hive.preferences), permanent: true);
+    final prayer = Get.put(PrayerController(hive.preferences), permanent: true);
+    final reminders = ReminderSettings(hive.preferences.box);
+    Get.put(reminders, permanent: true);
+    Get.put(
+      ReminderService(
+        gateway: LocalNotificationGateway(),
+        refill: const WorkmanagerRefill(),
+        settings: reminders,
+        prayer: prayer,
+      ),
+      permanent: true,
+    );
     Get.put(FastingStore(hive.progressBox), permanent: true);
     Get.put(TasbihStore(hive.progressBox), permanent: true);
     Get.put(GamesStore(hive.progressBox), permanent: true);

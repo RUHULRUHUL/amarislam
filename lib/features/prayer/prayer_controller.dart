@@ -166,11 +166,31 @@ class PrayerController extends GetxController with WidgetsBindingObserver {
   }
 
   /// Follows a traveller, without ever prompting.
+  ///
+  /// One medium-accuracy reading when the app opens, at most every
+  /// [followEvery]; there is no background tracking. The place only changes
+  /// after a real move, so small drifts do not re-plan the reminders.
   Future<void> refreshIfAllowed() async {
     if (place.value.source != PlaceSource.device) return;
+    final now = clock();
+    final last = _lastFollow;
+    if (last != null && now.difference(last) < followEvery) return;
+    _lastFollow = now;
     final result = await gateway.current(ask: false);
-    if (result.status == LocationStatus.ok) await _setDevice(result);
+    if (result.status != LocationStatus.ok) return;
+    final here = place.value.place;
+    final moved = Geolocator.distanceBetween(
+      here.latitude,
+      here.longitude,
+      result.latitude!,
+      result.longitude!,
+    );
+    if (moved >= followMetres) await _setDevice(result);
   }
+
+  static const followEvery = Duration(minutes: 10);
+  static const followMetres = 1000.0;
+  DateTime? _lastFollow;
 
   /// Asks for permission if needed. Call only from a user action.
   Future<LocationStatus> useDeviceLocation() async {
